@@ -1,0 +1,23 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.agents/
+graphify-out/
+.DS_Store
+*.egg-info/
+
+# Legacy research exports; Watchlist Pulse uses web/seed only.
+/web/data/
+.dev.vars
+node_modules/
+.wrangler/
+.dev.vars.*
+
+# Local agent handoff; sanitized implementation reports live alongside it.
+/docs/rea-audit-status.md
+
+# Generated downloadable local event pack.
+/dist/

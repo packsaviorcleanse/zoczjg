@@ -1,0 +1,73 @@
+{
+  "events": [
+    {
+      "day": "05",
+      "month": "NOV",
+      "time": "Sample data \u00b7 Nov 2026 \u00b7 Fictional date",
+      "type": "Earnings",
+      "title": "Supplier earnings expansion scenario",
+      "affected": [
+        "NVDA",
+        "AAPL"
+      ],
+      "direction": "positive",
+      "confidence": "Low",
+      "reason": "Sample data: A stronger capacity outlook could ease chip supply constraints.",
+      "date": "2026-11-05"
+    },
+    {
+      "day": "06",
+      "month": "NOV",
+      "time": "Sample data \u00b7 Nov 2026 \u00b7 Fictional date",
+      "type": "Earnings",
+      "title": "Earnings margin warning scenario",
+      "affected": [
+        "AAPL",
+        "META",
+        "NVDA",
+        "TSLA"
+      ],
+      "direction": "negative",
+      "confidence": "Low",
+      "reason": "Sample data: an earnings warning about higher input costs could pressure device and vehicle margins.",
+      "date": "2026-11-06"
+    },
+    {
+      "day": "10",
+      "month": "NOV",
+      "time": "Sample data \u00b7 Nov 2026 \u00b7 Fictional date",
+      "type": "CPI",
+      "title": "Cool CPI relief scenario",
+      "affected": [
+        "AAPL",
+        "META",
+        "NVDA",
+        "TSLA"
+      ],
+      "direction": "positive",
+      "confidence": "Low",
+      "reason": "Sample data: A cooler inflation scenario could support rate-sensitive growth stocks.",
+      "date": "2026-11-10"
+    },
+    {
+      "day": "12",
+      "month": "NOV",
+      "time": "Sample data \u00b7 Nov 2026 \u00b7 Fictional date",
+      "type": "Fed",
+      "title": "Hawkish Fed decision scenario",
+      "affected": [
+        "AAPL",
+        "META",
+        "NVDA",
+        "TSLA"
+      ],
+      "direction": "negative",
+      "confidence": "Low",
+      "reason": "Sample data: A hawkish policy scenario could increase financing costs.",
+      "date": "2026-11-12"
+    }
+  ],
+  "data_label": "Sample data",
+  "as_of": "2026-11-04",
+  "calendar_note": "Fictional November 2026 scenarios; not actual release dates or guidance."
+}

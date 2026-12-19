@@ -1,0 +1,16 @@
+{
+  // Static assets on a Cloudflare Worker. Deployed at supply-chain-shock-map.xingjianzhang700.workers.dev.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "supply-chain-shock-map",
+  "preview_urls": false,
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./web",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "durable_objects": { "bindings": [{ "name": "BROKER_SESSIONS", "class_name": "BrokerSession" }, { "name": "WORKSPACE_SYNC", "class_name": "WorkspaceSync" }] },
+  "migrations": [{ "tag": "broker-v1", "new_sqlite_classes": ["BrokerSession"] }, { "tag": "workspace-sync-v1", "new_sqlite_classes": ["WorkspaceSync"] }],
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } }
+}

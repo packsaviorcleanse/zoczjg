@@ -1,0 +1,108 @@
+{
+  "date": "Wednesday, November 4, 2026",
+  "summary": "Sample data for November 4, 2026. These fictional Fed, CPI and earnings scenarios illustrate how catalysts could affect your watchlist. Index moves, dates and confidence are examples, not live observations or an economic release calendar.",
+  "market": [
+    {
+      "label": "S&P 500",
+      "value": "+0.4%",
+      "direction": "positive"
+    },
+    {
+      "label": "Nasdaq",
+      "value": "+0.7%",
+      "direction": "positive"
+    },
+    {
+      "label": "10Y Treasury",
+      "value": "+4 bps",
+      "direction": "negative"
+    }
+  ],
+  "impacts": [
+    {
+      "id": "P001",
+      "title": "Nov 4 \u00b7 Supplier expansion outlook",
+      "source": "TSMC",
+      "direction": "positive",
+      "affected": [
+        "NVDA",
+        "AAPL"
+      ],
+      "reason": "Sample data: a supplier capacity expansion could ease advanced-chip constraints.",
+      "confidence": "Low",
+      "category": "Supplier capacity",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "P002",
+      "title": "Nov 4 \u00b7 AI earnings guidance raised",
+      "source": "Cloud customers",
+      "direction": "positive",
+      "affected": [
+        "NVDA",
+        "META"
+      ],
+      "reason": "Sample data: stronger cloud customer earnings guidance could support AI hardware demand.",
+      "confidence": "Low",
+      "category": "Customer demand",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "P003",
+      "title": "Nov 4 \u00b7 Hawkish Fed scenario",
+      "source": "Interest rates",
+      "direction": "negative",
+      "affected": [
+        "TSLA",
+        "AAPL",
+        "META",
+        "NVDA"
+      ],
+      "reason": "Sample data: a Fed signal of higher rates for longer could pressure growth valuations.",
+      "confidence": "Low",
+      "category": "Macro conditions",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "P004",
+      "title": "Nov 4 \u00b7 Battery margin warning",
+      "source": "Lithium suppliers",
+      "direction": "negative",
+      "affected": [
+        "TSLA"
+      ],
+      "reason": "Sample data: an earnings warning about battery input costs could squeeze vehicle margins.",
+      "confidence": "Low",
+      "category": "Supplier costs",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "P005",
+      "title": "Nov 4 \u00b7 Advertising earnings beat",
+      "source": "Advertising customers",
+      "direction": "positive",
+      "affected": [
+        "META"
+      ],
+      "reason": "Sample data: an advertising earnings beat could signal stronger customer spending.",
+      "confidence": "Low",
+      "category": "Customer demand",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "P006",
+      "title": "Nov 4 \u00b7 Hot CPI scenario",
+      "source": "Consumer economy",
+      "direction": "negative",
+      "affected": [
+        "AAPL",
+        "TSLA"
+      ],
+      "reason": "Sample data: hotter CPI could increase borrowing costs and weaken discretionary demand.",
+      "confidence": "Low",
+      "category": "Macro conditions",
+      "date": "2026-11-04"
+    }
+  ],
+  "data_label": "Sample data"
+}

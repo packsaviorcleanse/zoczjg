@@ -1,0 +1,3009 @@
+{
+  "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+  "source": "GDELT DOC 2.0 via gdelt-doc-api",
+  "query": "(fire OR explosion OR strike OR lawsuit OR recall OR \"export ban\" OR sanctions OR cyberattack OR \"earnings beat\" OR \"product launch\" OR \"raises guidance\" OR \"major contract\" OR \"rate cut\" OR \"supplier expansion\") sourcecountry:US &timespan=1w&maxrecords=250",
+  "events": [
+    {
+      "id": "78b04df0cf7d837da3ed",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.9news.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "d6be03dd1be6d0397b96",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.khou.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "eb86c2fdaf989e94677c",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.wthr.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "42f4e1aa2e8359393f84",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.10tv.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "c1e2711704cf1415b567",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.wnep.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "cc470309012797c9964b",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.11alive.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "efd07da1a6c83d7f485d",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.wltx.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "b0dd82cf69f767b48ca4",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.wkyc.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "bf33cdfff2d72725dc4f",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.ksdk.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "a97412e653688edd7122",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.cbs8.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "cab03c313eb5f031eab0",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.wwltv.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "7415e3d054d86920bee9",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.krem.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "927e5837aebcd8371d8b",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.firstcoastnews.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "ffbc2c3b0ee2750da0cc",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.wtol.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "39f7fc7552117bfcb6d4",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.kens5.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "7eb22110444206ebd099",
+      "date": "2026-12-02",
+      "title": "AG : Kentucky joins lawsuit against Dollar General alleging deceptive pricing",
+      "url": "https://www.wlwt.com/article/kentucky-dollar-general-lawsuit-deceptive-pricing/74581025",
+      "tickers": [
+        "DG"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "ca61be0499adab9a9619",
+      "date": "2026-12-04",
+      "title": "DoorDash says it was hit by cyberattack that used AI",
+      "url": "https://www.aol.com/articles/doordash-says-hit-cyberattack-used-004427000.html",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "5f2b14c0863f195121d0",
+      "date": "2026-12-02",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "https://www.wral.com/news/ap/a3b8f-google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "04f9f30b1f7d54bbe068",
+      "date": "2026-12-03",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "https://www.chicagotribune.com/2026/12/02/google-lawsuit-over-ai-in-schools/",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "cb9894ad0732932b04f2",
+      "date": "2026-12-02",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "https://www.clickondetroit.com/business/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "c683552dec6f65e33141",
+      "date": "2026-12-02",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "http://www.thegazette.com/news/national/google-faces-lawsuit-from-parents-over-ai-in-schools/article_9e5f2013-7ae7-51f0-bcde-c94738aac11c.html",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "c8ac37aecc1b02ab0118",
+      "date": "2026-12-02",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "https://www.clickorlando.com/business/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "b98d4352098f5409244b",
+      "date": "2026-12-02",
+      "title": "Kentucky joins multi - state lawsuit against Dollar General",
+      "url": "https://www.wkyt.com/2026/12/01/kentucky-joins-multi-state-lawsuit-against-dollar-general/",
+      "tickers": [
+        "DG"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "929df1b7a8f974f60127",
+      "date": "2026-12-02",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "https://www.wsls.com/business/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "24ffcc5f8fcd1b8bc409",
+      "date": "2026-12-02",
+      "title": "Apple filed an amended complaint in its trade secrets lawsuit against OpenAI . ",
+      "url": "https://www.theverge.com/tech/1048513/apple-filed-an-amended-complaint-in-its-trade-secrets-lawsuit-against-openai",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "6f193286a796e2d617fa",
+      "date": "2026-12-02",
+      "title": "Securities Lawsuit Alert : Everest Group , Ltd . ( EG ) Investors May Contact ... ",
+      "url": "https://www.pr-inside.com/securities-lawsuit-alert-everest-group-ltd-eg-investors-may-contact-r5249661.htm",
+      "tickers": [
+        "EG"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "774c8758581565fb6ddb",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.localmemphis.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "84dc7cf1f13d0ae52d10",
+      "date": "2026-12-04",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "url": "https://www.whas11.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "tickers": [
+        "DASH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "e3513223e26d6d2fcc51",
+      "date": "2026-12-01",
+      "title": "INTC Shareholder Alert : Intel Corporation Securities Class Action Lawsuit ... ",
+      "url": "https://www.pr-inside.com/intc-shareholder-alert-intel-corporation-securities-class-action-lawsuit-r5249571.htm",
+      "tickers": [
+        "INTC"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-08T07:45:44.648672+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    }
+  ],
+  "status": "ok",
+  "raw_articles": [
+    {
+      "url": "https://www.cbsnews.com/news/u-s-military-strike-alleged-drug-boat-caribbean-killing-2-people/",
+      "url_mobile": "",
+      "title": "U . S . military destroys alleged drug boat in Caribbean Sea , killing 2 people",
+      "seendate": "20261207T114500Z",
+      "socialimage": "",
+      "domain": "cbsnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://247wallst.com/cards/ulta-beauty-q3-2026-earnings-ulta-01m8yvyqjz0jaab9v5eaz527b1",
+      "url_mobile": "",
+      "title": "Ulta Beauty Q3 2026 : Traffic Growth Powers a Clean Beat and Raised Guidance",
+      "seendate": "20261203T213000Z",
+      "socialimage": "https://247wallst.com/og/card/01m8yvyqjz0jaab9v5eaz527b1.png",
+      "domain": "247wallst.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.inforum.com/news/west-fargo/small-explosion-sparks-fire-at-south-elementary-school-construction-site-in-west-fargo",
+      "url_mobile": "",
+      "title": "Small explosion sparks fire at South Elementary School construction site in West Fargo",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/53/f1/fa5b732a47428d6b90e14c6c1652/fire-graphic.jpg",
+      "domain": "inforum.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/singapore/jurong-island-fire-silo-one-dead-6603921",
+      "url_mobile": "",
+      "title": "One dead , six injured after explosion at Jurong Island worksite",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://dam.mediacorp.sg/image/upload/s--osDpybB0--/c_crop,h_644,w_1146,x_0,y_963/c_fill,g_auto,h_338,w_600/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/04/img_7449.jpg?itok=SjgkMH20",
+      "domain": "channelnewsasia.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.twincities.com/2026/12/02/jail-explosion/",
+      "url_mobile": "",
+      "title": "A kettle explosion at a Tennessee jail kitchen injures 16 , including inmates and staff",
+      "seendate": "20261203T003000Z",
+      "socialimage": "https://www.twincities.com/wp-content/uploads/2026/12/Jail_Explosion_57673-1.jpg",
+      "domain": "twincities.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.citizensvoice.com/2026/12/02/jail-explosion/",
+      "url_mobile": "",
+      "title": "A kettle explosion at a Tennessee jail kitchen injures 16 , including inmates and staff",
+      "seendate": "20261203T023000Z",
+      "socialimage": "https://www.citizensvoice.com/wp-content/uploads/2026/12/Jail_Explosion_57673-1.jpg",
+      "domain": "citizensvoice.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7ny.com/post/brooklyn-bridge-car-fire-flames-erupt-vehicle-eastbound-side/20108925/",
+      "url_mobile": "https://abc7ny.com/amp/post/brooklyn-bridge-car-fire-flames-erupt-vehicle-eastbound-side/20108925/",
+      "title": "Brooklyn Bridge car fire : Flames erupt from vehicle on eastbound side",
+      "seendate": "20261202T043000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20108930_120126-wabc-bk-car-fire-img.jpg",
+      "domain": "abc7ny.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.mysuncoast.com/2026/12/02/two-people-recovering-after-fiery-sailboat-explosion-off-bradenton-beach/",
+      "url_mobile": "https://www.mysuncoast.com/2026/12/02/two-people-recovering-after-fiery-sailboat-explosion-off-bradenton-beach/?outputType=amp",
+      "title": "Two people recovering after fiery sailboat explosion off Bradenton Beach",
+      "seendate": "20261202T053000Z",
+      "socialimage": "https://gray-wwsb-prod.gtv-cdn.com/resizer/v2/JOCJXBSN5NHGLJNWS4VEUGWT2Q.jpg?auth=618dd462f68ea76958d14d8e63f29c90d66e659f6e79463673c06e7307479149&smart=true",
+      "domain": "mysuncoast.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/US/wireStory/kettle-explosion-tennessee-jails-kitchen-injures-16-including-138615057",
+      "url_mobile": "https://abcnews.com/amp/US/wireStory/kettle-explosion-tennessee-jails-kitchen-injures-16-including-138615057",
+      "title": "Kettle explosion in Tennessee jail kitchen injures 16 , including inmates and staff",
+      "seendate": "20261203T013000Z",
+      "socialimage": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.investors.com:443/research/biotech-stock-eton-pharmaceuticals-eton/",
+      "url_mobile": "",
+      "title": "Eton Stock Nears All - Time High As Earnings Surge 2 , 550 % | Investor Business Daily",
+      "seendate": "20261203T213000Z",
+      "socialimage": "https://www.investors.com/wp-content/uploads/2017/10/Stock-biotechLab-01-adobe.jpg",
+      "domain": "investors.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.rawstory.com/howard-lutnick-2678613973/",
+      "url_mobile": "https://www.rawstory.com/amp/howard-lutnick-2678613973-2678613973",
+      "title": "Trump admin  collective  setting up fall guy for growing tech scandal : ex - GOP congressman",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://www.rawstory.com/media-library/nvidia-ceo-jensen-huang-stands-next-to-secretary-of-commerce-howard-lutnick-as-president-donald-trump-announces-renovations-at-w.jpg?id=68823390&coordinates=0%2C166%2C0%2C167",
+      "domain": "rawstory.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nbclosangeles.com/news/local/adelanto-possible-lightning/3977385/",
+      "url_mobile": "https://www.nbclosangeles.com/news/local/adelanto-possible-lightning/3977385/?amp=1",
+      "title": "Adelanto property possibly struck by lightning",
+      "seendate": "20261202T063000Z",
+      "socialimage": "https://media.nbclosangeles.com/2026/12/adelanto-lightning.jpg?quality=85&strip=all",
+      "domain": "nbclosangeles.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wjla.com/features/i-team/botulism-infant-formula-medical-legal-battle-byheart-bill-marler-manufactuirng-baby-parents-outbreak-hospital-infants-intensive-care-fda-federal-gwu-perrigo-capitol-hill",
+      "url_mobile": "",
+      "title": "New court filings in botulism outbreak seek to expand lawsuit , name company founders",
+      "seendate": "20261202T003000Z",
+      "socialimage": "https://wjla.com/resources/media2/16x9/484/1320/0x100/90/72d37f3c-bb2b-4963-8ef4-d3a0e4862095-Screenshot20261130122629.png",
+      "domain": "wjla.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7chicago.com/post/contractor-matt-workman-cleaning-restoration-jailed-grundy-contempt-charge-dispute-lawsuit/20114464/",
+      "url_mobile": "https://abc7chicago.com/amp/post/contractor-matt-workman-cleaning-restoration-jailed-grundy-contempt-charge-dispute-lawsuit/20114464/",
+      "title": "Contractor Matt Workman of Workman Cleaning and Restoration jailed in Grundy Co . on contempt charge in restoration dispute lawsuit",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20115236_120326-wls-knowles-iteam-contractor-430p-vid.jpg",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newsweek.com/trump-war-friendly-fire-ukraine-russia-putin-12799425",
+      "url_mobile": "",
+      "title": "Trump War on Friendly Fire Should Extend to Ukraine",
+      "seendate": "20261207T114500Z",
+      "socialimage": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2296063918.jpg?&crop=1",
+      "domain": "newsweek.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.winknews.com/news/international/a-kettle-explosion-at-a-tennessee-jails-kitchen-injures-16-including-inmates-and-staff/article_2152d0b8-170b-5798-84af-59ce1b1ebc22.html",
+      "url_mobile": "",
+      "title": "A kettle explosion at a Tennessee jail kitchen injures 16 , including inmates and staff",
+      "seendate": "20261202T233000Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/winknews.com/content/tncms/custom/image/2c126f9c-bedd-11ef-8535-37037507a88a.png",
+      "domain": "winknews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc13.com/post/houston-spent-millions-fire-trucks-manufacturer-center-lawsuit-records-show/20115219/",
+      "url_mobile": "https://abc13.com/amp/post/houston-spent-millions-fire-trucks-manufacturer-center-lawsuit-records-show/20115219/",
+      "title": "Houston spent millions on fire trucks from manufacturer at center of lawsuit , records show",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20115175_120326-ktrk-TN-houston-fire-truck-img.png",
+      "domain": "abc13.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcbd.com/2026/11/30/college-board-is-latest-victim-possible-ai-hack-heres-what-info-could-be-risk/",
+      "url_mobile": "https://www.kcbd.com/2026/11/30/college-board-is-latest-victim-possible-ai-hack-heres-what-info-could-be-risk/?outputType=amp",
+      "title": "College Board says AI tools may have been used in cyberattack",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://gray-kcbd-prod.gtv-cdn.com/resizer/v2/PXO72UUDXBHVNHYMGX5X4UEYRE.jpg?auth=2806b06c6840decc7b5168311f0f7e557767e5a4cf2ae990e1a44ca5b4f28a6f&smart=true",
+      "domain": "kcbd.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.9news.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T061500Z",
+      "socialimage": "https://media.9news.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "9news.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.khou.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://media.khou.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "khou.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wthr.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://media.tegna-media.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "wthr.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.10tv.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://media.tegna-media.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "10tv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wnep.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T043000Z",
+      "socialimage": "https://media.tegna-media.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "wnep.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.11alive.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://media.11alive.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "11alive.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wltx.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T063000Z",
+      "socialimage": "https://media.wltx.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "wltx.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wkyc.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://media.wkyc.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "wkyc.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ksdk.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T063000Z",
+      "socialimage": "https://media.ksdk.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "ksdk.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.cbs8.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://media.cbs8.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "cbs8.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wwltv.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T061500Z",
+      "socialimage": "https://media.wwltv.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "wwltv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.krem.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://media.krem.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "krem.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://y94.com/2026/12/03/small-explosion-sparks-fire-at-west-fargo-elementary-school-construction-site/",
+      "url_mobile": "",
+      "title": "Small explosion sparks fire at West Fargo elementary school construction site",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/2431/files/2022/01/west-fargo-fire-truck-generic-night-shot.jpg",
+      "domain": "y94.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc13.com/post/sec-lsu-reach-resolution-ending-threat-expelling-school/20115097/",
+      "url_mobile": "",
+      "title": "SEC , LSU reach resolution , ending threat of expelling school",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20115076_120326-ktrk-TN-LSU-tiger-stadium-img.png",
+      "domain": "abc13.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.firstcoastnews.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://media.firstcoastnews.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "firstcoastnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wtol.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T061500Z",
+      "socialimage": "https://media.wtol.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "wtol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://cbs12.com/news/local/lightning-damages-fort-pierce-home-after-strike-hits-tree-no-injuries-reported-florida-news-local-news-florida-weather-news",
+      "url_mobile": "",
+      "title": "Lightning damages Fort Pierce home after strike hits tree , no injuries reported",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://cbs12.com/resources/media2/16x9/590/1320/0x51/90/014e3ee3-c8d6-43e2-b9e8-8014fa89c99b-929320115_1632870608882967_2401568820340892163_n.jpg",
+      "domain": "cbs12.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kens5.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://media.kens5.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "kens5.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.digitaljournal.com/article/canada-says-it-was-targeted-by-ai-enabled-cyberattack/",
+      "url_mobile": "",
+      "title": "Canada says it was targeted by  AI - enabled  cyberattack",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://www.digitaljournal.com/wp-content/uploads/2022/03/Servers-AFP-1K.jpeg",
+      "domain": "digitaljournal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+      "url_mobile": "",
+      "title": "Fire kills five at Russia main nuclear weapons research centre",
+      "seendate": "20261204T110000Z",
+      "socialimage": "https://images.euronews.com/articles/stories/10/02/01/99/1200x675_cmsv2_8e45fa94-0ab1-5d14-9ce1-7f073c3b3e3c-10020199.jpg",
+      "domain": "euronews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.investors.com/research/ibd-stock-of-the-day/crowdstrike-stock-crwd-artificial-intelligence-cybersecurity-battle-intensifies/",
+      "url_mobile": "",
+      "title": "CrowdStrike Stock : Cybersecurity Firm Fortifies For AI Hacker Battle",
+      "seendate": "20261203T213000Z",
+      "socialimage": "https://www.investors.com/wp-content/uploads/2026/12/sotd-for-12-03-2026-desktop.png",
+      "domain": "investors.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.investors.com:443/research/ibd-stock-of-the-day/crowdstrike-stock-crwd-artificial-intelligence-cybersecurity-battle-intensifies/",
+      "url_mobile": "",
+      "title": "CrowdStrike Stock : Cybersecurity Firm Fortifies For AI Hacker Battle",
+      "seendate": "20261203T213000Z",
+      "socialimage": "https://www.investors.com/wp-content/uploads/2026/12/sotd-for-12-03-2026-desktop.png",
+      "domain": "investors.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.sandiegouniontribune.com/2026/12/01/san-diego-police-sergeant-accused-in-lawsuit-of-coercing-sex-from-recruit-as-she-was-trying-to-get-hired/",
+      "url_mobile": "",
+      "title": "San Diego police sergeant accused in lawsuit of coercing sex from recruit as she was trying to get hired",
+      "seendate": "20261202T024500Z",
+      "socialimage": "",
+      "domain": "sandiegouniontribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theyeshivaworld.com/news/general/2631075/border-closed-estonia-shuts-all-land-crossings-with-russia-after-suspected-gru-sabotage.html",
+      "url_mobile": "",
+      "title": "BORDER CLOSED : Estonia Shuts All Land Crossings With Russia After Suspected GRU Sabotage",
+      "seendate": "20261202T040000Z",
+      "socialimage": "https://www.theyeshivaworld.com/wp-content/uploads/2026/12/images.jpeg",
+      "domain": "theyeshivaworld.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kfyrtv.com/2026/12/03/explosion-south-elementary-construction-site-west-fargo-injures-1-starts-small-roof-fire/",
+      "url_mobile": "https://www.kfyrtv.com/2026/12/03/explosion-south-elementary-construction-site-west-fargo-injures-1-starts-small-roof-fire/?outputType=amp",
+      "title": "Explosion at South Elementary construction site in West Fargo injures 1 , starts small roof fire",
+      "seendate": "20261204T061500Z",
+      "socialimage": "https://gray-kfyr-prod.gtv-cdn.com/resizer/v2/T6NQQANXORDA3NIPMLCKBUDKEI.png?auth=9a259da890c80e27b4d857417fc7ad47182ddb4d5576a8331cfdbce0c56eda40&smart=true",
+      "domain": "kfyrtv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newsweek.com/trump-administration-purchase-delaney-hall-oversight-concerns-12799369",
+      "url_mobile": "",
+      "title": "Trump Admin Purchase of Delaney Hall Sparks Oversight Concerns",
+      "seendate": "20261207T114500Z",
+      "socialimage": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2281416648.jpg?&crop=1",
+      "domain": "newsweek.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ofrm-shareholder-notice-once-upon-a-farm-investors-that-suffered-losses-are-reminded-of-bfa-laws-ongoing-securities-investigation-302953205.html",
+      "url_mobile": "",
+      "title": "OFRM Shareholder Notice : Once Upon a Farm Investors that Suffered Losses are Reminded of BFA Law Ongoing Securities Investigation",
+      "seendate": "20261201T113000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.localmemphis.com/article/news/local/shelby-county-corrections-explosion-update/522-01afbb5d-f060-46c0-bf7a-e7e9c4af56ee",
+      "url_mobile": "",
+      "title": "One still hospitalized after explosion at Shelby County corrections center injures 16",
+      "seendate": "20261204T003000Z",
+      "socialimage": "https://media.tegna-media.com/assets/WATN/images/bc1ffda8-71eb-4f1f-b4fb-bc84628d91d5/20261203T234804/bc1ffda8-71eb-4f1f-b4fb-bc84628d91d5_1920x1080.jpg",
+      "domain": "localmemphis.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.gdnonline.com:443/Details/1414736/Russian-strikes-kill-19-and-damage-German-embassy-",
+      "url_mobile": "",
+      "title": "World News : Russian strikes kill 19 and damage German embassy",
+      "seendate": "20261203T003000Z",
+      "socialimage": "https://www.gdnonline.com/gdnimages/20261203%5C20261203_010457_0.jpg",
+      "domain": "gdnonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.sun-sentinel.com/2026/12/01/discord-lawsuit/",
+      "url_mobile": "",
+      "title": "Discord sued by California family alleging child met predator there and was raped",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://www.sun-sentinel.com/wp-content/uploads/2026/12/202611302054MCT_____PHOTO____BIZ-CALIF-DISCORD-LAWSUIT-FILEPIC-DMT.jpg",
+      "domain": "sun-sentinel.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.orlandosentinel.com/2026/12/01/discord-lawsuit/",
+      "url_mobile": "",
+      "title": "Discord sued by California family alleging child met predator there and was raped",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://www.orlandosentinel.com/wp-content/uploads/2026/12/202611302054MCT_____PHOTO____BIZ-CALIF-DISCORD-LAWSUIT-FILEPIC-DMT.jpg",
+      "domain": "orlandosentinel.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nbcphiladelphia.com/news/local/lawsuit-business-failed-to-screen-workers-in-deadly-pennsylvania-home-invasion/4506482/",
+      "url_mobile": "https://www.nbcphiladelphia.com/news/local/lawsuit-business-failed-to-screen-workers-in-deadly-pennsylvania-home-invasion/4506482/?amp=1",
+      "title": "Lawsuit : Business failed to screen workers in deadly home invasion \u2013 NBC10 Philadelphia",
+      "seendate": "20261203T013000Z",
+      "socialimage": "https://media.nbcphiladelphia.com/2024/12/image-2-7.png",
+      "domain": "nbcphiladelphia.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.citizensvoice.com/2026/12/01/discord-lawsuit/",
+      "url_mobile": "",
+      "title": "Discord sued by California family alleging child met predator there and was raped",
+      "seendate": "20261202T043000Z",
+      "socialimage": "https://www.citizensvoice.com/wp-content/uploads/2026/12/202611302054MCT_____PHOTO____BIZ-CALIF-DISCORD-LAWSUIT-FILEPIC-DMT.jpg",
+      "domain": "citizensvoice.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.localmemphis.com/article/news/local/shelby-county-corrections-facility-explosion/522-c1471f6e-5d32-4538-985f-6d16b719eba3",
+      "url_mobile": "",
+      "title": "16 injured in an explosion at Shelby County Corrections facility",
+      "seendate": "20261203T003000Z",
+      "socialimage": "https://media.tegna-media.com/assets/WATN/images/d7c8bb5f-c228-48f5-9029-4bf8b1ea5e19/20261202T203323/d7c8bb5f-c228-48f5-9029-4bf8b1ea5e19_1920x1080.jpg",
+      "domain": "localmemphis.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.rawstory.com/delaney-hall-2678590249/",
+      "url_mobile": "https://www.rawstory.com/amp/delaney-hall-2678590249-2678590249",
+      "title": "Horrifying conditions inside infamous New Jersey ICE center detailed in lawsuit",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://www.rawstory.com/media-library/federal-law-enforcement-clears-an-entry-point-for-vehicles-to-delaney-hall-during-ongoing-protests-against-u-s-immigration-and.jpg?id=66883857&coordinates=0%2C166%2C0%2C167",
+      "domain": "rawstory.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.thetimes-tribune.com/2026/12/01/discord-lawsuit/",
+      "url_mobile": "",
+      "title": "Discord sued by California family alleging child met predator there and was raped",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://www.thetimes-tribune.com/wp-content/uploads/2026/12/202611302054MCT_____PHOTO____BIZ-CALIF-DISCORD-LAWSUIT-FILEPIC-DMT.jpg",
+      "domain": "thetimes-tribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.foxnews.com/media/appeals-court-rejects-bbc-bid-dismiss-trump-10b-lawsuit-paving-way-trial",
+      "url_mobile": "https://www.foxnews.com/media/appeals-court-rejects-bbc-bid-dismiss-trump-10b-lawsuit-paving-way-trial.amp",
+      "title": "BBC loses bid to end Trump $10 billion defamation lawsuit on appeal",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://static.foxnews.com/foxnews.com/content/uploads/2025/11/trump-bbc-lawsuit-fox-news-2.jpg",
+      "domain": "foxnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/2/800136815/community/murdoch-sues-trump-to-recoup-a-million-dollars-in-legal-fees-for-trumps-bogus-defamation-lawsuit/",
+      "url_mobile": "",
+      "title": "TRUMP BOGUS LAWSUIT Could Cost Him a Million Dollars in Court - Ordered Legal Fees",
+      "seendate": "20261203T003000Z",
+      "socialimage": "https://www.dailykos.com/wp-content/uploads/sites/2/images/869717/original/trump-murdoch-bitch.jpg",
+      "domain": "dailykos.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcrg.com/2026/12/01/family-deported-iowa-woman-plans-sue-homeland-security/",
+      "url_mobile": "https://www.kcrg.com/2026/12/01/family-deported-iowa-woman-plans-sue-homeland-security/?outputType=amp",
+      "title": "Family of deported Iowa woman plans to sue Homeland Security",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://gray-kcrg-prod.gtv-cdn.com/resizer/v2/Q5DL5XI7CRACHANC4AVLRAMFBU.jpg?auth=4087289b17c793a1b79d9e805545a57822e9265fe355300f263babb120545345&smart=true",
+      "domain": "kcrg.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.azfamily.com/2026/12/02/arizona-immigration-judge-says-she-was-fired-after-photo-with-folk-singer-activist/",
+      "url_mobile": "",
+      "title": "Arizona immigration judge says she was fired after photo with folk singer and activist",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://gray-kpho-prod.gtv-cdn.com/resizer/v2/WSVKM4MXFNGTJNLPDDZR3P5AJY.png?auth=5e94bb710d378003e55daa74576cfe618655e10e9be0d018459f94fbbe0c567e&smart=true",
+      "domain": "azfamily.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/investor-deadline-gildan-activewear-inc-gil-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-december-14-2026-deadline-302955763.html",
+      "url_mobile": "",
+      "title": "INVESTOR DEADLINE : Gildan Activewear Inc . ( GIL ) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before December 14 , 2026 Deadline",
+      "seendate": "20261203T003000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/US/wireStory/immigration-judge-fired-after-photo-folk-singer-activist-138585156",
+      "url_mobile": "https://abcnews.com/amp/US/wireStory/immigration-judge-fired-after-photo-folk-singer-activist-138585156",
+      "title": "Immigration judge says she was fired after photo with folk singer and activist Joan Baez",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/Entertainment/wireStory/immigration-judge-fired-after-photo-folk-singer-activist-138585157",
+      "url_mobile": "https://abcnews.com/amp/Entertainment/wireStory/immigration-judge-fired-after-photo-folk-singer-activist-138585157",
+      "title": "Immigration judge says she was fired after photo with folk singer and activist Joan Baez",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wlwt.com/article/kentucky-dollar-general-lawsuit-deceptive-pricing/74581025",
+      "url_mobile": "",
+      "title": "AG : Kentucky joins lawsuit against Dollar General alleging deceptive pricing",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/051d259b-77fc-467c-b69c-ec329b2a305e.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wlwt.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.republicanherald.com/2026/12/02/jail-explosion/",
+      "url_mobile": "",
+      "title": "A kettle explosion at a Tennessee jail kitchen injures 16 , including inmates and staff",
+      "seendate": "20261203T013000Z",
+      "socialimage": "https://www.republicanherald.com/wp-content/uploads/2026/12/Jail_Explosion_57673-1.jpg",
+      "domain": "republicanherald.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wtoc.com/2026/12/03/lawsuit-challenges-georgia-rep-elect-david-dilleys-eligibility-over-nevada-absentee-ballot/",
+      "url_mobile": "https://www.wtoc.com/2026/12/03/lawsuit-challenges-georgia-rep-elect-david-dilleys-eligibility-over-nevada-absentee-ballot/?outputType=amp",
+      "title": "Lawsuit challenges Georgia Rep .- elect David Dilley eligibility over Nevada absentee ballot",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://gray-wtoc-prod.gtv-cdn.com/resizer/v2/PCJHMF7DJVGPRL5FZOQJN24LDI.png?auth=6c2e26d8b1c8c3e421f579f9536298e6e46203f564e18e4e9cd0100d3b278cbd&smart=true",
+      "domain": "wtoc.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.westword.com/news/fired-csu-athletic-director-sues-school-alleges-retaliation-40969985/",
+      "url_mobile": "",
+      "title": "Fired CSU athletic director sues school , alleges retaliation",
+      "seendate": "20261203T033000Z",
+      "socialimage": "https://www.westword.com/wp-content/uploads/sites/2/2026/12/932943222_1460020186279765_8036482971346568488_n.jpeg",
+      "domain": "westword.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newsweek.com/could-california-drivers-get-money-back-over-allegedly-inflated-gas-prices-12784541",
+      "url_mobile": "",
+      "title": "Could California Drivers Get Money Back Over Allegedly Inflated Gas Prices ? ",
+      "seendate": "20261202T053000Z",
+      "socialimage": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP091202023890.jpg?&crop=1",
+      "domain": "newsweek.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wjhg.com/2026/12/02/florida-ag-files-lawsuit-against-major-medical-marijuana-companies-cites-deception-marketing/",
+      "url_mobile": "https://www.wjhg.com/2026/12/02/florida-ag-files-lawsuit-against-major-medical-marijuana-companies-cites-deception-marketing/?outputType=amp",
+      "title": "Florida AG files lawsuit against major medical marijuana companies , cites deception of marketing",
+      "seendate": "20261203T003000Z",
+      "socialimage": "https://gray-wjhg-prod.gtv-cdn.com/resizer/v2/ZNFMYXOASZDRDPFOEZJ6KGQBWM.png?auth=d2f02051524f0835b758076d439ea7e79e4782ca8e558db5c39f7832860c07b7&smart=true",
+      "domain": "wjhg.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.inforum.com/news/fargo/white-nationalist-group-must-pay-100k-in-fargo-vandalism-lawsuit",
+      "url_mobile": "",
+      "title": "White nationalist group must pay $100K in Fargo vandalism lawsuit",
+      "seendate": "20261207T114500Z",
+      "socialimage": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/73/ac/ee32f8c54860a31b0145d10b4e99/one-of-the-damaged-murals-that-was-taken-down-at-international-market-plaza-on-main-avenue-on-sunday-sept. 18, 2022.jpg",
+      "domain": "inforum.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nypost.com/2026/12/01/us-news/california-sues-truck-stop-giant-for-ripping-off-drivers-at-the-pump/",
+      "url_mobile": "",
+      "title": "California sues truck - stop giant for  ripping off  drivers at the pump",
+      "seendate": "20261201T203000Z",
+      "socialimage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42286327.jpg?quality=75&strip=all",
+      "domain": "nypost.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aol.com/articles/huang-hot-seat-politics-desk-233709000.html",
+      "url_mobile": "",
+      "title": "Huang in the hot seat : From the Politics Desk",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://hermes.media.static.aol.com/media/2026/12/04/84f589c7-0c20-352b-a2aa-6c7b17889aad/cb3cdb49-746e-4de8-bb5d-2aab8cc52b75.jpg",
+      "domain": "aol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nbcnews.com/politics/politics-news/huang-hot-seat-politics-desk-rcna612731",
+      "url_mobile": "",
+      "title": "Huang in the hot seat : From the Politics Desk",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261203-Jensen-Huang-ew-343p-6394ef.jpg",
+      "domain": "nbcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.gdnonline.com:443/Details/1414857",
+      "url_mobile": "",
+      "title": "World News : Russian air strike on Kyiv shopping mall kills four",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://www.gdnonline.com/gdnimages/20261204%5C20261204_022941_0.jpg",
+      "domain": "gdnonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wtol.com/article/news/local/ohio/advocates-fight-federal-plan-fracking-ohio-wayne-national-forest/530-975c806d-4ad4-4474-8e9b-da8913cc8a0c",
+      "url_mobile": "",
+      "title": "Environmental advocates sue over oil and gas drilling in Ohio only national forest",
+      "seendate": "20261206T160000Z",
+      "socialimage": "https://media.wtol.com/assets/WBNS/images/d3ba5050-3ff0-403b-a5aa-7606c768f449/20260720T224406/d3ba5050-3ff0-403b-a5aa-7606c768f449_1920x1080.jpg",
+      "domain": "wtol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ktvb.com/article/news/local/idaho/former-caldwell-police-chief-sues-city-mayor-alleging-retaliation-and-harassment/277-98f50081-3507-42aa-b9e3-c37b8fd7e715",
+      "url_mobile": "",
+      "title": "Former Caldwell police chief sues city and mayor",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://media.ktvb.com/assets/KTVB/images/4e9c4532-aa36-40ff-a6ca-b6e5fde665c5/20260812T043518/4e9c4532-aa36-40ff-a6ca-b6e5fde665c5_1920x1080.jpg",
+      "domain": "ktvb.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pressherald.com/2026/12/01/maine-joins-lawsuit-after-feds-move-to-mandate-immigration-checks-for-housing-assistance/",
+      "url_mobile": "",
+      "title": "Maine joins lawsuit after feds move to mandate immigration checks for housing assistance",
+      "seendate": "20261202T024500Z",
+      "socialimage": "",
+      "domain": "pressherald.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html",
+      "url_mobile": "",
+      "title": "Torrez files lawsuit over Grok - generated images | Local News",
+      "seendate": "20261201T203000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/santafenewmexican.com/content/tncms/assets/v3/editorial/2/da/2dadb0cf-e071-4eb6-a847-0ef32a948411/6b0f0605e484e.preview.jpg?crop=1265%2C664%2C0%2C486",
+      "domain": "santafenewmexican.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wxii12.com/article/netanyahu-strikes-iran-failed-us-support-officals-say/74574579",
+      "url_mobile": "",
+      "title": "Netanyahu backed off from striking Iran this week after failing to get US support , officials say",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/213c66c8-598b-43f4-9a2f-a52f8a90b6fd.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wxii12.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.fox10phoenix.com/news/ermias-mitchell-north-carolina-dental-anesthesia-death-lawsuit",
+      "url_mobile": "https://www.fox10phoenix.com/news/ermias-mitchell-north-carolina-dental-anesthesia-death-lawsuit.amp",
+      "title": "Parents sue North Carolina dental center after 2 - year - old dies",
+      "seendate": "20261203T213000Z",
+      "socialimage": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1280/720/screenshot-2026-12-03-at-11.24.04-am.png?ve=1&tl=1",
+      "domain": "fox10phoenix.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.abajournal.com/news/article/cybersecurity-incident-causes-cook-county-circuit-court-paper-only-switch",
+      "url_mobile": "",
+      "title": "  Cybersecurity incident  causes circuit court paper - only switch",
+      "seendate": "20261201T213000Z",
+      "socialimage": "https://www.abajournal.com/images/main_images/data_breach.jpg",
+      "domain": "abajournal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nypost.com/2026/12/02/us-news/orthodox-jewish-families-sue-gavin-newsom-over-special-education-religious-instruction-ban/",
+      "url_mobile": "",
+      "title": "Orthodox Jewish families sue Gavin Newsom over special education religious instruction ban",
+      "seendate": "20261203T033000Z",
+      "socialimage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150738628.jpg?quality=75&strip=all",
+      "domain": "nypost.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wbez.org/politics/2026/12/01/trump-midway-blitz-ice-deportation",
+      "url_mobile": "",
+      "title": "Judge dismisses Illinois lawsuit over Trump deportation blitz in Chicago , saying it came too late",
+      "seendate": "20261202T040000Z",
+      "socialimage": "https://chorus-production-cst-web.s3.us-east-1.amazonaws.com/brightspot/56/4e/375b5c63412c9574ad8a484f761e/aptopix-federal-enforcement-illinois.jpg",
+      "domain": "wbez.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickondetroit.com/business/2026/12/02/truck-stop-company-pilot-drove-up-california-gas-prices-state-says/",
+      "url_mobile": "",
+      "title": "Truck stop company Pilot drove up California gas prices , state says",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/LPNYS4KUXJC7JMXW5LX6WSR6OQ.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "domain": "clickondetroit.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nypost.com/2026/12/03/opinion/las-next-city-attorney-must-explain-public-safety-staffer-who-dislikes-cops-prisons-and-calling-911/",
+      "url_mobile": "",
+      "title": "LA next city attorney must explain public safety staffer who dislikes cops , prisons \u2013 and calling 911",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150891656.jpg?quality=75&strip=all",
+      "domain": "nypost.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wbrz.com/news/judge-dismisses-second-lawsuit-over-400-million-hyundai-dock-financing-ahead-of-key-port-meeting",
+      "url_mobile": "",
+      "title": "Judge dismisses second lawsuit over $400 million Hyundai dock financing ahead of key port meeting",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://dcer237tfveol.cloudfront.net/v2/E1ImBOszXqaqf3wXf-keUACsIVhEEmDsAkZO1aA0T9SKZJXbW0dwdHn9oH66siwvGBrqwYCj2UiGnvyvZGuFfItH9n_UbAQI-Om5GjrtzUhA",
+      "domain": "wbrz.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave",
+      "url_mobile": "",
+      "title": "A 30 - Year Movie of Tycho Supernova Expanding Blast Wave",
+      "seendate": "20261201T203000Z",
+      "socialimage": "https://www.universetoday.com/article_images/tycho_lg_20261201_163445.jpg",
+      "domain": "universetoday.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickorlando.com/business/2026/12/02/truck-stop-company-pilot-drove-up-california-gas-prices-state-says/",
+      "url_mobile": "",
+      "title": "Truck stop company Pilot drove up California gas prices , state says",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/LPNYS4KUXJC7JMXW5LX6WSR6OQ.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "domain": "clickorlando.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wosu.org/arts-culture/2026-12-01/junior-league-says-a-new-nonprofit-will-restore-historic-kelton-house-one-year-after-fire",
+      "url_mobile": "https://www.wosu.org/arts-culture/2026-12-01/junior-league-says-a-new-nonprofit-will-restore-historic-kelton-house-one-year-after-fire?_amp=true",
+      "title": "Junior League says a new nonprofit will restore historic Kelton House one year after fire",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://npr-brightspot.s3.amazonaws.com/1a/df/ea3144e647aa82458942ca827479/1025-haunted-houses-8.jpg",
+      "domain": "wosu.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.firerescue1.com/fire-chief/pa-fire-chief-who-helped-lead-flight-93-mine-rescue-responses-to-step-down-after-45-years",
+      "url_mobile": "",
+      "title": "Somerset fire chief Jim Clark to retire after 45 years",
+      "seendate": "20261205T213000Z",
+      "socialimage": "https://k1-prod-lexipol.s3.us-east-2.amazonaws.com/brightspot/03/be/e82168a34e639bbfce023693bd3e/pa-fire-chief-who-helped-lead-flight-93-mine-rescue-responses-to-step-down-after-45-years.jpg",
+      "domain": "firerescue1.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/alhc-shareholder-notice-alignment-healthcare-investors-that-suffered-losses-are-reminded-of-bfa-laws-ongoing-securities-fraud-investigation-302953153.html",
+      "url_mobile": "",
+      "title": "ALHC Shareholder Notice : Alignment Healthcare Investors that Suffered Losses are Reminded of BFA Law Ongoing Securities Fraud Investigation",
+      "seendate": "20261201T113000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aol.com/articles/doordash-says-hit-cyberattack-used-004427000.html",
+      "url_mobile": "",
+      "title": "DoorDash says it was hit by cyberattack that used AI",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://hermes.media.static.aol.com/media/2026/12/04/77882449-d6d8-3965-82b2-58acee24e03d/606eee15-d27d-4dd9-871a-f9d671725160.jpg",
+      "domain": "aol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wral.com/news/ap/a3b8f-google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "url_mobile": "",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://images.wral.com/6845fd2e-99f3-5630-8f0f-2bf93cd05193",
+      "domain": "wral.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.chicagotribune.com/2026/12/02/google-lawsuit-over-ai-in-schools/",
+      "url_mobile": "",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "seendate": "20261203T023000Z",
+      "socialimage": "https://www.chicagotribune.com/wp-content/uploads/2026/11/AI-Lawsuit_94174_7b8792.jpg",
+      "domain": "chicagotribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickondetroit.com/business/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "url_mobile": "",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AKRYQPUERBBFJHRS3XS7XD2JXA.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "domain": "clickondetroit.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsls.com/business/2026/12/02/truck-stop-company-pilot-drove-up-california-gas-prices-state-says/",
+      "url_mobile": "",
+      "title": "Truck stop company Pilot drove up California gas prices , state says",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/LPNYS4KUXJC7JMXW5LX6WSR6OQ.jpg?api_key=wsls_8c3a4bc35af7684e",
+      "domain": "wsls.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://thegrio.com/2026/12/01/tyler-perry-derek-dixon-lawsuit-dismissed/",
+      "url_mobile": "",
+      "title": "$260 million lawsuit against Tyler Perry dropped on same day $77 million sexual assault suit is dismissed",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://thegrio.com/wp-content/uploads/2026/12/GettyImages-2304375829.jpg",
+      "domain": "thegrio.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.thegazette.com/news/national/google-faces-lawsuit-from-parents-over-ai-in-schools/article_9e5f2013-7ae7-51f0-bcde-c94738aac11c.html",
+      "url_mobile": "",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/custom/image/50cb9843-d559-417a-b66a-17dbf6d1881e.png",
+      "domain": "thegazette.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.9news.com/article/news/local/csu-ad-john-weber-lawsuit-hours-before-firing/73-3aba0455-5ae1-4916-a565-739cf912ac89",
+      "url_mobile": "",
+      "title": "Now - former CSU AD John Weber files suit hours before firing , day after termination of Jim Mora",
+      "seendate": "20261204T061500Z",
+      "socialimage": "https://media.9news.com/assets/KUSA/images/bc697e18-6037-4bfe-a2c6-0d10ce65fcf8/20261203T194455/bc697e18-6037-4bfe-a2c6-0d10ce65fcf8_1920x1080.jpg",
+      "domain": "9news.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/US/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584206",
+      "url_mobile": "https://abcnews.com/amp/US/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584206",
+      "title": "Truck stop company Pilot drove up California gas prices , state says",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://i.abcnewsfe.com/a/9e2e2bf2-9e68-45c0-85f0-465fb40f2a3c/wirestory_0fef3c36aa313ea2babf15330ce5c713_16x9.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/Business/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584213",
+      "url_mobile": "https://abcnews.com/amp/Business/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584213",
+      "title": "Truck stop company Pilot drove up California gas prices , state says",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://i.abcnewsfe.com/a/9e2e2bf2-9e68-45c0-85f0-465fb40f2a3c/wirestory_0fef3c36aa313ea2babf15330ce5c713_16x9.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.stlmag.com/news/federal-suit-parking-fines-bevis-schock/",
+      "url_mobile": "",
+      "title": "Lawsuit seeks to stop St . Louis city from collecting any payment for parking tickets",
+      "seendate": "20261202T003000Z",
+      "socialimage": "https://cdn.stlmag.com/uploads/2026/07/parking-mobile-app.webp",
+      "domain": "stlmag.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickorlando.com/business/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "url_mobile": "",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AKRYQPUERBBFJHRS3XS7XD2JXA.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "domain": "clickorlando.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickondetroit.com/business/2026/12/03/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions/",
+      "url_mobile": "",
+      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+      "seendate": "20261204T063000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AXXZ3IWJVJCQ5OIVBMPHFPVVCQ.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "domain": "clickondetroit.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.channel3000.com/news/its-a-stem-project-man-charged-for-rocket-explosion-that-led-to-shelter-in-place/article_de7815ac-7c68-5ba4-b65e-7532f5e2d732.html",
+      "url_mobile": "",
+      "title": "  It a STEM project : Man charged for rocket explosion that led to shelter - in - place at school",
+      "seendate": "20261203T013000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/channel3000.com/content/tncms/assets/v3/editorial/8/4d/84dfe273-ab10-5500-9c26-dff556c52e5f/6b10a40e73869.image.jpg?crop=636%2C334%2C0%2C8",
+      "domain": "channel3000.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kbtx.com/2026/12/01/brianna-aguileras-family-continues-seek-answers-one-year-after-her-death/",
+      "url_mobile": "https://www.kbtx.com/2026/12/01/brianna-aguileras-family-continues-seek-answers-one-year-after-her-death/?outputType=amp",
+      "title": "Brianna Aguilera family continues to seek answers one year after her death",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://gray-kbtx-prod.gtv-cdn.com/resizer/v2/4WVJ2J4VYNCURMNQQ3KD2MIFDM.png?auth=790f403472907c2357dda4ed6cb810dd9ddf0ff1773c1dc75b8948911b79d6e2&smart=true",
+      "domain": "kbtx.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://econotimes.com/OpenAI-s-GPT-6-2-Astra-Completes-All-12-Tests-in-AISI-s-Most-Challenging-Cyber-Range-1782301",
+      "url_mobile": "",
+      "title": "OpenAI GPT - 6 . 2 Astra Completes All 12 Tests in AISI Most Challenging Cyber Range",
+      "seendate": "20261201T203000Z",
+      "socialimage": "https://f1.econotimes.com/article-media/articles/8ae2327520530479844fce56516acb5f1b451fb0335e73173c6e44b20d986a24.webp",
+      "domain": "econotimes.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wkyt.com/2026/12/01/kentucky-joins-multi-state-lawsuit-against-dollar-general/",
+      "url_mobile": "https://www.wkyt.com/2026/12/01/kentucky-joins-multi-state-lawsuit-against-dollar-general/?outputType=amp",
+      "title": "Kentucky joins multi - state lawsuit against Dollar General",
+      "seendate": "20261202T043000Z",
+      "socialimage": "https://gray-wkyt-prod.gtv-cdn.com/resizer/v2/JXRNC5VO4VBRRDAUGX6UFHUCTM.jpg?auth=4d9f65fd7ca7ca3de00396b4ef5e3ef6df8c984aeadfe61823ab430cc06a4ee2&smart=true",
+      "domain": "wkyt.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.citizensvoice.com/2026/12/03/sexual-misconduct-tyler-perry/",
+      "url_mobile": "",
+      "title": "Accusers end their sexual assault claims against Tyler Perry",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://www.citizensvoice.com/wp-content/uploads/2026/12/Sexual_Misconduct_Tyler_Perry_6924_.jpg",
+      "domain": "citizensvoice.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wmtw.com/article/netanyahu-strikes-iran-failed-us-support-officals-say/74574579",
+      "url_mobile": "",
+      "title": "Netanyahu backed off from striking Iran this week after failing to get US support , officials say",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/213c66c8-598b-43f4-9a2f-a52f8a90b6fd.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wmtw.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.dailycamera.com/2026/12/03/sexual-misconduct-tyler-perry/",
+      "url_mobile": "",
+      "title": "Accusers end their sexual assault claims against Tyler Perry",
+      "seendate": "20261203T233000Z",
+      "socialimage": "https://www.dailycamera.com/wp-content/uploads/2026/12/Sexual_Misconduct_Tyler_Perry_6924_.jpg",
+      "domain": "dailycamera.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsls.com/business/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "url_mobile": "",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AKRYQPUERBBFJHRS3XS7XD2JXA.jpg?api_key=wsls_8c3a4bc35af7684e",
+      "domain": "wsls.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/whats-next-for-build-a-bear-workshop-inc-shareholders-after-27-26-stock-drop-glancy-prongay-wolke--rotter-llp-explains-securities-fraud-class-action-lead-plaintiff-deadline-302956875.html",
+      "url_mobile": "",
+      "title": "What Next for Build - A - Bear Workshop , Inc . Shareholders After 27 . 26 % Stock Drop ? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline",
+      "seendate": "20261203T213000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.insidermonkey.com/news/fervo-energy-frvo-powers-up-with-massive-17-gain-whats-going-on-1872950/",
+      "url_mobile": "",
+      "title": "Fervo Energy ( FRVO ) Powers Up With Massive 17 % Gain . What Going On ? ",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://d2gr5kl7dt2z3t.cloudfront.net/blog/wp-content/uploads/2026/05/20212606/pexels-mizunokozuki-13802127.jpg",
+      "domain": "insidermonkey.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newyorker.com/magazine/2026/12/14/claire-foy-reads-the-fine-print",
+      "url_mobile": "",
+      "title": "Claire Foy Reads the Fine Print",
+      "seendate": "20261205T123000Z",
+      "socialimage": "https://media.newyorker.com/photos/6b13436d984c2089747791b6/16:9/w_1280,c_limit/r50855.png",
+      "domain": "newyorker.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1190talkradio.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims",
+      "seendate": "20261203T233000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1190talkradio.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kfyi.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims",
+      "seendate": "20261203T233000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kfyi.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://newstalk1230.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims",
+      "seendate": "20261203T233000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "newstalk1230.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://newsradiowkcy.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims | NewsRadio WKCY",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "newsradiowkcy.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://khvhradio.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "khvhradio.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://newsradio1290wtks.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "newsradio1290wtks.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://943wsc.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "943wsc.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1150wima.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1150wima.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kxic.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims | Sports Radio 800 KXIC",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kxic.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://ktok.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "ktok.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wiba.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "wiba.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://newsradio1049.iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims/",
+      "url_mobile": "",
+      "title": "Judge Approves $35M Epstein Settlement With Victims",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b11e1ade817ef3f3366ff2d?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "newsradio1049.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.investmentwatchblog.com/ai-can-break-into-a-hardened-network-in-hours-canada-britain-and-europe-are-already-dealing-with-the-fallout-this-is-moving-way-too-fast/",
+      "url_mobile": "",
+      "title": "AI can break into a hardened network in hours . Canada , Britain and Europe are already dealing with the fallout . This is moving way too fast . ",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://www.investmentwatchblog.com/wp-content/uploads/2026/12/AI-can-break-into-a-hardened-network-in-hours.-Canada-Britain-and-Europe-are-already-dealing-with-the-fallout.-This-is-moving-way-too-fast_1237677_26beb.jpg",
+      "domain": "investmentwatchblog.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.fox34.com/2026/11/30/college-board-is-latest-victim-possible-ai-hack-heres-what-info-could-be-risk/",
+      "url_mobile": "",
+      "title": "College Board says AI tools may have been used in cyberattack",
+      "seendate": "20261202T003000Z",
+      "socialimage": "https://gray-kjtv-prod.gtv-cdn.com/resizer/v2/PXO72UUDXBHVNHYMGX5X4UEYRE.jpg?auth=2806b06c6840decc7b5168311f0f7e557767e5a4cf2ae990e1a44ca5b4f28a6f&smart=true",
+      "domain": "fox34.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.dailynews.com/2026/12/01/parents-of-nbc-telemundo-reporter-killed-in-chatsworth-helicopter-crash-file-wrongful-death-lawsuit/",
+      "url_mobile": "",
+      "title": "Parents of NBC / Telemundo reporter killed in Chatsworth helicopter crash file wrongful - death lawsuit",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://www.dailynews.com/wp-content/uploads/2026/09/LDN-COPTER-CRASH-MARCINIW-0916-07.jpg",
+      "domain": "dailynews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.sun-sentinel.com/2026/12/01/trump-eisenkot-phone-call/",
+      "url_mobile": "",
+      "title": "Trump says he and Eisenkot are on the  same wavelength  on Iran",
+      "seendate": "20261201T213000Z",
+      "socialimage": "https://www.sun-sentinel.com/wp-content/uploads/2026/12/Israel_Politics__3_63-1.jpg",
+      "domain": "sun-sentinel.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://seekingalpha.com/news/4678441-california-sues-berkshire-owned-pilot-travel-centers-for-alleged-price-gouging",
+      "url_mobile": "",
+      "title": "California sues Berkshire - owned Pilot Travel Centers for alleged price gouging",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1873473282/image_1873473282.jpg?io=getty-c-og",
+      "domain": "seekingalpha.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.zerohedge.com/political/ukraine-fighting-spills-natos-backyard-wargame-shows-estonia-invasion-would-be-bloodbath",
+      "url_mobile": "",
+      "title": "Ukraine Fighting Spills Into NATO Backyard As Wargame Shows Estonia Invasion Would Be Bloodbath",
+      "seendate": "20261205T213000Z",
+      "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/41439303-78c0-46f4-acb0-3bbabdd3bd59_9cb0b9f0_80.jpg?itok=y0TWBMkF",
+      "domain": "zerohedge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://article.wn.com/view/2026/12/02/Trump_Removes_Longtime_Sanctions_on_Azerbaijan_r/",
+      "url_mobile": "",
+      "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+      "seendate": "20261202T033000Z",
+      "socialimage": "",
+      "domain": "article.wn.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://mynewsla.com/business/2026/12/01/parents-sue-over-fatal-nbc4-news-helicopter-crash/",
+      "url_mobile": "",
+      "title": "Parents Sue Over Fatal NBC4 News Helicopter Crash",
+      "seendate": "20261201T223000Z",
+      "socialimage": "https://i0.wp.com/mynewsla.com/wp-content/uploads/2021/10/MNLA-Facebook.jpg?fit=640%2C360&ssl=1",
+      "domain": "mynewsla.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nj1015.com/ixp/397/p/college-board-hack-sat-students-steps/",
+      "url_mobile": "",
+      "title": "SAT Company Hack : What Students Should Do Before Saturday Test",
+      "seendate": "20261202T233000Z",
+      "socialimage": "https://townsquare.media/site/397/files/2026/12/attachment-sat-practice-test.jpg?&q=75&format=natural",
+      "domain": "nj1015.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://worldtribune.com/sen-blumenthal-openly-threatens-supreme-court-ahead-of-ruling-on-popular-ar-15s/",
+      "url_mobile": "",
+      "title": "Sen . Blumenthal openly threatens Supreme Court ahead of ruling on popular AR - 15s",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://worldtribune.com/wp-content/uploads/2026/12/ar15scotus.jpg",
+      "domain": "worldtribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://fox11online.com/news/nation-world/jared-kushner-sues-author-who-wrote-book-alleging-he-accepted-billions-in-bribe-money-vanity-fair-florida-west-palm-beach-rrt",
+      "url_mobile": "",
+      "title": "Jared Kushner sues author who wrote book alleging he accepted billions in bribe money",
+      "seendate": "20261203T223000Z",
+      "socialimage": "https://fox11online.com/resources/media2/16x9/5500/1320/0x64/90/1ba98021-f373-4813-8920-e888183216e4-GettyImages2305351159.jpg",
+      "domain": "fox11online.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kbench.com/?q=node/283802",
+      "url_mobile": "https://m.kbench.com/?q=node/283802",
+      "title": "\uc560\ud50c \u00b7 \uc624\ud508AI \uc18c\uc1a1\uc804 \uaca9\ud654 \u2026 481\uac74 \uc601\uc5c5\ube44\ubc00 \ub3c4\uc6a9 \uacf5\ubc29",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://images.kbench.com/kbench/article/thumbnail/283802_thumb.jpg",
+      "domain": "kbench.com",
+      "language": "Korean",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsls.com/news/world/2026/12/01/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-the-same-wavelength-on-iran/",
+      "url_mobile": "",
+      "title": "Trump says he and Israeli opposition leader Eisenkot are on the  same wavelength  on Iran",
+      "seendate": "20261201T213000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/6A4CJEDC6BA4TLSFPCQX5IE36Q.jpg?api_key=wsls_8c3a4bc35af7684e",
+      "domain": "wsls.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.thetimes-tribune.com/2026/12/03/employee-of-closed-sharon-hospital-sues-parent-firm-tenor-and-its-nepa-hospitals-for-wages-benefits/",
+      "url_mobile": "",
+      "title": "Employee of closed Sharon hospital sues parent firm Tenor and its NEPA hospitals for wages , benefits",
+      "seendate": "20261203T213000Z",
+      "socialimage": "https://www.thetimes-tribune.com/wp-content/uploads/2026/11/STT-L-REGIONAL-11214.jpg",
+      "domain": "thetimes-tribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kitv.com/news/national/accusers-end-their-sexual-assault-claims-against-tyler-perry/article_4ecb5441-ee97-50b6-baa7-ebd900bd1508.html",
+      "url_mobile": "",
+      "title": "Accusers end their sexual assault claims against Tyler Perry",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/kitv.com/content/tncms/assets/v3/editorial/b/53/b5342626-7425-4415-baad-1c9733e63e8b/6b11d29a150ba.image.jpg?crop=1024%2C538%2C0%2C82",
+      "domain": "kitv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aol.com/articles/judge-extends-block-arch-siding-064317000.html",
+      "url_mobile": "",
+      "title": "Judge extends block on arch , siding with veterans and Kennedy family",
+      "seendate": "20261204T110000Z",
+      "socialimage": "https://hermes.media.transform.aol.com/0a96885a82ce87fbb28334c2f80058029b85c6cf/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/04/ed5eafcf-52c0-3f12-9e7f-6d70d1d3a18d/941781c0-0618-4101-80ca-3b1e3c737a22.png",
+      "domain": "aol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wfaa.com/article/news/local/mckinney-leaders-authorize-recall-election/287-48ac9584-57e4-4c27-8264-d91e0ed14cf8",
+      "url_mobile": "",
+      "title": "McKinney leaders authorize recall election ordinance",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://media.wfaa.com/assets/WFAA/images/7c15b867-119b-41d9-8546-79339375114d/20261125T000912/7c15b867-119b-41d9-8546-79339375114d_1920x1080.jpg",
+      "domain": "wfaa.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7chicago.com/story/christa-pike-fights-solitary-isolation-failed-execution-tennessee/20106258/",
+      "url_mobile": "",
+      "title": "Christa Pike fights solitary isolation after failed execution in Tennessee",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/19887385_092926-cc-ap-tenn-death-row-img.png",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://econotimes.com/U-S-Agencies-Warn-China-Decrees-Raise-Legal-Risks-for-American-Firms-1782388",
+      "url_mobile": "",
+      "title": "U . S . Agencies Warn China Decrees Raise Legal Risks for American Firms",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://f1.econotimes.com/article-media/articles/1085b4c01830308ff9a0661dd620cec42c57edd93370115baae93f3f245f5271.webp",
+      "domain": "econotimes.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/levi-korsinsky-notifies-up-fintech-holding-limited-tigr-shareholders-r5249658.htm",
+      "url_mobile": "",
+      "title": "Levi & Korsinsky Notifies UP Fintech Holding Limited ( TIGR ) Shareholders ... ",
+      "seendate": "20261202T024500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/levi-korsinsky-notifies-gildan-activewear-inc-gil-shareholders-r5250078.htm",
+      "url_mobile": "",
+      "title": "Levi & Korsinsky Notifies Gildan Activewear Inc . ( GIL ) Shareholders ... ",
+      "seendate": "20261203T023000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/tenx-shareholder-alert-tenax-therapeutics-inc-securities-class-action-r5250076.htm",
+      "url_mobile": "",
+      "title": "TENX Shareholder Alert : Tenax Therapeutics , Inc . Securities Class Action ... ",
+      "seendate": "20261203T023000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/tenx-investor-alert-securities-class-action-against-tenax-therapeutics-r5250397.htm",
+      "url_mobile": "",
+      "title": "TENX Investor Alert : Securities Class Action Against Tenax Therapeutics , ... ",
+      "seendate": "20261204T013000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/tenax-therapeutics-inc-tenx-securities-class-action-investors-r5250470.htm",
+      "url_mobile": "",
+      "title": "Tenax Therapeutics , Inc . ( TENX ) Securities Class Action : Investors ... ",
+      "seendate": "20261204T110000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1048513/apple-filed-an-amended-complaint-in-its-trade-secrets-lawsuit-against-openai",
+      "url_mobile": "",
+      "title": "Apple filed an amended complaint in its trade secrets lawsuit against OpenAI . ",
+      "seendate": "20261202T040000Z",
+      "socialimage": "",
+      "domain": "theverge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.dailybreeze.com/2026/12/01/parents-of-nbc-telemundo-reporter-killed-in-chatsworth-helicopter-crash-file-wrongful-death-lawsuit/",
+      "url_mobile": "",
+      "title": "Parents of NBC / Telemundo reporter killed in Chatsworth helicopter crash file wrongful - death lawsuit",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://www.dailybreeze.com/wp-content/uploads/2026/09/LDN-COPTER-CRASH-MARCINIW-0916-07.jpg",
+      "domain": "dailybreeze.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://ktul.com/news/nation-world/federal-judge-approves-35-million-epstein-estate-settlement-with-alleged-victims-new-york-congress-doj-president-trump-rrt",
+      "url_mobile": "",
+      "title": "Federal judge approves $35 million Epstein estate settlement with alleged victims",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://ktul.com/resources/media2/16x9/3200/1320/0x124/90/1a5a211b-c61e-4c29-ac75-6500bed743dd-GettyImages1154618940.jpg",
+      "domain": "ktul.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.gdnonline.com:443/Details/1414721",
+      "url_mobile": "",
+      "title": "International Business : UAE branches of UBL face US wrath",
+      "seendate": "20261202T233000Z",
+      "socialimage": "https://www.gdnonline.com/gdnimages/20261202%5C20261202230749U5E74TITNFIUTGNEBUSK62JZQ4.jpg",
+      "domain": "gdnonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.gdnonline.com:443/Details/1414721/UAE-branches-of-UBL-face-US-wrath",
+      "url_mobile": "",
+      "title": "International Business : UAE branches of UBL face US wrath",
+      "seendate": "20261203T003000Z",
+      "socialimage": "https://www.gdnonline.com/gdnimages/20261202%5C20261202230749U5E74TITNFIUTGNEBUSK62JZQ4.jpg",
+      "domain": "gdnonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.presstelegram.com/2026/12/01/parents-of-nbc-telemundo-reporter-killed-in-chatsworth-helicopter-crash-file-wrongful-death-lawsuit/",
+      "url_mobile": "",
+      "title": "Parents of NBC / Telemundo reporter killed in Chatsworth helicopter crash file wrongful - death lawsuit",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://www.presstelegram.com/wp-content/uploads/2026/09/LDN-COPTER-CRASH-MARCINIW-0916-07.jpg",
+      "domain": "presstelegram.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/12/03/federal-court-expands-transgender-troops-challenge-to-military-ban/",
+      "url_mobile": "",
+      "title": "Federal court expands transgender troop challenge to military ban",
+      "seendate": "20261203T233000Z",
+      "socialimage": "https://www.washingtonblade.com/content/files/2026/01/20260113_outside_US_Supreme_Court_building_following_oral_arguments_insert_c_Washington_Blade_by_Michael_Key.jpg",
+      "domain": "washingtonblade.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/rosen-leading-investor-counsel-encourages-trip-com-group-limited-r5249628.htm",
+      "url_mobile": "",
+      "title": "ROSEN , LEADING INVESTOR COUNSEL , Encourages Trip . com Group Limited ... ",
+      "seendate": "20261202T003000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/rosen-leading-investor-counsel-encourages-medline-inc-investors-r5250394.htm",
+      "url_mobile": "",
+      "title": "ROSEN , LEADING INVESTOR COUNSEL , Encourages Medline Inc . Investors ... ",
+      "seendate": "20261204T013000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.zerohedge.com/ai/now-its-doordash-ai-armed-hackers-are-breaking-everything-and-grabbing-customers-addresses",
+      "url_mobile": "",
+      "title": "Now It DoorDash : AI - Armed Hackers Are Breaking Into Everything ... And Grabbing Customer Addresses",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/Realistic%20Open%20DoorDash%20Bag%20And%20Receipt.png?itok=8qMFjNiz",
+      "domain": "zerohedge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wkyc.com/article/news/local/lorain-county/uaw-president-shawn-fain-lorain-county-jfs-workers-picket-lines-longest-public-sector-union-strike-us-history/95-873e5477-274f-45ed-84ab-674efcf0136b",
+      "url_mobile": "",
+      "title": "UAW President Shawn Fain joins Lorain County JFS workers on picket lines amid longest public - sector strike in US history",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://media.wkyc.com/assets/WKYC/images/fcb88b79-652e-4008-bfa2-ea5fd10c61a9/20261204T002352/fcb88b79-652e-4008-bfa2-ea5fd10c61a9_1080x1920.jpg",
+      "domain": "wkyc.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.thegazette.com/news/world/series-of-car-bombs-shake-north-central-mexico-as-cartel-turf-war-rages/article_18050903-3a76-5b36-a275-bd8ee5984f93.html",
+      "url_mobile": "",
+      "title": "Series of car bombs shake north - central Mexico as cartel turf war rages",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/c/aa/caa84556-0aa9-5135-a701-06628c71a1f9/6b0f33ff83a67.image.jpg?crop=1600%2C840%2C0%2C112",
+      "domain": "thegazette.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/securities-lawsuit-alert-everest-group-ltd-eg-investors-may-contact-r5249661.htm",
+      "url_mobile": "",
+      "title": "Securities Lawsuit Alert : Everest Group , Ltd . ( EG ) Investors May Contact ... ",
+      "seendate": "20261202T024500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/lost-money-on-build-a-bear-workshop-inc-bbw-contact-levi-korsinsky-r5249662.htm",
+      "url_mobile": "",
+      "title": "Lost Money on Build - A - Bear Workshop , Inc . ( BBW )? Contact Levi & Korsinsky ... ",
+      "seendate": "20261202T024500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/lost-money-on-nvidia-corporation-nvda-contact-levi-korsinsky-for-r5249624.htm",
+      "url_mobile": "",
+      "title": "Lost Money on NVIDIA Corporation ( NVDA )? Contact Levi & Korsinsky For ... ",
+      "seendate": "20261202T003000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/mntk-investor-alert-montauk-renewables-inc-securities-class-action-r5250093.htm",
+      "url_mobile": "",
+      "title": "MNTK Investor Alert : Montauk Renewables , Inc . Securities Class Action ... ",
+      "seendate": "20261203T033000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/class-action-filed-against-the-chemours-company-cc-alleging-securities-r5250090.htm",
+      "url_mobile": "",
+      "title": "Class Action Filed Against The Chemours Company ( CC ) Alleging Securities ... ",
+      "seendate": "20261203T033000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/lost-money-on-build-a-bear-workshop-inc-bbw-contact-levi-korsinsky-r5249972.htm",
+      "url_mobile": "",
+      "title": "Lost Money on Build - A - Bear Workshop , Inc . ( BBW )? Contact Levi & Korsinsky ... ",
+      "seendate": "20261202T233000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/montauk-renewables-inc-mntk-class-action-lawsuit-levi-korsinsky-r5250391.htm",
+      "url_mobile": "",
+      "title": "Montauk Renewables , Inc . ( MNTK ) Class Action Lawsuit : Levi & Korsinsky ... ",
+      "seendate": "20261204T013000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.foxnews.com/world/christmas-markets-holiday-crowds-terror-targets-europe-uk-officials-warn",
+      "url_mobile": "https://www.foxnews.com/world/christmas-markets-holiday-crowds-terror-targets-europe-uk-officials-warn.amp",
+      "title": "UK issues travel warning over terrorist threat to Europe Christmas markets",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/EUROPE-CHRISTMAS-TERRORISM-WARNING-TRAVEL-4.jpg",
+      "domain": "foxnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://deadline.com/2026/12/jared-kushner-sues-simon-schuster-1237239909/",
+      "url_mobile": "",
+      "title": "Jared Kushner Sues Simon & Schuster Over Book Claims ; Publisher Backs Author",
+      "seendate": "20261203T213000Z",
+      "socialimage": "https://deadline.com/wp-content/uploads/2026/12/Princes-and-Thieves-Jared-Kushner-and-Mohamed-Bin-Zayeds-Secret-Plot-to-Remake-the-Middle-East.jpg",
+      "domain": "deadline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/kgc-shareholder-notice-kinross-gold-investors-that-suffered-losses-are-reminded-of-the-january-5-deadline-in-the-pending-securities-fraud-class-action-302953196.html",
+      "url_mobile": "",
+      "title": "KGC Shareholder Notice : Kinross Gold Investors that Suffered Losses are Reminded of the January 5 Deadline in the Pending Securities Fraud Class Action",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://mmx.prnewswire.com/media/MS2037078/Kinross-Picture.jpg?id=OA3106491&p=facebook",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.foxbusiness.com/economy/bottled-sparkling-water-recalled-nationwide-over-laceration-hazard",
+      "url_mobile": "https://www.foxbusiness.com/economy/bottled-sparkling-water-recalled-nationwide-over-laceration-hazard.amp",
+      "title": "Sparkling water brand recalls glass bottles over potential cut hazard",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/01/0/0/water-bottles-stocking-up.jpg?ve=1&tl=1",
+      "domain": "foxbusiness.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
+      "url_mobile": "",
+      "title": "IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment",
+      "seendate": "20261205T213000Z",
+      "socialimage": "https://www.theyeshivaworld.com/wp-content/uploads/2026/02/AP26036140080120.jpg",
+      "domain": "theyeshivaworld.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://comicbook.com/comics/feature/dc-just-gave-us-a-look-at-the-human-side-of-the-batman-family-and-we-need-more-of-it/",
+      "url_mobile": "",
+      "title": "DC Just Gave Us a Look at the Human Side of the Batman Family , and We Need More of It",
+      "seendate": "20261202T040000Z",
+      "socialimage": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Batman-Bad-Seeds-Batgirl-in-ER.jpg",
+      "domain": "comicbook.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/rosen-a-top-ranked-law-firm-encourages-guggenheim-strategic-opportunities-r5250075.htm",
+      "url_mobile": "",
+      "title": "ROSEN , A TOP RANKED LAW FIRM , Encourages Guggenheim Strategic Opportunities ... ",
+      "seendate": "20261203T023000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/rosen-national-investor-counsel-encourages-guggenheim-strategic-opportunities-r5250402.htm",
+      "url_mobile": "",
+      "title": "ROSEN , NATIONAL INVESTOR COUNSEL , Encourages Guggenheim Strategic Opportunities ... ",
+      "seendate": "20261204T013000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ford-motor-company-investigation-notice-levi--korsinsky-notifies-investors-of-pending-investigation-into-ford-motor-company-f-302957411.html",
+      "url_mobile": "",
+      "title": "Ford Motor Company Investigation Notice : Levi & Korsinsky Notifies Investors of Pending Investigation Into Ford Motor Company ( F ) ",
+      "seendate": "20261204T013000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/levi-korsinsky-notifies-arbor-realty-trust-inc-abr-investors-r5249659.htm",
+      "url_mobile": "",
+      "title": "Levi & Korsinsky Notifies Arbor Realty Trust , Inc . ( ABR ) Investors ... ",
+      "seendate": "20261202T024500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/lost-money-on-alibaba-group-holding-limited-baba-contact-levi-r5249568.htm",
+      "url_mobile": "",
+      "title": "Lost Money on Alibaba Group Holding Limited ( BABA )? Contact Levi & ... ",
+      "seendate": "20261201T203000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/abr-shareholder-alert-arbor-realty-trust-inc-securities-class-action-r5249569.htm",
+      "url_mobile": "",
+      "title": "ABR Shareholder Alert : Arbor Realty Trust , Inc . Securities Class Action ... ",
+      "seendate": "20261201T203000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/millrose-properties-inc-mrp-securities-class-action-investors-r5250077.htm",
+      "url_mobile": "",
+      "title": "Millrose Properties , Inc . ( MRP ) Securities Class Action : Investors ... ",
+      "seendate": "20261203T023000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/mrp-upcoming-deadline-levi-korsinsky-alerts-millrose-properties-r5250390.htm",
+      "url_mobile": "",
+      "title": "MRP UPCOMING DEADLINE : Levi & Korsinsky Alerts Millrose Properties , ... ",
+      "seendate": "20261204T013000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.rawstory.com/geo-group/",
+      "url_mobile": "https://www.rawstory.com/amp/geo-group-2678589901",
+      "title": "Trump - aligned prison company blasted for  persistent attempt to avoid labor laws",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://www.rawstory.com/media-library/a-surveillance-camera-sits-outside-of-delaney-hall-a-1000-person-detention-center-operated-by-private-prison-company-geo-group.jpg?id=64953520&coordinates=0%2C166%2C0%2C167",
+      "domain": "rawstory.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wmur.com/article/nh-democrats-first-in-the-nation-primary-120326/74605403",
+      "url_mobile": "",
+      "title": "NH Democrats consider ways for candidates to avoid DNC sanctions",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://kubrick.htvapps.com/vidthumb/e9375b79-ab8f-4967-b4b7-b4868778dc4e/e27dde12-b666-47a4-9490-b70c8fd977c6.jpg?crop=0.811xw%3A0.809xh%3B0.0961xw%2C0",
+      "domain": "wmur.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nbcchicago.com/news/local/popular-snack-brand-recalls-granola-because-of-possible-peanut-contamination/4023487/",
+      "url_mobile": "https://www.nbcchicago.com/news/local/popular-snack-brand-recalls-granola-because-of-possible-peanut-contamination/4023487/?amp=1",
+      "title": "KIND recalls granola that may contain undeclared peanuts \u2013 NBC Chicago",
+      "seendate": "20261202T040000Z",
+      "socialimage": "https://media.nbcchicago.com/2020/07/AdobeStock_70053652_CROP.jpg?quality=85&strip=all",
+      "domain": "nbcchicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcbd.com/2026/12/01/tuesday-is-last-day-file-claims-amazon-settlement-totaling-more-than-300-million/",
+      "url_mobile": "",
+      "title": "Class action over company return practices totals more than $300 million",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://gray-kcbd-prod.gtv-cdn.com/resizer/v2/57KEYDYVP5FLXG3HVX766BMYBA.jpg?auth=8368eba00220049d2de0089297c3a04eac6d1e77cb5a7b4119c8c169397637e1&smart=true",
+      "domain": "kcbd.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kval.com/news/nation-world/federal-judge-approves-35-million-epstein-estate-settlement-with-alleged-victims-new-york-congress-doj-president-trump-rrt",
+      "url_mobile": "",
+      "title": "Federal judge approves $35 million Epstein estate settlement with alleged victims",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://kval.com/resources/media2/16x9/3200/1320/0x124/90/1a5a211b-c61e-4c29-ac75-6500bed743dd-GettyImages1154618940.jpg",
+      "domain": "kval.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.foxla.com/news/americans-warned-leave-volatile-nation-immediately-amid-terror-threats",
+      "url_mobile": "https://www.foxla.com/news/americans-warned-leave-volatile-nation-immediately-amid-terror-threats.amp",
+      "title": "Americans warned to leave volatile nation  immediately  amid terror threats",
+      "seendate": "20261203T013000Z",
+      "socialimage": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1280/720/gettyimages-2306830446-scaled.jpg?ve=1&tl=1",
+      "domain": "foxla.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.thegazette.com/news/national/trump-speaks-with-israeli-opposition-leader-gadi-eisenkot-and-other-mideast-news/article_25c2bcb1-0cfd-5b8b-b396-f0a5cfea6bcc.html",
+      "url_mobile": "",
+      "title": "Trump speaks with Israeli opposition leader Gadi Eisenkot , and other Mideast news",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/d/c8/dc8baba9-730a-549d-96f1-805b37fca52a/6b0e8e4ca4bd8.image.jpg?crop=7054%2C3703%2C0%2C499",
+      "domain": "thegazette.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.foxnews.com/media/blue-state-accused-unconstitutional-religious-discrimination-k-12-education-tax-credit",
+      "url_mobile": "https://www.foxnews.com/media/blue-state-accused-unconstitutional-religious-discrimination-k-12-education-tax-credit.amp",
+      "title": "Minnesota dads sue over religious ban on K - 12 education tax credits",
+      "seendate": "20261203T013000Z",
+      "socialimage": "https://static.foxnews.com/foxnews.com/content/uploads/2024/02/Minnesota-Capitol.jpg",
+      "domain": "foxnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.9news.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://media.9news.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "9news.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/lennar-corporation-len-securities-class-action-investors-with-losses-r5249629.htm",
+      "url_mobile": "",
+      "title": "Lennar Corporation ( LEN ) Securities Class Action : Investors With Losses ... ",
+      "seendate": "20261202T003000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/lost-money-on-o-i-glass-inc-oi-contact-levi-korsinsky-for-information-r5250091.htm",
+      "url_mobile": "",
+      "title": "Lost Money on O - I Glass , Inc . ( OI )? Contact Levi & Korsinsky For Information ... ",
+      "seendate": "20261203T033000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/bull-upcoming-deadline-levi-korsinsky-alerts-webull-corporation-r5250095.htm",
+      "url_mobile": "",
+      "title": "BULL UPCOMING DEADLINE : Levi & Korsinsky Alerts Webull Corporation ... ",
+      "seendate": "20261203T033000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/frvo-shareholder-alert-investors-with-losses-may-seek-to-lead-the-r5250072.htm",
+      "url_mobile": "",
+      "title": "FRVO Shareholder Alert : Investors With Losses May Seek to Lead The ... ",
+      "seendate": "20261203T023000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/lost-money-on-fervo-energy-company-frvo-contact-levi-korsinsky-r5250392.htm",
+      "url_mobile": "",
+      "title": "Lost Money on Fervo Energy Company ( FRVO )? Contact Levi & Korsinsky ... ",
+      "seendate": "20261204T013000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/oi-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-r5250471.htm",
+      "url_mobile": "",
+      "title": "OI Shareholder Alert : Investors With Losses May Seek to Lead the Class ... ",
+      "seendate": "20261204T110000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.khou.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://media.khou.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "khou.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/gil-shareholder-notice-gildan-investors-that-suffered-losses-are-reminded-of-the-december-14-deadline-in-the-pending-securities-fraud-class-action-302953146.html",
+      "url_mobile": "",
+      "title": "GIL Shareholder Notice : Gildan Investors that Suffered Losses are Reminded of the December 14 Deadline in the Pending Securities Fraud Class Action",
+      "seendate": "20261201T113000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wthr.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://media.tegna-media.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "wthr.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.10tv.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://media.tegna-media.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "10tv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wnep.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T043000Z",
+      "socialimage": "https://media.tegna-media.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "wnep.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.walb.com/2026/12/01/tuesday-is-last-day-file-claims-amazon-settlement-totaling-more-than-300-million/",
+      "url_mobile": "",
+      "title": "Class action over company return practices totals more than $300 million",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://gray-walb-prod.gtv-cdn.com/resizer/v2/57KEYDYVP5FLXG3HVX766BMYBA.jpg?auth=8368eba00220049d2de0089297c3a04eac6d1e77cb5a7b4119c8c169397637e1&smart=true",
+      "domain": "walb.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.11alive.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://media.11alive.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "11alive.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wkyc.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://media.wkyc.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "wkyc.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ksdk.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://media.ksdk.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "ksdk.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.localmemphis.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T053000Z",
+      "socialimage": "https://media.tegna-media.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "localmemphis.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.whas11.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "url_mobile": "",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "seendate": "20261204T043000Z",
+      "socialimage": "https://media.whas11.com/assets/CCT/images/cda2b3ac-5474-43b7-9c65-33537ca54620/cda2b3ac-5474-43b7-9c65-33537ca54620_1920x1080.jpg",
+      "domain": "whas11.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.cbs8.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://media.cbs8.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "cbs8.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wwltv.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T013000Z",
+      "socialimage": "https://media.wwltv.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "wwltv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wtae.com/article/trump-memorial-arch-blocked-by-federal-judge/74609702",
+      "url_mobile": "",
+      "title": "Second federal judge blocks Trump proposed memorial arch",
+      "seendate": "20261204T110000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/cc5d83c0-3d09-44cc-bfb6-a9acb21b6c5b.jpg?crop=1.00xw%3A0.815xh%3B0%2C0.0347xh",
+      "domain": "wtae.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.fox4news.com/news/us-issues-warning-american-businesses-china",
+      "url_mobile": "https://www.fox4news.com/news/us-issues-warning-american-businesses-china.amp",
+      "title": "US issues warning for American businesses operating with or doing business in China",
+      "seendate": "20261202T003000Z",
+      "socialimage": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1280/720/us-and-china-flags-.jpg?ve=1&tl=1",
+      "domain": "fox4news.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/levi-korsinsky-notifies-duolingo-inc-duol-shareholders-of-class-r5250396.htm",
+      "url_mobile": "",
+      "title": "Levi & Korsinsky Notifies Duolingo , Inc . ( DUOL ) Shareholders of Class ... ",
+      "seendate": "20261204T013000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://thecherrycreeknews.com/tag/mycolorado-app/",
+      "url_mobile": "",
+      "title": "myColorado app",
+      "seendate": "20261204T061500Z",
+      "socialimage": "",
+      "domain": "thecherrycreeknews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://thecherrycreeknews.com/tag/cyberattack/",
+      "url_mobile": "",
+      "title": "cyberattack",
+      "seendate": "20261204T061500Z",
+      "socialimage": "",
+      "domain": "thecherrycreeknews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://thecherrycreeknews.com/tag/experian/",
+      "url_mobile": "",
+      "title": "Experian \u2013 The Cherry Creek News",
+      "seendate": "20261204T061500Z",
+      "socialimage": "",
+      "domain": "thecherrycreeknews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://thecherrycreeknews.com/category/technology/",
+      "url_mobile": "",
+      "title": "Technology \u2013 The Cherry Creek News",
+      "seendate": "20261204T061500Z",
+      "socialimage": "",
+      "domain": "thecherrycreeknews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wmbfnews.com/2026/12/02/doc-antle-sues-virginia-officials-50-million-after-convictions-dismissed/",
+      "url_mobile": "https://www.wmbfnews.com/2026/12/02/doc-antle-sues-virginia-officials-50-million-after-convictions-dismissed/?outputType=amp",
+      "title": "Doc Antle sues Virginia officials for $50 million after convictions dismissed",
+      "seendate": "20261203T013000Z",
+      "socialimage": "https://gray-wmbf-prod.gtv-cdn.com/resizer/v2/6XXSVYOMB5AEFJ56P7RDSVIFTI.jpg?auth=81a21d46c35a9501655bb02985a175bab3d3e2cf5e60c6f565c013368f10c517&smart=true",
+      "domain": "wmbfnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nbcmontana.com/news/nation-world/federal-judge-approves-35-million-epstein-estate-settlement-with-alleged-victims-new-york-congress-doj-president-trump-rrt",
+      "url_mobile": "",
+      "title": "Federal judge approves $35 million Epstein estate settlement with alleged victims",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://nbcmontana.com/resources/media2/16x9/3200/1320/0x124/90/1a5a211b-c61e-4c29-ac75-6500bed743dd-GettyImages1154618940.jpg",
+      "domain": "nbcmontana.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.eonline.com/news/1438605/meghan-markle-has-fireplace-photo-with-prince-harry-in-u-k-home",
+      "url_mobile": "",
+      "title": "Meghan Markle Has Fireplace Photo With Prince Harry in U . K . Home",
+      "seendate": "20261204T063000Z",
+      "socialimage": "https://akns-images.eonline.com/eol_images/Entire_Site/20260819/15f2b11a-b82a-4aef-82a8-7d2d8299740a_1787176915.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+      "domain": "eonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.fox5atlanta.com/news/us-issues-warning-american-businesses-china",
+      "url_mobile": "https://www.fox5atlanta.com/news/us-issues-warning-american-businesses-china.amp",
+      "title": "US issues warning for American businesses operating with or doing business in China",
+      "seendate": "20261201T223000Z",
+      "socialimage": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1280/720/us-and-china-flags-.jpg?ve=1&tl=1",
+      "domain": "fox5atlanta.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.krem.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://media.krem.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "krem.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ptlo-shareholder-notice-portillos-investors-that-suffered-losses-are-reminded-of-the-january-11-deadline-in-the-pending-securities-fraud-class-action-302953208.html",
+      "url_mobile": "",
+      "title": "PTLO Shareholder Notice : Portillo Investors that Suffered Losses are Reminded of the January 11 Deadline in the Pending Securities Fraud Class Action",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://mmx.prnewswire.com/media/MS2040855/Portillos-CLASS-ACTION.jpg?id=OA3106519&p=facebook",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/baba-shareholder-notice-alibaba-investors-that-suffered-losses-are-reminded-of-the-january-19-deadline-in-the-pending-securities-fraud-class-action-302953129.html",
+      "url_mobile": "",
+      "title": "BABA Shareholder Notice : Alibaba Investors that Suffered Losses are Reminded of the January 19 Deadline in the Pending Securities Fraud Class Action",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://mmx.prnewswire.com/media/MS2040938/BABA-Picture.jpg?id=OA3106430&p=facebook",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/lulu-shareholder-notice-lululemon-investors-that-suffered-losses-are-reminded-of-the-january-4-deadline-in-the-pending-securities-fraud-class-action-302953199.html",
+      "url_mobile": "",
+      "title": "LULU Shareholder Notice : Lululemon Investors that Suffered Losses are Reminded of the January 4 Deadline in the Pending Securities Fraud Class Action",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://mmx.prnewswire.com/media/MS2037088/Lululemon-CLASS-ACTION.jpg?id=OA3106507&p=facebook",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/kinross-gold-corporation-kgc-shareholder-alert-lead-plaintiff-deadline-r5250467.htm",
+      "url_mobile": "",
+      "title": "Kinross Gold Corporation ( KGC ) Shareholder Alert : Lead Plaintiff Deadline ... ",
+      "seendate": "20261204T110000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ktvu.com/news/us-issues-warning-american-businesses-china",
+      "url_mobile": "https://www.ktvu.com/news/us-issues-warning-american-businesses-china.amp",
+      "title": "US issues warning for American businesses operating with or doing business in China",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1280/720/us-and-china-flags-.jpg?ve=1&tl=1",
+      "domain": "ktvu.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.firstcoastnews.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://media.firstcoastnews.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "firstcoastnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.fox13news.com/news/us-issues-warning-american-businesses-china",
+      "url_mobile": "https://www.fox13news.com/news/us-issues-warning-american-businesses-china.amp",
+      "title": "US issues warning for American businesses operating with or doing business in China",
+      "seendate": "20261201T223000Z",
+      "socialimage": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1280/720/us-and-china-flags-.jpg?ve=1&tl=1",
+      "domain": "fox13news.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.idahostatejournal.com/news/national/trump-speaks-with-israeli-opposition-leader-gadi-eisenkot-and-other-mideast-news/article_10c51b40-a12e-570a-aca5-51e6d78f7d84.html",
+      "url_mobile": "",
+      "title": "Trump speaks with Israeli opposition leader Gadi Eisenkot , and other Mideast news",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/idahostatejournal.com/content/tncms/assets/v3/editorial/7/61/761f014f-b349-564d-8fde-ca14c76a83d4/6b0e719e8eda6.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "idahostatejournal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/florida-attorney-general-sues-trulieve-curaleaf-and-four-other-marijuana-r5249988.htm",
+      "url_mobile": "",
+      "title": "Florida Attorney General Sues Trulieve , Curaleaf and Four Other Marijuana ... ",
+      "seendate": "20261202T233000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/aur-shareholder-notice-aurora-investors-that-suffered-losses-are-reminded-of-bfa-laws-ongoing-securities-fraud-investigation-302953161.html",
+      "url_mobile": "",
+      "title": "AUR Shareholder Notice : Aurora Investors that Suffered Losses are Reminded of BFA Law Ongoing Securities Fraud Investigation",
+      "seendate": "20261201T113000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/fun-shareholder-notice-six-flags-investors-that-suffered-losses-are-reminded-of-bfa-laws-ongoing-securities-fraud-investigation-302953187.html",
+      "url_mobile": "",
+      "title": "FUN Shareholder Notice : Six Flags Investors that Suffered Losses are Reminded of BFA Law Ongoing Securities Fraud Investigation",
+      "seendate": "20261201T113000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://bleacherreport.com/articles/25539996-ranking-top-10-nba-trade-targets-right-now-plus-landing-spots",
+      "url_mobile": "",
+      "title": "Ranking Top 10 NBA Trade Targets Right Now , Plus Landing Spots",
+      "seendate": "20261203T023000Z",
+      "socialimage": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/2026-12/br_sbs_rankings_16x9-copy-high-quality-(2).jpg",
+      "domain": "bleacherreport.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://pjmedia.com/matt-margolis/2026/12/01/huge-defeat-for-racist-dei-policies-as-faa-settles-obama-era-hiring-lawsuit-n4959908",
+      "url_mobile": "",
+      "title": "HUGE Defeat for Racist DEI Policies As FAA Settles Obama - Era Hiring Lawsuit",
+      "seendate": "20261201T213000Z",
+      "socialimage": "https://media.townhall.com/cdn/hodl/pj/images/up/2023/07/DEI-1200x630.jpg",
+      "domain": "pjmedia.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.alternet.org/trump-judge-sues-fired/",
+      "url_mobile": "https://www.alternet.org/amp/trump-judge-sues-fired-2678589015",
+      "title": "Judge tosses Trump admin effort to silence fellow jurist",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://www.alternet.org/media-library/judge-with-gavel-shutterstock.png?id=65112816&coordinates=0%2C38%2C0%2C39",
+      "domain": "alternet.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/2/800136701/community/rubio-warns-ukraine-war-could-metastasize-to-ther-countries-it-already-has/",
+      "url_mobile": "",
+      "title": "In a new pro - Putin push Rubio warns the Europeans the Ukraine war could  metastasize  to  other places  ",
+      "seendate": "20261203T003000Z",
+      "socialimage": "https://www.dailykos.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-02-at-4.57.54-PM.png",
+      "domain": "dailykos.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.boston.com/news/crime/2026/12/02/man-40-appears-in-court-after-allegedly-causing-explosion-at-marblehead-high-school-that-prompted-lockdown/",
+      "url_mobile": "",
+      "title": "Man , 40 , appears in court after allegedly causing explosion at Marblehead High School that prompted lockdown",
+      "seendate": "20261203T003000Z",
+      "socialimage": "https://www.boston.com/wp-content/uploads/2026/03/https___arcmigration-prdweb.bostonglobe.com_r_Boston_2011-2020_2019_06_04_BostonGlobe.com_Regional_Images_PlusNoConsent-69c05b1c64737-scaled.jpeg",
+      "domain": "boston.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/intc-shareholder-alert-intel-corporation-securities-class-action-lawsuit-r5249571.htm",
+      "url_mobile": "",
+      "title": "INTC Shareholder Alert : Intel Corporation Securities Class Action Lawsuit ... ",
+      "seendate": "20261201T203000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.zerohedge.com/energy/trumps-russian-diesel-deal-dead-last-tanker-turns-away-ny-coastline",
+      "url_mobile": "",
+      "title": "Trump Russian Diesel Deal Is Dead As Last Tanker Turns Away From NY Coastline",
+      "seendate": "20261203T013000Z",
+      "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/tankernj.jpg?itok=W44xWn5S",
+      "domain": "zerohedge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kens5.com/article/news/nation-world/recall-convertible-high-chairs-harpaa-fall-entrapment-risk/507-5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+      "url_mobile": "",
+      "title": "Convertible high chairs recalled over fall , entrapment risk",
+      "seendate": "20261204T033000Z",
+      "socialimage": "https://media.kens5.com/assets/CCT/images/f131fb11-5a05-41b4-b70d-ef135ef8f780/20261204T004935/f131fb11-5a05-41b4-b70d-ef135ef8f780_1920x1080.jpg",
+      "domain": "kens5.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wkyt.com/2026/12/02/uk-law-professor-allowed-return-classroom-following-investigation/",
+      "url_mobile": "",
+      "title": "UK law professor allowed to return to classroom following investigation",
+      "seendate": "20261202T043000Z",
+      "socialimage": "https://gray-wkyt-prod.gtv-cdn.com/resizer/v2/5VUEWUXJ2FHHFATPZDUK446OJ4.jpg?auth=028d2fff1865d3541d89517bdb2d141de7f75af88f52feb468539f94acf1c89c&smart=true",
+      "domain": "wkyt.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://truthout.org/articles/democrats-unveil-language-to-cut-off-funding-for-offensive-strikes-on-iran/",
+      "url_mobile": "",
+      "title": "Democrats Unveil Language to Cut Off Funding for  Offensive  Strikes on Iran",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://truthout.org/app/uploads/2026/12/2026_12-01-aircraft-carrier-1200x675.jpg",
+      "domain": "truthout.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/dox-shareholder-notice-amdocs-investors-that-suffered-losses-are-reminded-of-bfa-laws-ongoing-securities-fraud-investigation-302953179.html",
+      "url_mobile": "",
+      "title": "DOX Shareholder Notice : Amdocs Investors that Suffered Losses are Reminded of BFA Law Ongoing Securities Fraud Investigation",
+      "seendate": "20261201T113000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/cdnl-shareholder-notice-cardinal-infrastructure-investors-that-suffered-losses-are-reminded-of-bfa-laws-ongoing-securities-investigation-302953170.html",
+      "url_mobile": "",
+      "title": "CDNL Shareholder Notice : Cardinal Infrastructure Investors that Suffered Losses are Reminded of BFA Law Ongoing Securities Investigation",
+      "seendate": "20261201T113000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.investmentwatchblog.com/pick-washington-or-beijing-thats-where-this-is-heading-and-american-businesses-could-lose-everything-trying-to-keep-both-sides-happy-january-1-deadline-closes-in/",
+      "url_mobile": "",
+      "title": "Pick Washington or Beijing . That where this is heading , and American businesses could lose everything trying to keep both sides happy . January 1 deadline closes in . ",
+      "seendate": "20261203T023000Z",
+      "socialimage": "https://www.investmentwatchblog.com/wp-content/uploads/2026/12/Pick-Washington-or-Beijing.-Thats-where-this-is-heading-and-American-businesses-could-lose-everything-trying-to-keep-both-sides-happy.-January-1-deadline-closes-in_1237875_69a2e.jpg",
+      "domain": "investmentwatchblog.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wpsdlocal6.com/news/kentucky-ag-joins-other-states-in-suing-dollar-general-over-deceptive-pricing/article_4ad509e9-8406-4d1b-9f7c-f500ae2646f6.html",
+      "url_mobile": "",
+      "title": "Kentucky AG joins other states in suing Dollar General over deceptive pricing",
+      "seendate": "20261202T040000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/4/ad/4ad509e9-8406-4d1b-9f7c-f500ae2646f6/6b0f4ec30bf8f.preview.jpg?crop=1280%2C672%2C0%2C23",
+      "domain": "wpsdlocal6.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.dailypress.com/2026/12/03/detainees-on-hunger-strike-at-virginia-immigration-detention-facility/",
+      "url_mobile": "",
+      "title": "Detainees on hunger strike at Virginia immigration detention facility",
+      "seendate": "20261204T023000Z",
+      "socialimage": "https://www.dailypress.com/wp-content/uploads/2025/11/APphoto_Virus-Outbreak-Detention-Center-e1762015779365.jpg",
+      "domain": "dailypress.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.telemundopr.com/noticias/eeuu/ejecucion-peloton-fusilamiento-nidal-hasan-fort-hood/2866260/",
+      "url_mobile": "https://www.telemundopr.com/noticias/eeuu/ejecucion-peloton-fusilamiento-nidal-hasan-fort-hood/2866260/?amp=1",
+      "title": "El fusilamiento de Nidal Hasan en Texas \u2013 Telemundo Puerto Rico",
+      "seendate": "20261203T213000Z",
+      "socialimage": "https://media.telemundopr.com/2026/12/TLMD-hasan-peloton.jpg?quality=85&strip=all",
+      "domain": "telemundopr.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+      "url_mobile": "https://www.aljazeera.com/amp/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+      "title": "US F - 16 aircraft downed near Hormuz : What happened and how ? ",
+      "seendate": "20261205T123000Z",
+      "socialimage": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T064709Z_2001710865_RC2HZOAUUI53_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796472500.jpg",
+      "domain": "aljazeera.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    }
+  ]
+}

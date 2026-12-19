@@ -1,0 +1,2544 @@
+{
+  "retrieved_at": "2026-12-19T01:24:06.792072+00:00",
+  "source": "GDELT DOC 2.0 via gdelt-doc-api",
+  "query": "(fire OR explosion OR strike OR lawsuit OR recall OR \"export ban\" OR sanctions OR cyberattack OR \"earnings beat\" OR \"product launch\" OR \"raises guidance\" OR \"major contract\" OR \"rate cut\" OR \"supplier expansion\") sourcecountry:US &timespan=1w&maxrecords=250",
+  "events": [
+    {
+      "id": "4777a322fb28ef83ed13",
+      "date": "2026-12-16",
+      "title": "LEN Investors Have Opportunity to Lead Lennar Corporation Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/len-investors-have-opportunity-to-lead-lennar-corporation-securities-fraud-lawsuit-302969684.html",
+      "tickers": [
+        "LEN"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-19T01:24:06.792072+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "17fd08b402daa6b9e8cb",
+      "date": "2026-12-16",
+      "title": "LyondellBasell chemical plant fire near Houston prompts shelter in place",
+      "url": "https://www.foxnews.com/us/massive-fire-erupts-texas-chemical-plant-prompting-shelter-in-place-advisory",
+      "tickers": [
+        "LYB"
+      ],
+      "event_type": "factory_fire",
+      "sign": -1,
+      "severity": 0.8,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-19T01:24:06.792072+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    }
+  ],
+  "status": "ok",
+  "raw_articles": [
+    {
+      "url": "https://www.cleveland19.com/2026/12/11/alliance-industrial-building-fire-ruled-arson-investigators-seek-suspect/",
+      "url_mobile": "",
+      "title": "Alliance industrial building fire ruled arson ; investigators seek suspect",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://gray-woio-prod.gtv-cdn.com/resizer/v2/ACPQ5JT4TNFYPGQYDBIPGT4RSY.jpg?auth=6562c37895fb5597ddcecee8649b35bad54850ed289d7a878d505d7ac07cb891&smart=true",
+      "domain": "cleveland19.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.cleveland19.com/2026/12/12/vehicle-fire-shuts-down-i-90-east-height-rush-hour-cleveland/",
+      "url_mobile": "https://www.cleveland19.com/2026/12/12/vehicle-fire-shuts-down-i-90-east-height-rush-hour-cleveland/?outputType=amp",
+      "title": "Vehicle fire shuts down I - 90 East at the height of rush hour in Cleveland",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://gray-woio-prod.gtv-cdn.com/resizer/v2/4S6LHJEQMZFJ5EZKRSXWO3I5IU.png?auth=368fbb1dcafccb303ab16e1b38b99d28d68798200fcab43eb4fd69f9e5ff4dc9&smart=true",
+      "domain": "cleveland19.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wmur.com/article/ntsb-documents-nashua-explosion/74746833",
+      "url_mobile": "",
+      "title": "NTSB releases documents on Nashua explosion",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://kubrick.htvapps.com/vidthumb/5012fed4-799e-4dd4-9902-3647a57c6614/899a2355-650d-4e96-8bc4-a7c5787a79b7.jpg?crop=0.818xw%3A0.815xh%3B0.0717xw%2C0",
+      "domain": "wmur.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7.com/story/13-dead-1700-injured-blast-serbian-explosives-factory/20156826/",
+      "url_mobile": "",
+      "title": "13 dead , over 1 , 700 injured in blast at Serbian explosives factory",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20156845_121326-wls-gmaserbiaexplosionplantsun-n1-with-cc.jpg",
+      "domain": "abc7.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc30.com/story/13-dead-1700-injured-blast-serbian-explosives-factory/20156826/",
+      "url_mobile": "",
+      "title": "13 dead , over 1 , 700 injured in blast at Serbian explosives factory",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20156845_121326-wls-gmaserbiaexplosionplantsun-n1-with-cc.jpg",
+      "domain": "abc30.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/tcom-investor-alert-tripcom-group-limited-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-29-2027-deadline-302964145.html",
+      "url_mobile": "",
+      "title": "TCOM INVESTOR ALERT : Trip . com Group Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 29 , 2027 Deadline",
+      "seendate": "20261213T164500Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.fox13now.com/news/local-news/southern-utah/its-safe-to-drink-hildale-named-in-state-water-lawsuit-over-forever-chemicals",
+      "url_mobile": "",
+      "title": "  It safe to drink : Hildale named in state water lawsuit",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://cf.cdn.uplynk.com/ause1/slices/df6/ef205c0e5ea14d77944cbd6904335118/df6113be5f2d41a7884712a7b5840f23/poster_fe47571e5a374658878b046ea82ea180.jpg",
+      "domain": "fox13now.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wnyc.org/npr/nx-s1-6076340",
+      "url_mobile": "",
+      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/67/d8/6f6d44974cc7ad6fbfa116a4977f/ap22203539067633.jpg",
+      "domain": "wnyc.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wgal.com/article/city-of-lebanon-provides-update-on-december-11th-downtown-fire/74687242",
+      "url_mobile": "",
+      "title": "City of Lebanon provides update on December 11th downtown fire",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/8acf91b1-a15d-480e-824a-4ad00f1b588b.png?crop=1.00xw%3A0.961xh%3B0%2C0.0388xh",
+      "domain": "wgal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.medicaldaily.com/cpsc-cozycubbyco-magnets-preppy-goose-pajamas-recall-482570",
+      "url_mobile": "",
+      "title": "Parents Told to Stop Using Cozycubbyco Fish Fridge Magnets as Preppy Goose Recalls 831 Holiday Pajama Sets",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://d.medicaldaily.com/en/full/489995/fish-magnets.jpg",
+      "domain": "medicaldaily.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://it.euronews.com/2026/12/14/serbia-piccole-detonazioni-alla-fabbrica-di-armi-ed-esplosivi-di-baric-bloccano-i-soccorsi",
+      "url_mobile": "",
+      "title": "Serbia , piccole detonazioni alla fabbrica di armi ed esplosivi di Bari\u010d bloccano i soccorsi",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://images.euronews.com/articles/stories/10/03/38/41/1200x675_cmsv2_39b4a32d-4da3-5e53-820d-800a3a1bd578-10033841.jpg",
+      "domain": "it.euronews.com",
+      "language": "Italian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-guggenheim-strategic-opportunities-fund-gof-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-25-2027-deadline-302964135.html",
+      "url_mobile": "",
+      "title": "INVESTOR ALERT : Guggenheim Strategic Opportunities Fund ( GOF ) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 25 , 2027 Deadline",
+      "seendate": "20261213T164500Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wyff4.com/article/doechii-gotye-song-lawsuit-filed/74686971",
+      "url_mobile": "",
+      "title": "Doechii sued by singer Gotye for sample on her song  Anxiety  ",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/413a3810-5a55-48cc-922b-e6b04fb544af.jpg?crop=1.00xw%3A0.844xh%3B0%2C0",
+      "domain": "wyff4.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wbaltv.com/article/doechii-gotye-song-lawsuit-filed/74686971",
+      "url_mobile": "",
+      "title": "Doechii sued by singer Gotye for sample on her song  Anxiety  ",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/413a3810-5a55-48cc-922b-e6b04fb544af.jpg?crop=1.00xw%3A0.844xh%3B0%2C0",
+      "domain": "wbaltv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wgal.com/article/doechii-gotye-song-lawsuit-filed/74686971",
+      "url_mobile": "",
+      "title": "Doechii sued by singer Gotye for sample on her song  Anxiety  ",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/413a3810-5a55-48cc-922b-e6b04fb544af.jpg?crop=1.00xw%3A0.844xh%3B0%2C0",
+      "domain": "wgal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.goskagit.com/news/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/article_ae991a8a-b143-5429-ad21-7698a0a6e194.html",
+      "url_mobile": "",
+      "title": "British leader says Russia was behind a cyberattack on the united kingdom energy sector in June",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/goskagit.com/content/tncms/assets/v3/editorial/e/a9/ea98ae37-fbe7-500d-b860-ec8b45828e82/6b1f9c8e2a095.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "goskagit.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.oann.com/tech/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/",
+      "url_mobile": "",
+      "title": "AI companies sued by 4 states seeking more safety measures before  high - risk  technology is released \u2013 One America News Network",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://www.oann.com/wp-content/uploads/2026/12/protest.webp",
+      "domain": "oann.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.news4jax.com/entertainment/2026/12/11/doechii-sued-by-singer-gotye-who-says-in-10m-suit-he-hasnt-been-paid-for-sample-on-her-anxiety/",
+      "url_mobile": "",
+      "title": "Doechii sued by singer Gotye , who says in $10M suit he hasnt been paid for sample on her  Anxiety  ",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/VGKWM5MXR5F7RJWKEAYQH5P4RE.jpg?api_key=news4jax_3f10b25586458189",
+      "domain": "news4jax.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wdsu.com/article/new-orleans-ems-miracle-mississippi-ceremony/74697091",
+      "url_mobile": "",
+      "title": "New Orleans EMS Miracle on the Mississippi ceremony",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/6fac4440-d3aa-4ca8-8638-dd22dfe80f63.jpg?crop=1.00xw%3A0.317xh%3B0%2C0.204xh",
+      "domain": "wdsu.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.bostonherald.com/2026/12/11/gotye-doechii-lawsuit/",
+      "url_mobile": "",
+      "title": "Doechii sued by singer Gotye , who says in $10M suit he hasnt been paid for sample on her  Anxiety  ",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://www.bostonherald.com/wp-content/uploads/2026/12/Gotye_Doechii_Lawsuit_8_9_7-1.jpg",
+      "domain": "bostonherald.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.capeandislands.org/2026-12-16/nh-newhampshire-states-sue-ai-companies-over-safety",
+      "url_mobile": "https://www.capeandislands.org/2026-12-16/nh-newhampshire-states-sue-ai-companies-over-safety?_amp=true",
+      "title": "  They dont have appropriate precaution : NH among states suing AI companies over safety",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/c4/bb/b66950db4c8488d41195c6831433/ag-john-formella-2023-todd-bookman-photo.jpg",
+      "domain": "capeandislands.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302969666.html",
+      "url_mobile": "",
+      "title": "SRXH Investors Have Opportunity to Lead SRX Global Inc . f / k / a SRx Health Solutions , Inc . Securities Lawsuit",
+      "seendate": "20261216T211500Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wpde.com/news/nation-world/new-lawsuit-seeks-footage-of-ilhan-omar-home-search-as-court-records-reveal-special-search-judical-watch",
+      "url_mobile": "",
+      "title": "New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://wpde.com/resources/media2/16x9/5299/1320/0x317/90/818c2b81-8f82-4d8b-95e7-a6ce016e39c5-GettyImages2288901316.jpg",
+      "domain": "wpde.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://newsradio1410.iheart.com/content/2026-12-14-meta-blames-technical-issue-for-outage/",
+      "url_mobile": "",
+      "title": "Meta Blames Technical Issue For Outage | News Radio 1410 AM & 100 . 9 FM",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b2002b748a875bb7979bae2?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "newsradio1410.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://talk1200boston.iheart.com/content/2026-12-14-meta-blames-technical-issue-for-outage/",
+      "url_mobile": "",
+      "title": "Meta Blames Technical Issue For Outage",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b2002b748a875bb7979bae2?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "talk1200boston.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1190kex.iheart.com/content/2026-12-14-meta-blames-technical-issue-for-outage/",
+      "url_mobile": "",
+      "title": "Meta Blames Technical Issue For Outage | News Radio 1190 KEX",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b2002b748a875bb7979bae2?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1190kex.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://95wxtk.iheart.com/content/2026-12-14-meta-blames-technical-issue-for-outage/",
+      "url_mobile": "",
+      "title": "Meta Blames Technical Issue For Outage | Newsradio 95 WXTK",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b2002b748a875bb7979bae2?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "95wxtk.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.heraldnet.com/2026/12/15/northshore-joins-national-litigation-against-social-media-giants/",
+      "url_mobile": "",
+      "title": "Northshore joins national litigation against social media giants",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://www.heraldnet.com/wp-content/uploads/sites/8/2026/12/43184544_web1_L1-Northshore-EDH230307.jpg",
+      "domain": "heraldnet.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kfan.iheart.com/content/2026-12-16-cfp-leaders-consider-texas-tech-forfeit-over-qb-eligibility/",
+      "url_mobile": "",
+      "title": "CFP Leaders Consider Texas Tech Forfeit Over QB Eligibility",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b22c8f729a618e4cbd312ea?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kfan.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://realrock1057.iheart.com/content/2026-12-16-cfp-leaders-consider-texas-tech-forfeit-over-qb-eligibility/",
+      "url_mobile": "",
+      "title": "CFP Leaders Consider Texas Tech Forfeit Over QB Eligibility",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b22c8f729a618e4cbd312ea?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "realrock1057.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kfyi.iheart.com/content/2026-12-16-cfp-leaders-consider-texas-tech-forfeit-over-qb-eligibility/",
+      "url_mobile": "",
+      "title": "CFP Leaders Consider Texas Tech Forfeit Over QB Eligibility",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b22c8f729a618e4cbd312ea?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kfyi.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://790louisville.iheart.com/content/2026-12-16-cfp-leaders-consider-texas-tech-forfeit-over-qb-eligibility/",
+      "url_mobile": "",
+      "title": "CFP Leaders Consider Texas Tech Forfeit Over QB Eligibility",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b22c8f729a618e4cbd312ea?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "790louisville.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://newsradio1470.iheart.com/content/2026-12-16-cfp-leaders-consider-texas-tech-forfeit-over-qb-eligibility/",
+      "url_mobile": "",
+      "title": "CFP Leaders Consider Texas Tech Forfeit Over QB Eligibility",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b22c8f729a618e4cbd312ea?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "newsradio1470.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://real923la.iheart.com/content/2026-12-16-cfp-leaders-consider-texas-tech-forfeit-over-qb-eligibility/",
+      "url_mobile": "",
+      "title": "CFP Leaders Consider Texas Tech Forfeit Over QB Eligibility",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b22c8f729a618e4cbd312ea?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "real923la.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://rock951.iheart.com/content/2026-12-16-cfp-leaders-consider-texas-tech-forfeit-over-qb-eligibility/",
+      "url_mobile": "",
+      "title": "CFP Leaders Consider Texas Tech Forfeit Over QB Eligibility",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b22c8f729a618e4cbd312ea?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "rock951.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kste.iheart.com/content/2026-12-16-cfp-leaders-consider-texas-tech-forfeit-over-qb-eligibility/",
+      "url_mobile": "",
+      "title": "CFP Leaders Consider Texas Tech Forfeit Over QB Eligibility",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b22c8f729a618e4cbd312ea?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kste.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://patriotla.iheart.com/content/2026-12-16-cfp-leaders-consider-texas-tech-forfeit-over-qb-eligibility/",
+      "url_mobile": "",
+      "title": "CFP Leaders Consider Texas Tech Forfeit Over QB Eligibility | The Patriot KEIB AM 1150",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b22c8f729a618e4cbd312ea?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "patriotla.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://talkradio1080.iheart.com/content/2026-12-16-cfp-leaders-consider-texas-tech-forfeit-over-qb-eligibility/",
+      "url_mobile": "",
+      "title": "CFP Leaders Consider Texas Tech Forfeit Over QB Eligibility",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b22c8f729a618e4cbd312ea?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "talkradio1080.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aol.com/articles/man-cleared-brown-shooting-says-232545000.html",
+      "url_mobile": "",
+      "title": "Man cleared in Brown shooting says university and 2 newspapers defamed him",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://hermes.media.static.aol.com/media/2026/12/16/29773b27-7792-3bda-82c6-f98cfa7ff705/55e75f05-4620-440c-a367-714f4c480e44.jpg",
+      "domain": "aol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.techtimes.com/articles/332611/20261215/nutribullet-recall-315-million-blenders-affected-safety-warning.htm",
+      "url_mobile": "",
+      "title": "Nutribullet Recall : 31 . 5 Million Blenders Affected by Safety Warning",
+      "seendate": "20261216T073000Z",
+      "socialimage": "https://d.techtimes.com/en/full/480005/nutribullet-recall-315-million-blenders-affected-safety-warning.png",
+      "domain": "techtimes.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/len-investors-have-opportunity-to-lead-lennar-corporation-securities-fraud-lawsuit-302969684.html",
+      "url_mobile": "",
+      "title": "LEN Investors Have Opportunity to Lead Lennar Corporation Securities Fraud Lawsuit",
+      "seendate": "20261216T211500Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7chicago.com/post/parents-file-lawsuit-evanstonskokie-district-65-board-closure-dewey-lincolnwood-elementary-schools/20169422/",
+      "url_mobile": "https://abc7chicago.com/amp/post/parents-file-lawsuit-evanstonskokie-district-65-board-closure-dewey-lincolnwood-elementary-schools/20169422/",
+      "title": "Parents file lawsuit against Evanston / Skokie District 65 Board over closure of Dewey , Lincolnwood elementary schools",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20169435_121626-wls-evanston-lawsuit-11avo-vid.jpg",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wbex.iheart.com/content/2026-12-11-urgent-biscuit-recall-issued-due-to-listeria-risk/",
+      "url_mobile": "",
+      "title": "Urgent Biscuit Recall Issued Due To Listeria Risk",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b1c705e2a72548d8ecd7bfd?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "wbex.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302969674.html",
+      "url_mobile": "",
+      "title": "TENX Deadline : TENX Investors Have Opportunity to Lead Tenax Therapeutics , Inc . Securities Fraud Lawsuit",
+      "seendate": "20261216T211500Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/gil-investor-alert-gildan-activewear-inc-securities-class-action-r5253651.htm",
+      "url_mobile": "",
+      "title": "GIL Investor Alert : Gildan Activewear Inc . Securities Class Action ... ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/lost-money-on-tenax-therapeutics-inc-tenx-contact-levi-korsinsky-r5253642.htm",
+      "url_mobile": "",
+      "title": "Lost Money on Tenax Therapeutics , Inc . ( TENX )? Contact Levi & Korsinsky ... ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://komonews.com/news/local/garfield-team-to-forfeit-5-games-over-enrollment-decision-protest-odea-academy-of-arts-and-science-eastside-catholic-metro-league-tournament-advisory-committee",
+      "url_mobile": "",
+      "title": "Garfield team to forfeit 5 games over enrollment decision protest",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://komonews.com/resources/media2/16x9/1280/1320/center/90/70b6b1ec-490a-4f4a-a68b-e672ddef9540-GarfieldSROs_1.10.1.jpg",
+      "domain": "komonews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.gdnonline.com:443/Details/1416276",
+      "url_mobile": "",
+      "title": "World News : Zelenskiy presses for more US support",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://www.gdnonline.com/gdnimages/20261219%5C20261219_023623_2.jpg",
+      "domain": "gdnonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.medicaldaily.com/arbonne-gomacro-food-supplement-recalls-lot-codes-482569",
+      "url_mobile": "",
+      "title": "Arbonne Recalls BeWell Superfood Greens Over Excess Filth as GoMacro Pulls Bars for Possible Cherry Pits",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://d.medicaldaily.com/en/full/489994/food-supplement-recall.jpg",
+      "domain": "medicaldaily.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/levi-korsinsky-notifies-up-fintech-holding-limited-tigr-shareholders-r5253662.htm",
+      "url_mobile": "",
+      "title": "Levi & Korsinsky Notifies UP Fintech Holding Limited ( TIGR ) Shareholders ... ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.hot97.com/news/tde-breaks-silence-on-gotyes-lawsuit-against-doechii/",
+      "url_mobile": "",
+      "title": "TDE Breaks Silence On Gotye Lawsuit Against Doechii",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://www.hot97.com/wp-content/uploads/sites/2/2025/08/GettyImages-2214717947.jpg",
+      "domain": "hot97.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/class-action-lawsuit-filed-o-i-glass-inc-oi-lead-plaintiff-deadline-r5253641.htm",
+      "url_mobile": "",
+      "title": "Class Action Lawsuit Filed : O - I Glass , Inc . ( OI ) - Lead Plaintiff Deadline ... ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/levi-korsinsky-notifies-triller-group-inc-illr-investors-of-lead-r5253659.htm",
+      "url_mobile": "",
+      "title": "Levi & Korsinsky Notifies Triller Group Inc . ( ILLR ) Investors of Lead ... ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/levi-korsinsky-reminds-shareholders-of-a-lead-plaintiff-deadline-r5253652.htm",
+      "url_mobile": "",
+      "title": "Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline ... ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/lost-money-on-o-i-glass-inc-oi-contact-levi-korsinsky-for-information-r5253663.htm",
+      "url_mobile": "",
+      "title": "Lost Money on O - I Glass , Inc . ( OI )? Contact Levi & Korsinsky for Information ... ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/frvo-investor-alert-securities-class-action-against-fervo-energy-company-r5253657.htm",
+      "url_mobile": "",
+      "title": "FRVO Investor Alert : Securities Class Action Against Fervo Energy Company ... ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/abr-upcoming-deadline-levi-korsinsky-alerts-arbor-realty-trust-r5253870.htm",
+      "url_mobile": "",
+      "title": "ABR UPCOMING DEADLINE : Levi & Korsinsky Alerts Arbor Realty Trust , ... ",
+      "seendate": "20261215T033000Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.medicaldaily.com/greener-harvest-waltham-29-broccoli-seed-recall-salmonella-482571",
+      "url_mobile": "",
+      "title": "Greener Harvest Recalls Waltham 29 Broccoli Seeds Over Salmonella Risk as Home Sprouters Face a Familiar Warning",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://d.medicaldaily.com/en/full/489996/broccoli-sprouting-seeds-salmonella-recall.jpg",
+      "domain": "medicaldaily.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prevention.com/health/a74696874/nutribullet-blender-recall/",
+      "url_mobile": "",
+      "title": "Nutribullet Recalls 31 . 5 Million Blenders Over Potential Hazard",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://hips.hearstapps.com/hmg-prod/images/d1c7e28e-c17e-4724-8821-91c9d18e6681.jpeg?crop=1xw:0.75xh;0xw,0.203xh",
+      "domain": "prevention.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://lancasteronline.com/news/national/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-dc-projects/article_287c325c-191e-51ea-9de4-ee5cdf9fed01.html",
+      "url_mobile": "",
+      "title": "Judge dubious of timing of Dec . 31 commission hearing on Trump DC projects",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/assets/v3/editorial/a/99/a998cb71-b125-5d10-bdd0-672f10abf021/6b25ca277889d.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "lancasteronline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html",
+      "url_mobile": "",
+      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
+      "seendate": "20261215T153000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/nvdaily.com/content/tncms/assets/v3/editorial/8/0e/80e8c48c-23e1-570c-bb64-bcd1b57f32e9/6b20e8fa8bce3.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "nvdaily.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
+      "url_mobile": "",
+      "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://www.whec.com/wp-content/uploads/apimg/2026/12/APTOPIX_Israel_Politics_7_413.jpg",
+      "domain": "whec.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/lost-money-on-kinross-gold-corporation-kgc-contact-levi-korsinsky-r5253644.htm",
+      "url_mobile": "",
+      "title": "Lost Money on Kinross Gold Corporation ( KGC )? Contact Levi & Korsinsky ... ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.marinecorpstimes.com/industry/techwatch/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+      "url_mobile": "",
+      "title": "Hegseth  Elite 8  to expand Pentagon  Drone Dominance  program",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://one.sightlinemg.com/wp-content/uploads/2026/12/9180688.jpg",
+      "domain": "marinecorpstimes.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wpde.com/news/nation-world/hours-after-veto-override-first-epstein-lawsuits-accuse-doj-of-exposing-survivors",
+      "url_mobile": "",
+      "title": "Hours after veto override , first Epstein lawsuits accuse DOJ of exposing survivors",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://wpde.com/resources/media2/16x9/5605/1320/0x293/90/f84136c6-b1e1-48cc-b1a6-838b35bb8687-GettyImages2306685550.jpg",
+      "domain": "wpde.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kvia.com/news/us-world/cnn-world/2026/12/16/following-the-netanyahu-era-israels-new-government-is-hoping-to-reset-its-global-image-will-it-work/",
+      "url_mobile": "",
+      "title": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ? ",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://kvia.com/wp-content/uploads/2025/08/NEW-KVIA-Generic-Thumbnail-860x484.png",
+      "domain": "kvia.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.cleveland19.com/2026/12/11/house-fire-cleveland-leaves-man-critical-condition-injures-1-firefighter/",
+      "url_mobile": "",
+      "title": "House fire in Cleveland leaves man in critical condition , injures 1 firefighter",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://gray-woio-prod.gtv-cdn.com/resizer/v2/CSWR4UGUUJCZTITRDM5S7WQYJU.png?auth=855c407b18d3ff43b7c99575b7cd39dece0e9e9143cde56f46131faeb644bc60&smart=true",
+      "domain": "cleveland19.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7chicago.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/",
+      "url_mobile": "https://abc7chicago.com/amp/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/",
+      "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20169296_121626-cc-abcnl-11a-google-settlement-vid.png",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pr-inside.com/intc-shareholder-alert-investors-with-losses-may-seek-to-lead-the-r5253660.htm",
+      "url_mobile": "",
+      "title": "INTC Shareholder Alert : Investors With Losses May Seek to Lead the ... ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wtop.com/national/2026/12/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/",
+      "url_mobile": "",
+      "title": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news \u2013 WTOP News",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://wtop.com/wp-content/uploads/2026/12/Iran_War_Strait_of_Hormuz__58_-scaled.jpg",
+      "domain": "wtop.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.retaildive.com/news/abercrombie-fitch-brings-back-ruehl-subbrand/886010/",
+      "url_mobile": "",
+      "title": "Abercrombie & Fitch brings back Ruehl",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://imgproxy.divecdn.com/W9sxJ38s0x7l0KO6rK98C_IynulDF8PI_v5M0Qj_ZhQ/g:nowe:0:34/c:495:280/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BTkZfSE9MXzFfMjAyNl9TVFVESU9fUlVFSExfTEFVTkNIX1dPTUVOU19EMV9MT09LM18wNTAxXzEucG5n.webp",
+      "domain": "retaildive.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://article.wn.com/view/2026/12/16/Syria_condemns_Israels_blatant_attack_on_UN_post/",
+      "url_mobile": "",
+      "title": "Syria condemns Israel  blatant attack  on UN post",
+      "seendate": "20261216T211500Z",
+      "socialimage": "",
+      "domain": "article.wn.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc23.com/news/nation-world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1770",
+      "url_mobile": "",
+      "title": "Huge blast levels Serbian explosives factory , killing at least 11 and injuring over 1 , 770",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://abc23.com/resources/media2/16x9/3992/1320/0x208/90/20b6e2e2-0a9b-4088-b922-7bbb6b081c65-AP26346351201244.jpg",
+      "domain": "abc23.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://theorion.com/111668/news/breaking-news-train-accident-on-w-9th-street-blocks-central-chico-2/",
+      "url_mobile": "",
+      "title": "Breaking News : Train accident on W . 9th Street blocks central Chico",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://theorion.com/wp-content/uploads/2026/12/20261211_Train-Strike_DF_0023.jpg",
+      "domain": "theorion.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/lucasfilm-the-acolyte-producer-wrongful-termination-lawsuit-settled/",
+      "url_mobile": "",
+      "title": "Lucasfilm Settles The Acolyte Wrongful Termination Lawsuit",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://www.thewrap.com/wp-content/uploads/2026/12/TheAcolyte.jpg",
+      "domain": "thewrap.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7chicago.com/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/",
+      "url_mobile": "https://abc7chicago.com/amp/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/",
+      "title": "LyondellBasell fire : Heavy smoke seen coming from Channelview facility ; HCSO says some schools closing , under shelter - in - place",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20169175_lyondell-basell-plant-fire-img.png",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wmur.com/article/epstein-files-law-what-happens-next/74746118",
+      "url_mobile": "",
+      "title": "What happens now after Epstein Files bill veto",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/epstein-trump-1997-gettyimages-681946574-689086b9593be.jpg?crop=1.00xw%3A1.00xh%3B0%2C0",
+      "domain": "wmur.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wset.com/news/local/12-birds-die-in-roanoke-county-house-fire-firefighters-say-3000-block-of-fresh-meadow-lane-december-2026",
+      "url_mobile": "",
+      "title": "12 birds die in Roanoke County house fire , firefighters say",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://wset.com/resources/media2/16x9/3072/1320/0x1184/90/9042cdf4-eede-4edb-ba5a-0c9264931ec9-RoanokeCountyFireRescue.jpg",
+      "domain": "wset.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.teletica.com/sucesos/cuatro-familias-pierden-sus-casas-en-incendio-en-curridabat-y-sospechan-que-fue-provocado_423106",
+      "url_mobile": "https://www.teletica.com/amp/sucesos/cuatro-familias-pierden-sus-casas-en-incendio-en-curridabat-y-sospechan-que-fue-provocado_423106",
+      "title": "Cuatro familias pierden sus casas en incendio en Curridabat y sospechan que fue provocado",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://teletica.dev/Files/Sizes/2026/12/15/4-familias-que-se-quedaron-sin-casa-en-curridabat-sospechan-que-i_987502428_1140x520.jpg",
+      "domain": "teletica.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://mauinow.com/2026/12/16/chief-pelletier-investigations-and-lawsuit-top-maui-police-commission-meeting-agenda/",
+      "url_mobile": "",
+      "title": "Chief Pelletier investigations and lawsuit top Maui Police Commission meeting agenda : Maui Now",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://media.mauinow.com/file/mauinow/2026/11/IMG_0728-1024x683.jpg",
+      "domain": "mauinow.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://talkradio1080.iheart.com/content/2026-12-18-ncaa-seeks-to-block-texas-tech-qb-from-playoff-game/",
+      "url_mobile": "",
+      "title": "NCAA Seeks To Block Texas Tech QB From Playoff Game",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25923499d7d4dccd2e1ac5?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "talkradio1080.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://koacolorado.iheart.com/content/2026-12-18-ncaa-seeks-to-block-texas-tech-qb-from-playoff-game/",
+      "url_mobile": "",
+      "title": "NCAA Seeks To Block Texas Tech QB From Playoff Game",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25923499d7d4dccd2e1ac5?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "koacolorado.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://943wsc.iheart.com/content/2026-12-18-ncaa-seeks-to-block-texas-tech-qb-from-playoff-game/",
+      "url_mobile": "",
+      "title": "NCAA Seeks To Block Texas Tech QB From Playoff Game",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25923499d7d4dccd2e1ac5?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "943wsc.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://techno.bigmir.net/ua/technology/10483203-yuvilejnij-iphone-20-pro-vijde-v-eksklyuzivnij-titanovij-versiyi",
+      "url_mobile": "https://techno.bigmir.net/ua/amp-page/technology/10483203-yuvilejnij-iphone-20-pro-vijde-v-eksklyuzivnij-titanovij-versiyi",
+      "title": "\u042e\u0432\u0456\u043b\u0435\u0439\u043d\u0438\u0439 iPhone 20 Pro \u0432\u0438\u0439\u0434\u0435 \u0432 \u0435\u043a\u0441\u043a\u043b\u044e\u0437\u0438\u0432\u043d\u0456\u0439 \u0442\u0438\u0442\u0430\u043d\u043e\u0432\u0456\u0439 \u0432\u0435\u0440\u0441\u0456\u0457",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://techno.bigmir.net/i/10/48/32/03/10483203/image_main/6aa03ba66520a6542715019e5fb6da1b-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "techno.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wgal.com/article/business-owners-feel-the-impacts-of-furniture-store-fire/74685822",
+      "url_mobile": "",
+      "title": "Business owners feel the impacts of furniture store fire",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://kubrick.htvapps.com/vidthumb/d974c201-8cd1-4731-928c-ca067d92d9f5/297bddf0-dd4a-4fa7-b555-60b1b4fd2172.jpg?crop=1xw%3A1.0xh%3Bcenter%2Ctop",
+      "domain": "wgal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kltv.com/2026/12/11/some-talco-residents-evacuated-due-spreading-grass-fire-danger/",
+      "url_mobile": "",
+      "title": "Some Talco residents evacuated due to danger from spreading grass fire",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://gray-kltv-prod.gtv-cdn.com/resizer/v2/X3NWQH6CMNFB3J2LO6TX722MH4.jpg?auth=469f2fda08775baf30bdb39b320a87522706f5801f4bd1b96c765145048c7b39&smart=true",
+      "domain": "kltv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.foxnews.com/us/massive-fire-erupts-texas-chemical-plant-prompting-shelter-in-place-advisory",
+      "url_mobile": "https://www.foxnews.com/us/massive-fire-erupts-texas-chemical-plant-prompting-shelter-in-place-advisory.amp",
+      "title": "LyondellBasell chemical plant fire near Houston prompts shelter in place",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/petrochemical-fire-texas.jpg",
+      "domain": "foxnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wibw.com/2026/12/16/man-dies-wednesday-house-fire-central-topeka-officials-say/",
+      "url_mobile": "",
+      "title": "Central Topeka house catches fire early Wednesday",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://gray-wibw-prod.gtv-cdn.com/resizer/v2/ZTM5DZU6WVBPJO4AAP7U4AW3ZM.jpeg?auth=afb02c9f067534862e77deccd9b745cef702787e207903ebc56f0f4ce08fd0b1&smart=true",
+      "domain": "wibw.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wyofile.com/wyoming-gop-asks-federal-court-to-reject-states-ban-on-backing-candidates-ahead-of-primary/",
+      "url_mobile": "",
+      "title": "Wyoming GOP asks federal court to reject state ban on backing candidates ahead of primary",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://wyofile.com/wp-content/uploads/042726-gop003.jpg",
+      "domain": "wyofile.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.news4jax.com/news/local/2026/12/11/jfrd-shares-safety-tips-before-expected-cold-weather-hits-northeast-florida-this-weekend/",
+      "url_mobile": "",
+      "title": "JFRD shares safety tips before expected cold weather hits Northeast Florida this weekend",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/video/wjxt/bfe86b88-1d81-438c-a999-f86805523d17/image.jpg?api_key=news4jax_3f10b25586458189",
+      "domain": "news4jax.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.citizensvoice.com/2026/12/11/wyoming-area-catholic-celebrates-faith-as-school-is-restored/",
+      "url_mobile": "",
+      "title": "Wyoming Area Catholic celebrates faith as school is restored",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://www.citizensvoice.com/wp-content/uploads/2026/12/CVC-L-WAC-1213-1.jpg",
+      "domain": "citizensvoice.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://laopinion.com/2026/12/16/marco-rubio-niega-que-cuba-haya-ofrecido-vender-tierras-a-ee-uu-para-lograr-un-acuerdo-comercial/",
+      "url_mobile": "",
+      "title": "Marco Rubio niega que Cuba haya ofrecido vender tierras a EE . UU . para lograr un acuerdo comercial",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://laopinion.com/wp-content/uploads/sites/3/2026/12/AP26232685521756.jpg",
+      "domain": "laopinion.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ecoportal.net/en/california-s-santa-wildfire-rosa-island/49767/",
+      "url_mobile": "",
+      "title": "A wildfire on California Santa Rosa Island burned 18 , 379 acres across roughly a third of the island , the largest blaze ever recorded anywhere in the Channel Islands",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://www.ecoportal.net/en/wp-content/uploads/2026/12/california-s-santa-wildfire-rosa-island-photo.jpg",
+      "domain": "ecoportal.net",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.rawstory.com/rachel-maddow-2678732905/",
+      "url_mobile": "https://www.rawstory.com/amp/rachel-maddow-2678732905-2678732905",
+      "title": "Glee as protesters throw half - birthday party for Trump  weird  tarp :  Just give it back  ",
+      "seendate": "20261215T033000Z",
+      "socialimage": "https://www.rawstory.com/media-library/a-tarp-covers-the-facade-of-the-john-f-kennedy-memorial-center-for-the-performing-arts-following-a-federal-judges-order-to-re.jpg?id=67005694&coordinates=0%2C416%2C0%2C417",
+      "domain": "rawstory.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10483326-novi-vidklyuchennya-u-semi-oblastyakh-ukrayini",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10483326-novi-vidklyuchennya-u-semi-oblastyakh-ukrayini",
+      "title": "\u041d\u043e\u0432\u0456 \u0432\u0456\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u043d\u044f \u0443 \u0441\u0435\u043c\u0438 \u043e\u0431\u043b\u0430\u0441\u0442\u044f\u0445 \u0423\u043a\u0440\u0430\u0457\u043d\u0438",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://api2.phnx.click/storage/redirect/remote?cid=19&site=bmnews&data=86%2BMfwb9gbZ%2FLsurC689KWI4MzkwZjVkOTkxMTRlZDhjZDI0MjY0MWUzZTIxOTg2OGUxOTZiMGUyNzc0NzM0NmU2ZTQzMjQ3ZTQyMTlmNzJhiTSmU6AR%2BqZwiynDnxWIMulhFMxVzbVWnaRq7gC3j17WN8x1a3R4kGacNWH8ICWO6i8HNijp%2F6CPTN5wSxGFp1WG6cysyh6z3PFNDhmFy8xX%2BGVppCKDV%2F05kPKrT1k%3D",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ksat.com/news/local/2026/12/18/fireworks-stand-damaged-by-fire-in-southeast-bexar-county-set-to-open-as-scheduled/",
+      "url_mobile": "",
+      "title": "Fireworks stand damaged by fire in southeast Bexar County set to open as scheduled",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/video/ksat/ed348149-aaf3-4d13-84cb-f001663698ee/image.jpg?api_key=ksat_9a37fc89631abedf",
+      "domain": "ksat.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aol.com/articles/massachusetts-fire-officials-warn-christmas-200515000.html",
+      "url_mobile": "",
+      "title": "Massachusetts fire officials warn of Christmas tree fire dangers",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://hermes.media.transform.aol.com/5f5042844cd35eba799d0b5140312ec3c3582b00/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/16/0a9ca406-71f5-346c-80a8-8e40dbbef092/14de4939-69c0-43c4-84da-5949d229bebb.png",
+      "domain": "aol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newsday.com/opinion/letters/yaron-levy-coastal-risks-school-absenteeism-housing-traffic-holocaust-survivor-izl0ibts",
+      "url_mobile": "",
+      "title": "Yaron Levy case , coastal risks , absenteeism , housing , Holocaust survivor",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://cdn.newsday.com/ace/c:ZjdjZGY3NDYtNDFkZS00:ODhjN2MxOWMtZWJjMS00/square/770",
+      "domain": "newsday.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.citizensvoice.com/2026/12/11/meuser-tells-journalist-to-drop-dead-during-heated-capitol-exchange/",
+      "url_mobile": "",
+      "title": "Meuser tells journalist to  drop dead  during heated Capitol exchange",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://www.citizensvoice.com/wp-content/uploads/2026/12/CVC-L-MEUSER-1213.jpg",
+      "domain": "citizensvoice.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.mankatofreepress.com/news/state_national_news/huge-blasts-level-serbian-explosives-factory-killing-at-least-11-and-injuring-more-than-1/article_5f369153-29d2-5b21-bb5e-ab6c32c26be8.html",
+      "url_mobile": "",
+      "title": "Huge blasts level Serbian explosives factory , killing at least 11 and injuring more than 1 , 770",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/mankatofreepress.com/content/tncms/assets/v3/editorial/3/90/3904378e-8a7c-553e-80f1-b3fd6b91bf37/6b1d00ad936df.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "mankatofreepress.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kdhnews.com/news/nation/huge-blasts-level-serbian-explosives-factory-killing-at-least-11-and-injuring-more-than-1/article_52a9d450-d96c-59e4-87fc-f423a4cbb4f0.html",
+      "url_mobile": "",
+      "title": "Huge blasts level Serbian explosives factory , killing at least 11 and injuring more than 1 , 770",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/kdhnews.com/content/tncms/assets/v3/editorial/7/cc/7ccba126-3963-5b7d-ae48-daef42d63a05/6b1cff9334364.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "kdhnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.flickeringmyth.com/king-of-henchmen-the-essential-al-leong-movies/",
+      "url_mobile": "",
+      "title": "King of Henchmen : The Essential Al Leong Movies",
+      "seendate": "20261215T033000Z",
+      "socialimage": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/Al-Leong.jpg",
+      "domain": "flickeringmyth.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10483240-nichna-ataka-droniv-skilki-tsilej-zneshkodila-ppo",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10483240-nichna-ataka-droniv-skilki-tsilej-zneshkodila-ppo",
+      "title": "\u041d\u0456\u0447\u043d\u0430 \u0430\u0442\u0430\u043a\u0430 \u0434\u0440\u043e\u043d\u0456\u0432 : \u0441\u043a\u0456\u043b\u044c\u043a\u0438 \u0446\u0456\u043b\u0435\u0439 \u0437\u043d\u0435\u0448\u043a\u043e\u0434\u0438\u043b\u0430 \u041f\u041f\u041e",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://news.bigmir.net/i/10/48/32/40/10483240/5cc806740d9938e78a5241b53d90fa4e-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://techno.bigmir.net/ua/technology/10483301-motorola-razr-flex-prezentuyut-u-sichni-insajder-oprilyudniv-kharakteristiki-ta-tsinu",
+      "url_mobile": "https://techno.bigmir.net/ua/amp-page/technology/10483301-motorola-razr-flex-prezentuyut-u-sichni-insajder-oprilyudniv-kharakteristiki-ta-tsinu",
+      "title": "Motorola razr flex \u043f\u0440\u0435\u0437\u0435\u043d\u0442\u0443\u044e\u0442\u044c \u0443 \u0441\u0456\u0447\u043d\u0456 : \u0456\u043d\u0441\u0430\u0439\u0434\u0435\u0440 \u043e\u043f\u0440\u0438\u043b\u044e\u0434\u043d\u0438\u0432 \u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0438 \u0442\u0430 \u0446\u0456\u043d\u0443",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://techno.bigmir.net/i/10/48/33/01/10483301/image_main/4ab0f2b3225ac78a81284f10367cbe06-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "techno.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kktv.com/news/local-news/crews-respond-to-apartment-fire-in-southeast-colorado-springs-no-injuries-reported",
+      "url_mobile": "",
+      "title": "Crews respond to apartment fire in southeast Colorado Springs",
+      "seendate": "20261213T030000Z",
+      "socialimage": "http://ewscripps-brightspot.s3.amazonaws.com/a1/b8/ac579fb84997823acef131c7f885/hzwff91acaigpj2.jpeg",
+      "domain": "kktv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.breitbart.com/national-security/2026/12/12/british-prime-minsiter-burnham-says-hes-stockpiling-water-and-dog-food-amid-looming-threats/",
+      "url_mobile": "",
+      "title": "British Prime Minister Burnham Says He Stockpiling Water and Dog Food",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://media.breitbart.com/media/2026/12/55612314602_4ab7354d68_o-2-640x335.jpg",
+      "domain": "breitbart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://efe.com/espana/2026-12-16/educacion-2026-protestas-profesores-infantil-ratios/",
+      "url_mobile": "",
+      "title": "2026 cierra con protestas de los docentes",
+      "seendate": "20261216T073000Z",
+      "socialimage": "https://i0.wp.com/efe.com/wp-content/uploads/2026/12/huelga-educacion-1.webp?fit=900%2C600&ssl=1",
+      "domain": "efe.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461",
+      "url_mobile": "",
+      "title": "Eisenkot says Israel wont leave Gaza for  foreseeable future  ",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://dam.mediacorp.sg/image/upload/s--eRx3OZW6--/c_fill,g_auto,h_338,w_600/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Israel_Palestinians_Gaza_19736.jpg?itok=75VEanTd",
+      "domain": "channelnewsasia.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wpde.com/news/nation-world/louisiana-man-accused-of-setting-his-71-year-old-mother-on-fire-causing-her-death-attacked-murder-homicide-investigaton-probe-death-true-crime",
+      "url_mobile": "",
+      "title": "Louisiana man accused of setting his 71 - year - old mother on fire & causing her death",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://wpde.com/resources/media2/16x9/500/1320/0x72/90/d33a05d0-ea01-4288-9b7e-74e750a7468a-laplacefatalfirephoto.png",
+      "domain": "wpde.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.mcall.com/2026/12/11/meuser-tells-journalist-to-drop-dead-during-heated-capitol-exchange/",
+      "url_mobile": "",
+      "title": "Dan Meuser tells journalist to  drop dead  during heated exchange",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://www.mcall.com/wp-content/uploads/2026/12/CVC-L-MEUSER-1213.jpg",
+      "domain": "mcall.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
+      "url_mobile": "",
+      "title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://www.dailykos.com/wp-content/uploads/sites/2/2026/05/shawshank1.jpg",
+      "domain": "dailykos.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.lowellsun.com/2026/12/16/google-ai-tools-in-schools/",
+      "url_mobile": "",
+      "title": "Google says it will let schools using its search tool opt out of AI",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://www.lowellsun.com/wp-content/uploads/2026/12/AP26343571520430.jpg",
+      "domain": "lowellsun.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.firehouse.com/lodds/news/55424840/east-lyme-ct-firefighter-dies-following-medical-emergency-on-duty",
+      "url_mobile": "",
+      "title": "East Lyme , CT , Firefighter Dies Following Medical Emergency On Duty",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://img.firehouse.com/files/base/cygnus/fhc/image/2026/12/6b1ffe0b9714a96f0200734f-952283312_1631113748322405_5538924271685689256_n.png?auto=format,compress&fit=fill&fill=blur",
+      "domain": "firehouse.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10483222-zelenskij-putina-pokarayut-za-yadernij-udar",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10483222-zelenskij-putina-pokarayut-za-yadernij-udar",
+      "title": "\u0417\u0435\u043b\u0435\u043d\u0441\u044c\u043a\u0438\u0439 : \u041f\u0443\u0442\u0456\u043d\u0430 \u043f\u043e\u043a\u0430\u0440\u0430\u044e\u0442\u044c \u0437\u0430 \u044f\u0434\u0435\u0440\u043d\u0438\u0439 \u0443\u0434\u0430\u0440",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://news.bigmir.net/i/10/48/32/22/10483222/a3c6bf384ba1bec578e0134b0dc10b81-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.thecollegefix.com/skidmore-college-denies-right-leaning-club-due-to-campus-climate-concerns/",
+      "url_mobile": "",
+      "title": "Skidmore College denies right - leaning club due to  campus climate concerns  ",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://www.thecollegefix.com/wp-content/uploads/2026/12/AlexanderHamiltonSociety.YouTube.webp",
+      "domain": "thecollegefix.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://oilprice.com/Company-News/Fire-Erupts-at-LyondellBasells-Massive-Texas-Petrochemical-Complex.html",
+      "url_mobile": "https://oilprice.com/Company-News/Fire-Erupts-at-LyondellBasells-Massive-Texas-Petrochemical-Complex.amp.html",
+      "title": "Fire Erupts at LyondellBasell Massive Texas Petrochemical Complex",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_cestyvj1gl.jpg",
+      "domain": "oilprice.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.deperu.com/tv/pJZBp6puSw4.alerta-por-falta-de-unidades-para-vigilancia-de-pacientes-de-dengue-24-horas.UCsakKsRww3J7pM6DavkrAIQ.html",
+      "url_mobile": "",
+      "title": "Video : Alerta por falta de unidades para vigilancia de pacientes de dengue 24 Horas por 24 Horas",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://i.ytimg.com/vi/pJZBp6puSw4/hqdefault.jpg",
+      "domain": "deperu.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcbd.com/2026/12/18/missing-plainview-man-found-dead-hale-county-police-say-foul-play-not-suspected/",
+      "url_mobile": "https://www.kcbd.com/2026/12/18/missing-plainview-man-found-dead-hale-county-police-say-foul-play-not-suspected/?outputType=amp",
+      "title": "Missing Plainview man found dead in Hale County ; police say foul play not suspected",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://gray-kcbd-prod.gtv-cdn.com/resizer/v2/5RYGKT3KJ5C6DBD3FQIL3OKIXA.jpg?auth=16f4e56f7d4a8c92f28722f0d87ca9e86e31d103809501cf1a4baddc16310f0a&smart=true",
+      "domain": "kcbd.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10483244-operatsiya-chesnij-prizov-kilkist-pravoporushen-znizilasya-na-18-procent",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10483244-operatsiya-chesnij-prizov-kilkist-pravoporushen-znizilasya-na-18-procent",
+      "title": "\u041e\u043f\u0435\u0440\u0430\u0446\u0456\u044f \u0427\u0435\u0441\u043d\u0438\u0439 \u043f\u0440\u0438\u0437\u043e\u0432 : \u043a\u0456\u043b\u044c\u043a\u0456\u0441\u0442\u044c \u043f\u0440\u0430\u0432\u043e\u043f\u043e\u0440\u0443\u0448\u0435\u043d\u044c \u0437\u043d\u0438\u0437\u0438\u043b\u0430\u0441\u044f \u043d\u0430 18 % ",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://news.bigmir.net/i/10/48/32/44/10483244/cbe37239e4af6233bd04835319db6310-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://komonews.com/news/local/supreme-court-declines-to-intervene-in-washington-girls-lawsuit-over-trans-athlete-rules-ballot-measure-i-638-ban-transgender-title-ix-alliance-defending-freedom",
+      "url_mobile": "",
+      "title": "Supreme Court declines to intervene in Washington girl lawsuit over trans athlete rules",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://komonews.com/resources/media2/16x9/6006/1320/0x247/90/d9bd2eaf-34f6-4a5e-af98-f8262ff389aa-AP26013559070539.jpg",
+      "domain": "komonews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7news.com/post/us-supreme-court-decision-scotus-declines-intervene-washington-state-girls-lawsuit-transgender-athlete-rules/20167283/",
+      "url_mobile": "https://abc7news.com/amp/post/us-supreme-court-decision-scotus-declines-intervene-washington-state-girls-lawsuit-transgender-athlete-rules/20167283/",
+      "title": "US Supreme Court decision : SCOTUS declines to intervene in Washington state girl lawsuit over transgender athlete rules",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20167265_3e843d62-e3f3-456b-bbcb-646ca6d920d6.jpg",
+      "domain": "abc7news.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.lowellsun.com/2026/12/16/uk-bbc-funding/",
+      "url_mobile": "",
+      "title": "The united kingdom plans to charge every household to fund the BBC",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://www.lowellsun.com/wp-content/uploads/2026/12/Britain_BBC_54455-1.jpg",
+      "domain": "lowellsun.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.bgr.com/2347127/lg-real-face-robot-display-ces-2027/",
+      "url_mobile": "",
+      "title": "LG Most Anticipated Display At CES 2027 Might Not Be A Smart TV",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://www.bgr.com/img/gallery/lgs-most-anticipated-display-at-ces-2027-might-not-be-a-smart-tv/l-intro-1797363289.jpg",
+      "domain": "bgr.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.abc12.com/news/crime/suspect-killed-after-shooting-injuring-two-bay-county-deputies/article_54537156-fcbe-495a-ab62-9552e11077ca.html",
+      "url_mobile": "",
+      "title": "Suspect killed after shooting , injuring two Bay County deputies",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/abc12.com/content/tncms/assets/v3/editorial/4/e3/4e3dfea6-7af4-543a-879e-308850713900/6b25cb7394de7.image.jpg?crop=1280%2C672%2C0%2C23",
+      "domain": "abc12.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.komando.com/shopping/bargains/%F0%9F%8E%84-fa-la-la-la-less-than-50-15-great-gifts/",
+      "url_mobile": "",
+      "title": "\ud83c\udf84 Fa - la - la - la - less than $50 : 15 great gifts",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://www.komando.com/wp-content/uploads/2026/12/Fa-la-la-la-less-than-50-dollars-1200x630.jpg",
+      "domain": "komando.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://awfulannouncing.com/nfl/abc-nbc-cbs-espn-fox-appeals-court-reconsider-sunday-ticket-ruling.html",
+      "url_mobile": "",
+      "title": "Fox , CBS , NBC , ESPN , & ABC urge appeals court to reconsider $4 . 7B NFL  Sunday Ticket  ruling",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://cdn1.thecomeback.com/wp-content/uploads/sites/94/2026/12/hero_960.jpg",
+      "domain": "awfulannouncing.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wgcu.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+      "url_mobile": "",
+      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/67/d8/6f6d44974cc7ad6fbfa116a4977f/ap22203539067633.jpg",
+      "domain": "wgcu.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wvasfm.org/business/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+      "url_mobile": "",
+      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/67/d8/6f6d44974cc7ad6fbfa116a4977f/ap22203539067633.jpg",
+      "domain": "wvasfm.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+      "url_mobile": "https://www.kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts?_amp=true",
+      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/67/d8/6f6d44974cc7ad6fbfa116a4977f/ap22203539067633.jpg",
+      "domain": "kbia.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+      "url_mobile": "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts?_amp=true",
+      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/67/d8/6f6d44974cc7ad6fbfa116a4977f/ap22203539067633.jpg",
+      "domain": "news.wjct.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
+      "url_mobile": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/?amp=1",
+      "title": "Israel new government reverses some Netanyahu policies \u2013 NBC Bay Area",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://media.nbcbayarea.com/2026/12/AP26349574392731.jpg?quality=85&strip=all",
+      "domain": "nbcbayarea.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc30.com/post/new-details-released-man-shot-killed-clovis-police-officer/20176774/",
+      "url_mobile": "https://abc30.com/amp/post/new-details-released-man-shot-killed-clovis-police-officer/20176774/",
+      "title": "New details released after man shot and killed by Clovis Police officer",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20174256_121726-kfsn-Clovis-OIS.jpg",
+      "domain": "abc30.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://hotaugusta.com/2026/12/11/gotye-sues-doechii-over-anxiety-sample-seeks-at-least-10-million/",
+      "url_mobile": "",
+      "title": "Gotye Sues Doechii Over  Anxiety  Sample , Seeks At Least $10 Million",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://hotaugusta.com/uploads/2026/12/Featured-Image-17.png?auto=webp",
+      "domain": "hotaugusta.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.patheos.com/blogs/myjourney/2026/12/leadership-and-character-what-should-we-expect-of-leaders/",
+      "url_mobile": "",
+      "title": "Leadership And Character : What Should We Expect Of Leaders ? ",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://wp-media.patheos.com/blogs/sites/1540/2026/12/brett-jordan-Pd3ml1YRPlg-unsplash-2.jpg",
+      "domain": "patheos.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://gamerant.com/free-to-play-games-like-apex-legends/",
+      "url_mobile": "",
+      "title": "6 Free - to - Play Shooters Like Apex Legends , Ranked",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/6-best-free-to-play-games-like-apex-legends-ranked.jpg?&fit=crop",
+      "domain": "gamerant.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcbd.com/2026/12/18/ncaa-asks-appeals-court-stop-order-that-granted-castellanos-eligibility/",
+      "url_mobile": "https://www.kcbd.com/2026/12/18/ncaa-asks-appeals-court-stop-order-that-granted-castellanos-eligibility/?outputType=amp",
+      "title": "Appeals court rejects NCAA request , Castellanos remains eligible for Saturday game",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://gray-kcbd-prod.gtv-cdn.com/resizer/v2/DS5SL7H7OFEVRJUTZAUTHVL3NY.jpg?auth=e1bd98947624efd4fe463e44d1391606756294bc3b4f8d88ce49a90e731fcdce&smart=true",
+      "domain": "kcbd.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.latimes.com/california/story/2026-12-14/person-critically-injured-in-shooting-on-10-freeway-lane-closures-back-up-traffic-for-miles",
+      "url_mobile": "",
+      "title": "Person critically injured in shooting on 10 Freeway ; lane closures back up traffic for miles",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://california-times-brightspot.s3.amazonaws.com/c2/b1/b420d6ea49808d4c726c5670aa9c/freeway-incident.jpg",
+      "domain": "latimes.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wdbj7.com/2026/12/15/roanoke-councilman-wants-city-join-state-urban-archery-program/",
+      "url_mobile": "https://www.wdbj7.com/2026/12/15/roanoke-councilman-wants-city-join-state-urban-archery-program/?outputType=amp",
+      "title": "Roanoke councilman wants city to join state urban archery program",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://gray-wdbj-prod.gtv-cdn.com/resizer/v2/WZN7B4L6QZEXTEMVZ232PFE6JQ.png?auth=f2152b57831f3a3a94f3c59fb52fe05088234380c743bebfd7fe941c113a1982&smart=true",
+      "domain": "wdbj7.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10483224-zelenskij-tramp-staje-na-storonu-putina",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10483224-zelenskij-tramp-staje-na-storonu-putina",
+      "title": "\u0417\u0435\u043b\u0435\u043d\u0441\u044c\u043a\u0438\u0439 : \u0422\u0440\u0430\u043c\u043f \u0441\u0442\u0430\u0454 \u043d\u0430 \u0441\u0442\u043e\u0440\u043e\u043d\u0443 \u041f\u0443\u0442\u0456\u043d\u0430",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://news.bigmir.net/i/10/48/32/24/10483224/f4bbb7309ffcbe552c6f05bcbf1422d0-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcra.com/article/ssa-cuts-state-unemployment-connections-amid-cyberattacks/74685274",
+      "url_mobile": "",
+      "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/4419de22-81ce-465a-ab8b-d6ca2c918b04.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "kcra.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/International/wireStory/separate-drone-attacks-colombia-kill-6-soldiers-wound-138886804",
+      "url_mobile": "https://abcnews.com/amp/International/wireStory/separate-drone-attacks-colombia-kill-6-soldiers-wound-138886804",
+      "title": "Separate drone attacks in Colombia kill 6 soldiers and wound 9 others",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://i.abcnewsfe.com/a/2f150384-ff0c-4137-a08f-0319de7497cf/wirestory_8492a13bcf271257b762f8cc0f430196_16x9.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ketv.com/article/doechii-gotye-song-lawsuit-filed/74686971",
+      "url_mobile": "",
+      "title": "Doechii sued by singer Gotye for sample on her song  Anxiety  ",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/413a3810-5a55-48cc-922b-e6b04fb544af.jpg?crop=1.00xw%3A0.844xh%3B0%2C0",
+      "domain": "ketv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+      "url_mobile": "https://abcnews.com/amp/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+      "title": "A Saudi - linked oil tanker sank off Djibouti and 7 people are missing",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://i.abcnewsfe.com/a/f1a5d21c-9dc4-4b32-93d3-bcb2403062ea/wirestory_c2cf5500fe2f465c4c482bcc134e4cfc_16x9.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wowo.com/michigan-lawsuit-claims-meta-failed-to-stop-scam-ads-child-sexual-abuse-material/",
+      "url_mobile": "",
+      "title": "Michigan lawsuit claims Meta failed to stop scam ads , child sexual abuse material",
+      "seendate": "20261216T073000Z",
+      "socialimage": "https://wowo.com/wp-content/uploads/2026/12/b55ac933-eb4f-45c9-859d-ebf70d0831c5.jpg",
+      "domain": "wowo.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://it.euronews.com/2026/12/14/tour-eiffel-nuova-direttrice-generale-dopo-lo-scandalo-delle-dipendenti-escluse",
+      "url_mobile": "",
+      "title": "Tour Eiffel , nuova direttrice generale dopo lo scandalo delle dipendenti escluse",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://images.euronews.com/articles/stories/10/03/40/65/1200x675_cmsv2_aeb1d144-3933-5054-8a78-25fd895e4d32-10034065.jpg",
+      "domain": "it.euronews.com",
+      "language": "Italian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kj103fm.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kj103fm.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://995thefox.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "995thefox.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://koltfm.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "koltfm.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://925wpap.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "925wpap.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://97kicksfm.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "97kicksfm.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://rock967.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "rock967.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://z98rocks.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "z98rocks.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://koacolorado.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "koacolorado.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://lake1023.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "lake1023.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1055thebeat.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1055thebeat.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1047kissfm.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1047kissfm.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://y1025.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "y1025.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://943wsc.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "943wsc.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wpoc.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "wpoc.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wnci.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "wnci.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://101magic.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "101magic.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://700wlw.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "700wlw.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://my995fm.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "my995fm.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://mix995triad.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "mix995triad.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://q1043.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "q1043.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1053thebreeze.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1053thebreeze.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://talkradio1080.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "talkradio1080.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kbgo.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kbgo.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://alice955.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "alice955.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kqdy.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kqdy.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://b97fm.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "b97fm.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wercfm.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "wercfm.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://mix1065.iheart.com/content/2026-12-18-former-scrubs-writer-convicted-for-rape-sex-assault/",
+      "url_mobile": "",
+      "title": "Former  Scrub Writer Convicted For Rape , Sex Assault",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25b565bc2e3c7e298cbfa3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "mix1065.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10483242-zsu-zvilnili-chotiri-sela-na-donechchini-isw",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10483242-zsu-zvilnili-chotiri-sela-na-donechchini-isw",
+      "title": "\u0417\u0421\u0423 \u0437\u0432\u0456\u043b\u044c\u043d\u0438\u043b\u0438 \u0447\u043e\u0442\u0438\u0440\u0438 \u0441\u0435\u043b\u0430 \u043d\u0430 \u0414\u043e\u043d\u0435\u0447\u0447\u0438\u043d\u0456 - ISW",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://news.bigmir.net/i/10/48/32/42/10483242/589f47ac3cd5c995747d366e0d41bf4d-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://komonews.com/news/local/pedestrian-hospitalized-with-substantial-injuries-after-everett-crash-112th-street-southeast-traffic-safety-unit-investigation-closed-snohomish-county",
+      "url_mobile": "",
+      "title": "Pedestrian hospitalized with substantial injuries after Everett crash",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://komonews.com/resources/media2/16x9/1499/1320/0x4/90/eac9c65f-f285-431d-8e74-caddf89eaa09-Screenshot20261215203746.png",
+      "domain": "komonews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.durangoherald.com/articles/associated-press/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
+      "url_mobile": "",
+      "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://imengine.public.prod.dur.navigacloud.com/?uuid=F501DD31-17F1-5789-BC6B-6270D9F98C53&function=cover&type=preview&source=false",
+      "domain": "durangoherald.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news3lv.com/news/nation-world/air-force-officer-gets-discharged-as-a-conscientious-objector-to-war-in-iran-jd-vance-dan-crenshaw-texas-oklahoma-rrt",
+      "url_mobile": "",
+      "title": "Air Force officer gets discharged as a conscientious objector to war in Iran",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://news3lv.com/resources/media2/16x9/8640/1320/0x200/90/57f46c8a-7c1f-46d7-a3cd-86a153e94d3c-AP26320429061252.jpg",
+      "domain": "news3lv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsls.com/news/politics/2026/12/14/white-house-says-there-is-no-criminal-investigation-of-the-feds-cook-before-hearing/",
+      "url_mobile": "",
+      "title": "White House says there is no active criminal investigation of the Fed Cook before hearing",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/O5T7PD67WVD7DJQIACDYJ7WW6A.jpg?api_key=wsls_8c3a4bc35af7684e",
+      "domain": "wsls.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wpde.com/news/local/company-withdraws-request-tied-to-ai-inference-center-in-surfside-beach",
+      "url_mobile": "",
+      "title": "Company withdraws request tied to AI Inference Center in Surfside Beach",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://wpde.com/resources/media2/16x9/426/1320/3x0/90/2ec761e0-7acd-4812-ae66-027f2bc1bb06-Screenshot20261111224339.png",
+      "domain": "wpde.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kxly920.com/2026/12/16/apple-agrees-to-250-million-settlement-over-siri-features-on-some-iphones/",
+      "url_mobile": "",
+      "title": "Apple agrees to $250 million settlement over Siri features on some iPhones",
+      "seendate": "20261217T100000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/kxly.com/content/tncms/assets/v3/editorial/d/87/d878d6fe-9e47-5f85-990e-ebdbf143ff4e/661d7bcba43fc.image.jpg",
+      "domain": "kxly920.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/",
+      "url_mobile": "",
+      "title": "  Extortion  | Inside Trump plan to sell off Cuba oil , land",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://thumb.spokesman.com/3udawn80BL15YCIW_W46HWQwmpM=/2400x1260/smart/media.spokesman.com/photos/2026/12/15/6b21ef97443e1.hires.jpg",
+      "domain": "spokesman.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://it.euronews.com/2026/12/14/italia-27-sentenze-scritte-con-chatgpt-il-csm-sanziona-una-giudice-della-corte-dappello-di",
+      "url_mobile": "",
+      "title": "Italia , 27 sentenze scritte con ChatGPT : il Csm sanziona una giudice della Corte dAppello di Torino",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://images.euronews.com/articles/stories/10/03/41/36/1200x675_cmsv2_6b73dc24-29ac-54c4-833a-7e79fbdfded0-10034136.jpg",
+      "domain": "it.euronews.com",
+      "language": "Italian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.diariolibre.com/usa/actualidad/2026/12/16/acusan-a-hombre-por-abrir-fuego-contra-dos-policias-en-el-bronx/3751255",
+      "url_mobile": "https://www.diariolibre.com/amp/usa/actualidad/2026/12/16/acusan-a-hombre-por-abrir-fuego-contra-dos-policias-en-el-bronx/3751255",
+      "title": "Acusan a hombre por abrir fuego contra dos polic\u00edas en El Bronx",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://resources.diariolibre.com/images/2026/06/28/apresan-inspector-migratorio-por-soborno-de-rd100-mil-a-una-mujer-6970108c-focus-0-0-1200-675.jpg",
+      "domain": "diariolibre.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://katu.com/news/local/burns-police-officer-shoots-kills-woman-after-confrontation",
+      "url_mobile": "",
+      "title": "Burns police officer shoots , kills woman after confrontation",
+      "seendate": "20261216T073000Z",
+      "socialimage": "https://katu.com/resources/media/1a17bfd2-67ce-4d1c-a208-33ce6a4a478e-jumbo16x9_Policelightscaptioned.jpg",
+      "domain": "katu.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://winteriscoming.net/review-cyberpunk-2077-chrome-bloody-gruesome-unsettling",
+      "url_mobile": "",
+      "title": "Review : Cyberpunk 2077 : Chrome is bloody , gruesome , and unsettling",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/385/01m9tkv9crjrpvrb8pnz.jpg",
+      "domain": "winteriscoming.net",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.teleamazonas.com/actualidad/reportajes-24horas/denuncian-caidas-ventas-rotura-tuberia-136024/",
+      "url_mobile": "",
+      "title": "Vecinos y comercios en Quito denuncian cinco d\u00edas sin agua y ca\u00eddas en ventas tras rotura de tuber\u00eda",
+      "seendate": "20261216T073000Z",
+      "socialimage": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/15/6b21f6ee5309a.jpeg",
+      "domain": "teleamazonas.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://fox11online.com/news/nation-world/air-force-officer-gets-discharged-as-a-conscientious-objector-to-war-in-iran-jd-vance-dan-crenshaw-texas-oklahoma-rrt",
+      "url_mobile": "",
+      "title": "Air Force officer gets discharged as a conscientious objector to war in Iran",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://fox11online.com/resources/media2/16x9/8640/1320/0x200/90/57f46c8a-7c1f-46d7-a3cd-86a153e94d3c-AP26320429061252.jpg",
+      "domain": "fox11online.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/world/sinkhole-brooklyn-new-york-evacuations-6726456",
+      "url_mobile": "",
+      "title": "Broken water main causes large sinkhole in Brooklyn , New York , leading to building evacuations",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://dam.mediacorp.sg/image/upload/s--pSH9Btwm--/c_crop,h_421,w_750,x_0,y_379/c_fill,g_auto,h_338,w_600/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Sinkhole_New_York_32532.jpg?itok=XiIHoUFR",
+      "domain": "channelnewsasia.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wnyc.org/npr/nx-s1-6076309",
+      "url_mobile": "",
+      "title": "Milwaukee mosque was targeted in shooting by a 19 - year - old gunman , authorities say",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/2c/2c/3a262a34474c879e52557f7cc139/gettyimages-2308850019.jpg",
+      "domain": "wnyc.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.deperu.com/tv/u33DI7WReUo.pon-a-prueba-tu-nivel-de-conocimiento-en-anime.UCVW7J-lF26d3G3X8i2zmKow.html",
+      "url_mobile": "",
+      "title": "Video : \u00a1 Pon a prueba tu nivel de conocimiento en anime ! por Radio Nacional",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://i.ytimg.com/vi/u33DI7WReUo/hqdefault.jpg",
+      "domain": "deperu.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aol.com/articles/york-unused-covid-hand-sanitizer-165004000.html",
+      "url_mobile": "",
+      "title": "New York Unused COVID Hand Sanitizer Cost Taxpayers $313K to Dispose of and There May Be More",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://hermes.media.static.aol.com/media/2026/12/14/11470925-32de-3219-b5ce-b419aeea9890/e74e7d9a-efd9-4633-936f-a56035d8a216.jpeg",
+      "domain": "aol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.abqjournal.com/news/apd-identifies-armed-man-killed-after-pursuit/3180868",
+      "url_mobile": "",
+      "title": "APD identifies man fatally shot after Northeast Albuquerque police chase",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://image.abqjournal.com/545634.jpg?imageId=545634&x=0&y=12.87&cropw=100&croph=75.44&panox=0&panoy=12.87&panow=100&panoh=75.44",
+      "domain": "abqjournal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.commercial-news.com/news/illinois-payment-system-restored-after-cyber-threat-on-3rd-party-software/article_a1c795de-3e8d-41df-89b1-d64faf251dbb.html",
+      "url_mobile": "",
+      "title": "Illinois payment system restored after cyber threat on 3rd party software",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/commercial-news.com/content/tncms/custom/image/4aa1173e-a575-11e8-bb8e-bb49b71caa6f.jpg",
+      "domain": "commercial-news.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.lowellsun.com/2026/12/16/recall-aluminum-fragments-in-bread/",
+      "url_mobile": "",
+      "title": "Aluminum fragments in loaves of bread triggers a recall in 12 states",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://www.lowellsun.com/wp-content/uploads/2026/12/Flowers_Foods_Bread_Recall_77745.jpg",
+      "domain": "lowellsun.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wdel.com/news/beebe-healthcare-reports-no-evidence-of-data-theft-after-potential-cyberattack/article_b5689370-0961-52e9-b41f-8c00c6153104.html",
+      "url_mobile": "",
+      "title": "Beebe reports no evidence of data theft | The Latest from WDEL News",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/wdel.com/content/tncms/assets/v3/editorial/b/56/b5689370-0961-52e9-b41f-8c00c6153104/6b1dc9f72a169.social.png",
+      "domain": "wdel.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7chicago.com/post/la-porte-county-deputy-jon-samuelson-wounded-michigan-city-hospital-shooting-hurt-crash-route-35-country-road-400/20169240/",
+      "url_mobile": "https://abc7chicago.com/amp/post/la-porte-county-deputy-jon-samuelson-wounded-michigan-city-hospital-shooting-hurt-crash-route-35-country-road-400/20169240/",
+      "title": "La Porte County Deputy Jon Samuelson , wounded in Michigan City hospital shooting , hurt in crash near Route 35 , Country Road 400 N . ",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20169321_121626-wls-IN-crash-11avo-vid.jpg",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wmuk.org/2026-12-14/nessel-looks-back-at-civil-cases-some-successful-some-not-during-8-years-in-office",
+      "url_mobile": "https://www.wmuk.org/2026-12-14/nessel-looks-back-at-civil-cases-some-successful-some-not-during-8-years-in-office?_amp=true",
+      "title": "Nessel looks back at civil cases some successful , some not during 8 years in office",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://npr-brightspot.s3.amazonaws.com/be/c8/3d0165214565b4a7e3a4dc04fa4b/utility0404-foto.JPG",
+      "domain": "wmuk.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.marinij.com/2026/12/16/editorial-nvidia-must-fire-ceo-jensen-huang/",
+      "url_mobile": "",
+      "title": "Guest editorial : Nvidia board must stiffen spine and ignore Trump then dump Huang \u2013 Marin Independent Journal",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://www.marinij.com/wp-content/uploads/2026/12/202612110415MCT_____PHOTO____BIZ-AI-BOOM-ECONOMY-FILEPIC-GET.jpg",
+      "domain": "marinij.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kste.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kste.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1067theeagle.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1067theeagle.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kdwb.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kdwb.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://patriotla.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "patriotla.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1041theedge.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1041theedge.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://98txt.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "98txt.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://985thefox.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "985thefox.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://hot1019nwa.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "hot1019nwa.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://real923la.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "real923la.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://classiccountry957.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "classiccountry957.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://thebullcountry.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "thebullcountry.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://magic989fm.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "magic989fm.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://925wpap.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "925wpap.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://981kvet.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "981kvet.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1023wsus.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1023wsus.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://967stevefm.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "967stevefm.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://rock951.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "rock951.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://newsradio1470.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "newsradio1470.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://k93country.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "k93country.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kix104.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kix104.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://talkradio1080.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "talkradio1080.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://realrock1057.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "realrock1057.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kfyi.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kfyi.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://thebeat1037.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "thebeat1037.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1460kltc.iheart.com/content/2026-12-16-firefighter-fatally-shot-after-mistakenly-approaching-wrong-home/",
+      "url_mobile": "",
+      "title": "Firefighter Fatally Shot After Mistakenly Approaching Wrong Home",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/5f90af2d85fe21e085ff2e3f?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1460kltc.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nydailynews.com/2026/12/15/2-laguardia-controllers-were-fired-for-leaving-early-on-night-jet-struck-truck-memo-shows/",
+      "url_mobile": "",
+      "title": "2 LaGuardia controllers were fired for leaving early on night jet struck truck , memo shows",
+      "seendate": "20261216T073000Z",
+      "socialimage": "https://www.nydailynews.com/wp-content/uploads/2026/03/Canada_Air_Canada_Crash_479_4.jpg",
+      "domain": "nydailynews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.bignewsnetwork.com/news/279508086/google-to-pay-usd1-billion-in-ftc-child-privacy-deal-official-says",
+      "url_mobile": "",
+      "title": "Google to pay $1 billion in FTC child privacy deal , official says",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/ded864f/9b796fdb-c2f7-4e7f-b7aa-3d9018dfcdd9/1/Google-1-600x315.jpg",
+      "domain": "bignewsnetwork.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.texasguardian.com/news/279508086/google-to-let-schools-switch-off-ai-search-in-ftc-deal-official-says",
+      "url_mobile": "",
+      "title": "Google to let schools switch off AI search in FTC deal , official says",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/ded864f/9b796fdb-c2f7-4e7f-b7aa-3d9018dfcdd9/1/Google-1-600x315.jpg",
+      "domain": "texasguardian.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://quickcountry.com/ixp/204/p/country-songwriters-lose-lawsuit-mariah-carey-all-i-want-for-christmas-is-you/",
+      "url_mobile": "",
+      "title": "Country Songwriters Lose Big in Mariah Carey Xmas Song Lawsuit",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://townsquare.media/site/204/files/2026/12/attachment-social-image-204-2026-12-16-13-34-47.jpg?&q=75&format=natural",
+      "domain": "quickcountry.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wbkr.com/ixp/204/p/country-songwriters-lose-lawsuit-mariah-carey-all-i-want-for-christmas-is-you/",
+      "url_mobile": "",
+      "title": "Country Songwriters Lose Big in Mariah Carey Xmas Song Lawsuit",
+      "seendate": "20261216T211500Z",
+      "socialimage": "https://townsquare.media/site/204/files/2026/12/attachment-social-image-204-2026-12-16-13-34-47.jpg?&q=75&format=natural",
+      "domain": "wbkr.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.gdnonline.com:443/Details/1416278",
+      "url_mobile": "",
+      "title": "World News : Three Black Sea ships hit",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://www.gdnonline.com/gdnimages/20261219%5C20261219_023625_0.jpg",
+      "domain": "gdnonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.cleveland19.com/2026/12/11/residents-scramble-leave-east-cleveland-apartments-power-shuts-off-during-evacuation/",
+      "url_mobile": "https://www.cleveland19.com/2026/12/11/residents-scramble-leave-east-cleveland-apartments-power-shuts-off-during-evacuation/?outputType=amp",
+      "title": "Residents scramble to leave East Cleveland apartments as power shuts off during evacuation",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://gray-woio-prod.gtv-cdn.com/resizer/v2/YBINKS7A2VH4ZKDTXBLVGWPWMU.png?auth=aedf524f14f32de5e3fb8f62a54405fc376539003abbca9adffcd5683de662ab&smart=true",
+      "domain": "cleveland19.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.blazersedge.com/post/zxzGQ4C00CvJ",
+      "url_mobile": "",
+      "title": "Portland Fire to open second season at Moda , May 7th",
+      "seendate": "20261215T043000Z",
+      "socialimage": "",
+      "domain": "blazersedge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nbcwashington.com/news/national-international/2-laguardia-controllers-fired-for-leaving-early-on-night-of-deadly-runway-crash-memo/4196802/",
+      "url_mobile": "https://www.nbcwashington.com/news/national-international/2-laguardia-controllers-fired-for-leaving-early-on-night-of-deadly-runway-crash-memo/4196802/?amp=1",
+      "title": "LaGuardia controllers fired for leaving early before runway crash \u2013 NBC4 Washington",
+      "seendate": "20261216T073000Z",
+      "socialimage": "https://media.nbcwashington.com/2026/12/GettyImages-2267930566.jpg?quality=85&strip=all",
+      "domain": "nbcwashington.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.deperu.com/tv/ujgomFUl5B8.alianza-campeon-nacional-mannucci-en-liga-1-radio-nacional-en-vivo-nacional-deportes-14-12-26.UCVW7J-lF26d3G3X8i2zmKow.html",
+      "url_mobile": "",
+      "title": "Video : ALIANZA CAMPE\u00d3N NACIONAL MANNUCCI EN LIGA 1 Radio Nacional EN VIVO : NACIONAL DEPORTES 14 / 12 / 26 por Radio Nacional",
+      "seendate": "20261216T053000Z",
+      "socialimage": "https://i.ytimg.com/vi/ujgomFUl5B8/hqdefault.jpg",
+      "domain": "deperu.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://real923la.iheart.com/content/2026-12-14-j-cole-makes-history-at-stadium-show-for-the-fall-off-tour-finale/",
+      "url_mobile": "",
+      "title": "J . Cole Makes History At Stadium Show For  The Fall - Off Tour  Finale",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://i.iheart.com/v3/re/new_assets/6b200ba19a07070f0fbc1108?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "real923la.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.deperu.com/tv/RuG-HAcP6To.te-banas-y-sigues-sudando-calor-extremo-en-lima-y-sensacion-termica-podria-superar-los-37-grados.UCpSJ5fGhmAME9Kx2D3ZvN3Q.html",
+      "url_mobile": "",
+      "title": "Video :  Te ba\u00f1as y sigues sudando : Calor extremo en Lima y sensaci\u00f3n t\u00e9rmica podr\u00eda superar los 37 grados por Latina Noticias",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://i.ytimg.com/vi/RuG-HAcP6To/hqdefault.jpg",
+      "domain": "deperu.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.oann.com/newsroom/scotus-leaves-ten-commandments-classroom-mandates-intact/",
+      "url_mobile": "",
+      "title": "SCOTUS leaves Ten Commandments classroom mandates intact",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://www.oann.com/wp-content/uploads/2026/12/GettyImages-53137739.webp",
+      "domain": "oann.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://katv.com/news/local/pulaski-county-filing-boosts-charges-in-arkansas-bar-exam-scandal-to-82-counts",
+      "url_mobile": "",
+      "title": "Pulaski County filing boosts charges in Arkansas bar exam scandal to 82 counts",
+      "seendate": "20261216T053000Z",
+      "socialimage": "",
+      "domain": "katv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.tmz.com/2026/12/13/usher-feeds-cherry-to-fan-at-chris-brown-concert/",
+      "url_mobile": "",
+      "title": "Usher Feeds Cherries to Very Handsy Fan at Last Tour Concert With Chris Brown",
+      "seendate": "20261213T164500Z",
+      "socialimage": "https://imagez.tmz.com/image/a6/16by9/2026/12/13/a6bd063b52ac47f6941f8c3f8df459bd_xl.jpg",
+      "domain": "tmz.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://talkingpointsmemo.com/edblog/the-backchannel/netanyahu-says-hell-light-the-streets-on-fire",
+      "url_mobile": "",
+      "title": "Netanyahu Says Hell  Light the Streets on Fire  - TPM \u2013 Talking Points Memo",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://talkingpointsmemo.com/wp-content/uploads/2026/12/GettyImages-2157352931.jpg",
+      "domain": "talkingpointsmemo.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.droid-life.com/2026/12/11/pixel-11-pro-still-at-black-friday-pricing-350-off/",
+      "url_mobile": "",
+      "title": "Pixel 11 Pro Still at Black Friday Pricing ( $350+ Off !) ",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://www.droid-life.com/wp-content/uploads/2026/08/Pixel-11-Pro-and-Pixel-11-Pro-XL-3.jpg",
+      "domain": "droid-life.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.marketplace.org/episode/2026/12/02/bonus-insurers-made-record-profits-last-year-where-is-the-risk-hiding-from-how-we-survive",
+      "url_mobile": "",
+      "title": "Bonus : Insurers made record profits last year . Where is the risk hiding ? From  How We Survive  ",
+      "seendate": "20261214T174500Z",
+      "socialimage": "https://img.apmcdn.org/5e1cb6ed9c336301304e8250c047dee85e3453e3/uncropped/720605-20261201-cup-house-web-2000.jpg",
+      "domain": "marketplace.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nypost.com/2026/12/11/us-news/nithya-raman-plans-more-taxpayer-funds-for-deportation-defense/",
+      "url_mobile": "",
+      "title": "Nithya Raman plans more taxpayer funds for deportation defense",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151838910.jpg?quality=75&strip=all",
+      "domain": "nypost.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.breitbart.com/politics/2026/12/12/belgian-prime-minister-de-wever-resigns-over-budget-deadlock/",
+      "url_mobile": "",
+      "title": "Belgian Prime Minister De Wever Resigns over Budget Deadlock",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://media.breitbart.com/media/2026/12/GettyImages-2307429668-2-640x335.jpg",
+      "domain": "breitbart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsaz.com/2026/12/14/us-35-south-reopen-after-crash-involving-semi-truck/",
+      "url_mobile": "https://www.wsaz.com/2026/12/14/us-35-south-reopen-after-crash-involving-semi-truck/?outputType=amp",
+      "title": "Crash involving semi - truck closes U . S . 35",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://gray-wsaz-prod.gtv-cdn.com/resizer/v2/7KIAX4VSJFEFFFTYMXW5BEY6GU.jpg?auth=b1b19b54a92d2ec9bae436665d759ec1e484ccd6ba47d87ffff28ce9da3e36c5&smart=true",
+      "domain": "wsaz.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.zerohedge.com/political/sedition-sedition-hegseth-vows-supreme-court-showdown-after-bruising-mark-kelly-loss",
+      "url_mobile": "",
+      "title": "  Sedition Is Sedition : Hegseth Vows Supreme Court Showdown After Bruising Mark Kelly Loss",
+      "seendate": "20261213T030000Z",
+      "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/hegseth-kelly-video-tease.jpg?itok=bXhl2iBQ",
+      "domain": "zerohedge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pasadenastarnews.com/2026/12/11/as-eaton-fires-2-year-anniversary-looms-attorney-coalition-to-hold-last-townhall-before-deadline-to-sue/",
+      "url_mobile": "",
+      "title": "As Eaton fire 2 - year anniversary looms , attorney coalition to hold last townhall before deadline to sue \u2013 Pasadena Star News",
+      "seendate": "20261212T013000Z",
+      "socialimage": "https://www.pasadenastarnews.com/wp-content/uploads/2026/05/LDN-L-SMOKEDAMAGE-0531-3.jpg",
+      "domain": "pasadenastarnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.mlbtraderumors.com/2026/12/braves-sign-luis-peralta-parker-mushinski-to-minor-league-deals.html",
+      "url_mobile": "",
+      "title": "Braves Sign Luis Peralta , Parker Mushinski To Minor League Deals",
+      "seendate": "20261215T043000Z",
+      "socialimage": "https://cdn.mlbtraderumors.com/files/2026/05/luis-peralta-reliever-1024x683.jpg",
+      "domain": "mlbtraderumors.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://talkradio1080.iheart.com/content/2026-12-18-mom-pleads-not-guilty-in-fatal-shooting-of-2-girls-in-ohio/",
+      "url_mobile": "",
+      "title": "Mom Pleads Not Guilty In Fatal Shooting Of 2 Girls In Ohio",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25bf41351948638063ce89?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "talkradio1080.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://koacolorado.iheart.com/content/2026-12-18-mom-pleads-not-guilty-in-fatal-shooting-of-2-girls-in-ohio/",
+      "url_mobile": "",
+      "title": "Mom Pleads Not Guilty In Fatal Shooting Of 2 Girls In Ohio",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25bf41351948638063ce89?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "koacolorado.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://700wlw.iheart.com/content/2026-12-18-mom-pleads-not-guilty-in-fatal-shooting-of-2-girls-in-ohio/",
+      "url_mobile": "",
+      "title": "Mom Pleads Not Guilty In Fatal Shooting Of 2 Girls In Ohio",
+      "seendate": "20261219T010000Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b25bf41351948638063ce89?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "700wlw.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    }
+  ]
+}

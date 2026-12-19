@@ -1,0 +1,1701 @@
+{
+  "description": "Small documented convenience sample for historical demonstration; not a complete or randomly sampled news corpus.",
+  "events": [
+    {
+      "id": "7c8ddea4e0bbc223631b",
+      "date": "2021-03-26",
+      "title": "USW gives notice of strike at ATI starting March 30",
+      "tickers": [
+        "ATI"
+      ],
+      "event_type": "strike",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://steelmarketupdate.com/2021/03/26/usw-to-strike-ati-beginning-on-tuesday",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"that it will go on strike beginning on Tuesday, March 30\". Timing: Friday; strike to begin Tue 2021-03-30.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "4c74bc9df38a2627c57a",
+      "date": "2021-04-09",
+      "title": "Boeing tells 16 airlines to address electrical grounding issue on some 737 MAX",
+      "tickers": [
+        "BA"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.news4jax.com/business/2021/04/09/airlines-pull-boeing-max-jets-to-inspect-electrical-systems/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"Boeing said Friday that the issue affected planes used by 16 airlines\". Timing: pre-market Friday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "b92e1af0a81015a81189",
+      "date": "2021-05-28",
+      "title": "Boeing halts 787 deliveries again after FAA requests more information",
+      "tickers": [
+        "BA"
+      ],
+      "event_type": "supplier_quality",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.click2houston.com/business/2021/05/28/faa-questions-lead-to-new-halt-in-deliveries-of-boeing-plane",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"Boeing has again halted deliveries of its 787 jetliner\". Timing: Friday, likely after close.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "d976a27907800c5d42f7",
+      "date": "2021-07-14",
+      "title": "J&J recalls Neutrogena and Aveeno aerosol sunscreens over benzene",
+      "tickers": [
+        "JNJ"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-consumer-inc-issues-voluntary-recall-of-specific-neutrogena-and-aveeno-aerosol-sunscreen-products-due-to-the-presence-of-benzene",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"is voluntarily recalling all lots of five\". Timing: time of day not verified.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "df966ad5cca32485505a",
+      "date": "2021-07-27",
+      "title": "Fatal acetic acid leak at LyondellBasell La Porte plant",
+      "tickers": [
+        "LYB"
+      ],
+      "event_type": "factory_shutdown",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://abc13.com/la-porte-chemical-leak-lyondellbasell-2-killed-dozens-injured/10913127/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"an acetic acid leak occurred in the facility located at 1515 Miller Cut-Off Road at about 7:35 p.m. Tuesday\". Timing: Tuesday evening, after close.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "113f77e6fa472a9a38a5",
+      "date": "2021-08-10",
+      "title": "Nabisco (Mondelez) Portland bakery workers strike",
+      "tickers": [
+        "MDLZ"
+      ],
+      "event_type": "strike",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://opb.org/article/2021/08/21/nabisco-bakery-workers-strike-portland-union-contract-negotiations",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"after union members walked out on Aug. 10 following the breakdown of contract negotiations\". Timing: time of day not verified.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "22b54929d8a675f1dea0",
+      "date": "2021-08-20",
+      "title": "GM expands Chevrolet Bolt battery-fire recall to all Bolts",
+      "tickers": [
+        "GM"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.columbian.com/news/2021/aug/20/gm-extends-recall-to-cover-all-chevy-bolts-due-to-fire-risk/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"is recalling all Chevrolet Bolt electric vehicles\". Timing: Friday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "d2a9813895177af5d953",
+      "date": "2021-10-14",
+      "title": "UAW strikes Deere at 14 US facilities",
+      "tickers": [
+        "DE"
+      ],
+      "event_type": "strike",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://ycharts.com/news/story/PRN-C9765-20211014",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"affecting more than 10,000 workers at 14 facilities across the United States.\". Timing: pre-market; strike began at midnight.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "30f31877fc7f8b33a5ac",
+      "date": "2021-12-23",
+      "title": "Explosion and fire at ExxonMobil Baytown refinery",
+      "tickers": [
+        "XOM"
+      ],
+      "event_type": "explosion",
+      "sign": -1,
+      "severity": 0.9,
+      "url": "https://www.cbsnews.com/news/baytown-exxonmobil-refinery-near-houston-major-fire",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"The fire broke out at around 1 a.m.\". Timing: fire about 1am local, pre-market.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "c5c27b27a2cefe01ee22",
+      "date": "2022-02-17",
+      "title": "Abbott recalls powdered infant formula",
+      "tickers": [
+        "ABT"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-powder-formulas-manufactured-one-plant",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T04:01:28.138786+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; day-only alignment",
+      "source_note": "FDA company announcement dated February 17, 2022.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "fd479f32a0fc4f19b1cf",
+      "date": "2022-02-20",
+      "title": "Expeditors cyberattack shuts down most operating systems globally",
+      "tickers": [
+        "EXPD"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "url": "https://www.sec.gov/Archives/edgar/data/746515/000156459022005838/expd-ex99_7.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"we shut down most of our operating systems globally\". Timing: Sunday; first session 2022-02-22.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "13660eddd747abee7f88",
+      "date": "2022-03-27",
+      "title": "Tesla suspends Shanghai factory during Shanghai lockdown",
+      "tickers": [
+        "TSLA"
+      ],
+      "event_type": "factory_shutdown",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.cnbc.com/2022/03/27/tesla-to-halt-shanghai-factory-production-amid-covid-curbs-bloomberg-news-reports.html",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"suspending production at its Shanghai factory\". Timing: Sunday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "e71b945a2c5ebda0877f",
+      "date": "2022-06-14",
+      "title": "Ford stops Mustang Mach-E deliveries ahead of contactor recall",
+      "tickers": [
+        "F"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://electrek.co/2022/06/14/ford-stops-mustang-mach-e-deliveries-issue-safety-recall/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"stop delivering Mustang Mach-E\". Timing: intraday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "d866fd7ae33d0250a8fc",
+      "date": "2022-08-31",
+      "title": "NVIDIA discloses export license restrictions for A100 and H100",
+      "tickers": [
+        "NVDA"
+      ],
+      "event_type": "export_ban",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T04:01:28.138786+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; day-only alignment",
+      "source_note": "Public filing dated August 31; government notification was August 26. Date is disclosure, not private notification.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "94f99e83a2391f448b29",
+      "date": "2022-09-07",
+      "title": "Pentagon suspends F-35 deliveries over Chinese-origin alloy in Honeywell magnet",
+      "tickers": [
+        "LMT",
+        "HON"
+      ],
+      "event_type": "supplier_quality",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.defensenews.com/air/2022/09/07/pentagon-suspends-f-35-deliveries-over-chinese-alloy-in-magnet",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"Honeywell told it about the Chinese-sourced alloy in late August.\". Timing: time of day unknown.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "21f48ec7b4c3b119a56d",
+      "date": "2022-10-12",
+      "title": "Applied Materials cuts quarterly outlook about $400M on China export rules",
+      "tickers": [
+        "AMAT"
+      ],
+      "event_type": "export_ban",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312522261327/d370937dex991.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"reduce its fourth-quarter net sales by approximately $400 million\". Timing: after close (8-K).",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "b8a6cf4ca82baaf56657",
+      "date": "2022-11-06",
+      "title": "Apple says COVID restrictions cut iPhone 14 Pro output at Zhengzhou",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "factory_shutdown",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.cnbc.com/2022/11/06/apple-warns-covid-restrictions-in-china-are-hurting-iphone-production-.html",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"Apple said in a statement on Sunday that it has temporarily reduced iPhone 14 production because of Covid-19 restrictions\". Timing: Sunday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "ff9c844d2da19af09e29",
+      "date": "2023-02-03",
+      "title": "Norfolk Southern train derails in East Palestine, Ohio",
+      "tickers": [
+        "NSC"
+      ],
+      "event_type": "derailment",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.ntsb.gov/investigations/Pages/RRD23MR005.aspx",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"On February 3, 2023, about 8:54 p.m., eastbound Norfolk Southern Railway (NS) train 32N derailed 38 mixed freight railcars\". Timing: Friday 8:54pm ET, after close.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "035a444c5b4444163a66",
+      "date": "2023-02-14",
+      "title": "Ford halts F-150 Lightning production and shipments over battery issue",
+      "tickers": [
+        "F"
+      ],
+      "event_type": "supplier_quality",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.cnbc.com/2023/02/14/ford-halts-f-150-lightning-production.html",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"paused production and shipments of its electric F-150 Lightning\". Timing: intraday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "9545ddb2a02c737ee150",
+      "date": "2023-02-16",
+      "title": "Tesla recalls 362,758 vehicles with FSD Beta",
+      "tickers": [
+        "TSLA"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://fortune.com/2023/02/16/tesla-recalls-all-362758-vehicles-with-full-self-driving-beta-may-cause-crashes-ota-software-update-elon-musk/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"Tesla is recalling every vehicle equipped with its Full Self-Driving Beta (FSD Beta) software, some 362,758 in all\". Timing: intraday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "0e843fef64d7076916d3",
+      "date": "2023-02-23",
+      "title": "Boeing pauses 787 deliveries over supplier analysis issue",
+      "tickers": [
+        "BA"
+      ],
+      "event_type": "supplier_quality",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.click2houston.com/business/2023/02/24/boeing-stops-deliveries-of-jet-on-questions-surrounding-part",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"stopped deliveries of its 787\". Timing: likely after close.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "af16b9322fcd78a17fad",
+      "date": "2023-04-13",
+      "title": "Boeing flags 737 MAX delivery delays from non-standard Spirit fittings",
+      "tickers": [
+        "BA"
+      ],
+      "event_type": "supplier_quality",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.click2houston.com/business/2023/04/13/boeing-max-production-could-be-slowed-by-issue-with-parts/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"non-standard manufacturing process\". Timing: Thursday, after close.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "ca7b69d7a105aa496f48",
+      "date": "2023-05-21",
+      "title": "China CAC says Micron failed security review and bars some purchases",
+      "tickers": [
+        "MU"
+      ],
+      "event_type": "import_ban",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://thedailyherald.sx/business/china-regulator-fails-micron-s-products-in-security-review-bars-some-purchases",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"failed its network security review\". Timing: Sunday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "20fa1bef09db94251ef2",
+      "date": "2023-07-25",
+      "title": "RTX accelerates Pratt & Whitney engine inspections after powder-metal issue",
+      "tickers": [
+        "RTX"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182923000030/a2023-07x258xkerexhibit991.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T04:01:28.138786+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; day-only alignment",
+      "source_note": "Inspection/removal disruption classified as recall. A320neo engine issue; issuer-level graph cannot distinguish unaffected Boeing products.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "d7ac25ec9d4827a682ee",
+      "date": "2023-08-14",
+      "title": "Clorox discloses cybersecurity incident and takes systems offline",
+      "tickers": [
+        "CLX"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "url": "https://www.sec.gov/Archives/edgar/data/21076/000155278124000563/e24323_clx-def14a.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T04:01:28.138786+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; day-only alignment",
+      "source_note": "Retrospective SEC filing explicitly confirms August 14 public disclosure; activity began August 11.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "95bf50dc717a762262d1",
+      "date": "2023-08-24",
+      "title": "Spirit and Boeing disclose mis-drilled holes on 737 aft pressure bulkhead",
+      "tickers": [
+        "BA"
+      ],
+      "event_type": "supplier_quality",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://techxplore.com/news/2023-08-spirit-aerosystems-aware-quality-issue.html",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"elongated fastener holes\". Timing: pre-market at latest.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "b48f0bc102b2004ecb16",
+      "date": "2023-09-11",
+      "title": "RTX GTF powder-metal update with about $3B charge",
+      "tickers": [
+        "RTX"
+      ],
+      "event_type": "supplier_quality",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000089882223000025/rtx991-91123.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"RTX will record a pre-tax operating profit charge in the third quarter of 2023 of approximately $3 billion.\". Timing: Monday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "e4b8924786635812fc7f",
+      "date": "2023-09-12",
+      "title": "MGM Resorts issues statement on cybersecurity disruption",
+      "tickers": [
+        "MGM"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000789570/a390c443-0c40-4025-aba2-74505ab3c9e3.pdf",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T04:01:28.138786+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; day-only alignment",
+      "source_note": "Dated company statement September 12; public reports began September 11. This study uses statement date, with timing uncertainty.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "324cdd67ce57eccd68a8",
+      "date": "2023-09-12",
+      "title": "France orders Apple to halt iPhone 12 sales over radiation levels",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "import_ban",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://techxplore.com/news/2023-09-france-apple-iphone-sales-halted.html",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"halt sales of the iPhone 12\". Timing: Tuesday, European day.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "c6d95b637e99c9d791d6",
+      "date": "2023-09-15",
+      "title": "General Motors and Ford workers begin UAW strike",
+      "tickers": [
+        "F",
+        "GM"
+      ],
+      "event_type": "strike",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://uaw-newsroom.prgloo.com/press-release/uaw-launches-historic-stand-up-strike-against-big-three-automakers",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T04:01:28.138786+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; day-only alignment",
+      "source_note": "Union primary statement: strike began at midnight September 15.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "3af60db0dfc77f1d6941",
+      "date": "2023-09-27",
+      "title": "Johnson Controls cyber incident disrupts business operations",
+      "tickers": [
+        "JCI"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "url": "https://www.sec.gov/Archives/edgar/data/833444/000083344423000036/jci-20230927.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"disruption to parts of the Company\". Timing: after close (8-K).",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "d17d4ba12ff8a65fec35",
+      "date": "2023-10-17",
+      "title": "Updated BIS AI-chip export rules hit NVIDIA data-center products",
+      "tickers": [
+        "NVDA"
+      ],
+      "event_type": "export_ban",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000217/nvda-20231017.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"imposes additional licensing requirements for exports to China and Country Groups D1, D4, and D5\". Timing: BIS rule intraday; NVIDIA 8-K after close.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "dbe53cf2e1c5343635c4",
+      "date": "2023-10-24",
+      "title": "California DMV suspends GM Cruise driverless permits",
+      "tickers": [
+        "GM"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc-suspension/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"The California Department of Motor Vehicles today issued the following statement on the immediate suspension\". Timing: intraday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "e73e67e50681c98b3c55",
+      "date": "2023-12-13",
+      "title": "Tesla Autopilot recall becomes public",
+      "tickers": [
+        "TSLA"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://s.wsj.net/public/resources/documents/nhtsa-tesla-safety-recall-december-12.pdf",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T04:01:28.138786+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; day-only alignment",
+      "source_note": "NHTSA primary letter dated December 12; broad public disclosure December 13. Date sensitivity remains.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "b975615ec813fd976088",
+      "date": "2023-12-15",
+      "title": "Quaker Oats (PepsiCo) recalls granola bars and cereals over Salmonella",
+      "tickers": [
+        "PEP"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/quaker-recalls-granola-bars-and-granola-cereals-due-possible-health-risk",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"recall of specific granola bars\". Timing: Friday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "ce6f8533438a2e326fb1",
+      "date": "2023-12-18",
+      "title": "Apple pauses US Apple Watch Series 9 and Ultra 2 sales after ITC order",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "import_ban",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.mactrast.com/2023/12/apple-halting-sales-of-apple-watch-series-9-and-ultra-2-in-u-s-due-to-ongoing-patent-dispute/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"pausing sales of the Apple Watch Series 9\". Timing: Monday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "6ddc1c0217af398a0421",
+      "date": "2023-12-22",
+      "title": "GM stop-sale on Chevrolet Blazer EV over software problems",
+      "tickers": [
+        "GM"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://insideevs.com/news/702188/chevy-blazer-ev-stop-sale/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"the stop-sale order was issued late Friday\". Timing: late Friday; next session Dec 26.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "f75fb11dca2e7eeededd",
+      "date": "2024-01-05",
+      "title": "Alaska Airlines 1282 Boeing 737-9 MAX door plug blowout",
+      "tickers": [
+        "BA",
+        "ALK"
+      ],
+      "event_type": "supplier_quality",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.ksl.com/article/50836516/alaska-airlines-flight-makes-emergency-landing-after-window-and-chunk-of-fuselage-blow-out",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"made an emergency landing in Oregon on Friday\". Timing: Friday 7:52pm ET, after close.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "20fa74b83f499c85c21c",
+      "date": "2024-01-11",
+      "title": "Tesla suspends Giga Berlin production over Red Sea parts shortage",
+      "tickers": [
+        "TSLA"
+      ],
+      "event_type": "factory_shutdown",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://maritime-executive.com/article/red-sea-disruption-forces-tesla-to-suspend-production-in-germany",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"suspend vehicle production at the Gigafactory Berlin\". Timing: Thursday, likely late.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "1cf5d4ea296662964290",
+      "date": "2024-02-04",
+      "title": "Boeing says about 50 undelivered 737 MAX need rework after mis-drilled holes",
+      "tickers": [
+        "BA"
+      ],
+      "event_type": "supplier_quality",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.cnbc.com/2024/02/05/new-quality-glitch-to-delay-some-boeing-737-max-deliveries.html",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"about 50 undelivered 737 Max\". Timing: Sunday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "e59f25b3143abbb7db36",
+      "date": "2024-02-20",
+      "title": "GM pauses sales of 2024 Colorado and Canyon over software issue",
+      "tickers": [
+        "GM"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.foxbusiness.com/markets/gm-pauses-sales-new-line-trucks-over-software-issue",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"General Motors said Tuesday it has temporarily paused sales of 2024 model year Chevrolet Colorado and GMC Canyon\". Timing: likely after close.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "cd8c7e89fc77cbe92bc6",
+      "date": "2024-02-21",
+      "title": "Change Healthcare (UnitedHealth) cyberattack",
+      "tickers": [
+        "UNH"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/unh-20240221.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"had gained access to some of the Change Healthcare information technology systems\". Timing: outage public intraday; 8-K Feb 22.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "f35874a459ddcd322aa5",
+      "date": "2024-03-05",
+      "title": "Tesla Giga Berlin halted after arson on power pylon",
+      "tickers": [
+        "TSLA"
+      ],
+      "event_type": "factory_shutdown",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.voanews.com/a/tesla-s-german-plant-halts-production-after-suspected-arson-nearby/7514201.html",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"Tesla's European Gigafactory near Berlin halted production and was left without power after suspected arson\". Timing: pre-market.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "ad736e35146613db32f1",
+      "date": "2024-04-03",
+      "title": "Taiwan earthquake disrupts Micron DRAM production",
+      "tickers": [
+        "MU"
+      ],
+      "event_type": "factory_shutdown",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465924045952/tm2411566d1_8k.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Hualien earthquake struck 2024-04-03 local time (evening of 2024-04-02 ET). Source is Micron's 8-K dated 2024-04-10 quantifying the DRAM impact. Source: \"not yet at full DRAM production\". Timing: quake after US close Apr 2; Micron statement Apr 3.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "1b89c41135f680478236",
+      "date": "2024-04-19",
+      "title": "Tesla recalls 3,878 Cybertrucks over accelerator pedal",
+      "tickers": [
+        "TSLA"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.foxbusiness.com/technology/tesla-recalls-nearly-3900-cybertrucks-over-accelerator-pedal-issue",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"recalling nearly 3,900\". Timing: intraday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "2875af475279db92054f",
+      "date": "2024-05-07",
+      "title": "Commerce revokes Intel and Qualcomm export licenses to Huawei",
+      "tickers": [
+        "INTC",
+        "QCOM"
+      ],
+      "event_type": "export_ban",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000042/qcom-20240509.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"On May 7, 2024, the U.S. Department of Commerce informed QUALCOMM Incorporated it was revoking the Company's license to export 4G and certain other integrated circuit products\". Timing: press reports May 7; 8-Ks May 8-9.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "0ca17ba622d59577caaf",
+      "date": "2024-07-19",
+      "title": "Faulty CrowdStrike Falcon update causes global Windows outage",
+      "tickers": [
+        "CRWD"
+      ],
+      "event_type": "it_outage",
+      "sign": -1,
+      "severity": 0.7,
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465924081571/tm2419936d1_8k.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"released a sensor configuration update for our Falcon sensor software that resulted in outages\". Timing: pre-market Friday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "64091f30442b56c038d2",
+      "date": "2024-08-20",
+      "title": "Microchip cyberattack leaves manufacturing below normal levels",
+      "tickers": [
+        "MCHP"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705424000153/mchp-20240820.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"operating at less than normal levels\". Timing: after close (8-K).",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "071b4c3daf738ecf2978",
+      "date": "2024-08-21",
+      "title": "Halliburton cyberattack affects systems",
+      "tickers": [
+        "HAL"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "url": "https://www.worldoil.com/news/2024/8/22/halliburton-experiences-cyberattack-at-campus-in-houston-texas/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"experienced a cyberattack on Wednesday\". Timing: Wednesday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "4d71da07a7881cf3702c",
+      "date": "2024-09-13",
+      "title": "Boeing machinists begin strike",
+      "tickers": [
+        "BA"
+      ],
+      "event_type": "strike",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292724000082/ba-20240930.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T04:01:28.138786+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; day-only alignment",
+      "source_note": "SEC quarterly filing confirms strike began September 13, 2024.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "42da7dbab837d7a0663f",
+      "date": "2024-09-23",
+      "title": "Machinists strike at Textron Aviation, Wichita",
+      "tickers": [
+        "TXT"
+      ],
+      "event_type": "strike",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.kwch.com/2024/09/23/machinists-textron-aviation-begin-strike-after-rejecting-contract-offer",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"began Day 1 of their strike on Monday\". Timing: Monday, strike day 1.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "5480fcdd836bb6edb13b",
+      "date": "2024-09-29",
+      "title": "Baxter North Cove plant closed by Hurricane Helene flooding",
+      "tickers": [
+        "BAX"
+      ],
+      "event_type": "factory_shutdown",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://investor.baxter.com/investors/events-and-news/news/press-release-details/2024/Baxter-Provides-Update-on-North-Cove-N.C.-Facility-and-Hurricane-Helene-Relief-Plans-for-Community/default.aspx",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"currently closed for production\". Timing: Sunday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "3b16dfb45d1011a62061",
+      "date": "2025-04-15",
+      "title": "NVIDIA discloses H20 China license requirement and up to $5.5B charges",
+      "tickers": [
+        "NVDA"
+      ],
+      "event_type": "export_ban",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"First quarter results are expected to include up to approximately $5.5 billion of charges\". Timing: after close (8-K).",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "aec0d88e7ff5a630d517",
+      "date": "2025-04-16",
+      "title": "AMD says new export control covers MI308, up to $800M charges",
+      "tickers": [
+        "AMD"
+      ],
+      "event_type": "export_ban",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000039/amd-20250415.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"The Export Control applies to the Company's MI308 products.\". Timing: pre-market (8-K).",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "a03391870b27837c0a4c",
+      "date": "2025-04-29",
+      "title": "GM recalls about 597,000 trucks and SUVs with 6.2L V8",
+      "tickers": [
+        "GM"
+      ],
+      "event_type": "recall",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.jalopnik.com/1846906/gm-recalls-600000-trucks-suvs-v8-engine-failures/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"recall of nearly 600,000 vehicles\". Timing: intraday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "60942b173d773c8bc074",
+      "date": "2025-05-05",
+      "title": "Machinists strike at Pratt & Whitney Connecticut",
+      "tickers": [
+        "RTX"
+      ],
+      "event_type": "strike",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.defensenews.com/industry/2025/05/05/thousands-of-machinists-strike-at-jet-engine-maker-pratt-whitney/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"went on strike early Monday\". Timing: pre-market Monday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "078b3b49e4170ae4114d",
+      "date": "2025-05-13",
+      "title": "Nucor cyber incident halts production at various locations",
+      "tickers": [
+        "NUE"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312525119311/d795264d8k.htm",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "8-K date of report 2025-05-13; incident disclosed in that filing. Source: \"halted certain production operations\". Timing: pre-market (8-K).",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "30a7686564e869f40412",
+      "date": "2025-08-03",
+      "title": "Machinists strike Boeing St. Louis defense sites",
+      "tickers": [
+        "BA"
+      ],
+      "event_type": "strike",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://www.kpbs.org/news/national/2025/08/03/more-than-3-000-boeing-workers-begin-strike-after-rejecting-a-contract-offer",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"began striking at midnight\". Timing: Sunday; strike from midnight.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "bd3dce04577486ff3506",
+      "date": "2025-08-28",
+      "title": "UAW strike at GE Aerospace Evendale and Erlanger",
+      "tickers": [
+        "GE"
+      ],
+      "event_type": "strike",
+      "sign": -1,
+      "severity": 0.6,
+      "url": "https://uaw-newsroom.prgloo.com/press-release/uaw-members-at-ge-aerospace-are-on-strike-after-rejecting-companys-final-offer",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"walked out on strike\". Timing: pre-market.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "6599f9e42345d67d0def",
+      "date": "2025-09-17",
+      "title": "China reportedly tells firms to cancel NVIDIA RTX Pro 6000D orders",
+      "tickers": [
+        "NVDA"
+      ],
+      "event_type": "import_ban",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.engadget.com/ai/china-reportedly-bans-tech-companies-from-buying-nvidias-ai-chips-120143740.html",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"to cancel their orders for and to stop testing NVIDIA's RTX Pro 6000D\". Timing: pre-market (FT report).",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "c9a51f5ee60138749ca3",
+      "date": "2025-10-07",
+      "title": "Novelis Oswego aluminum plant fire disrupts Ford F-Series supply",
+      "tickers": [
+        "F"
+      ],
+      "event_type": "factory_fire",
+      "sign": -1,
+      "severity": 0.8,
+      "url": "https://www.cnbc.com/2025/10/07/stocks-making-the-biggest-moves-midday-orcl-fig-tmq-f-and-more.html",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"a fire at a key supplier\". Timing: WSJ report; fire itself 2025-09-16.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "4f7de2cde12b6ea8280c",
+      "date": "2025-10-20",
+      "title": "AWS us-east-1 outage",
+      "tickers": [
+        "AMZN"
+      ],
+      "event_type": "it_outage",
+      "sign": -1,
+      "severity": 0.7,
+      "url": "https://aws.amazon.com/message/101925/",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T05:48:41+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Public disclosure date; weekend/holiday dates anchor to the prior session",
+      "source_note": "Source: \"While the event started at 11:48 PM PDT on October 19 and ended at 2:20 PM PDT on October 20\". Timing: pre-market Monday.",
+      "classification_method": "Manually curated event type; heuristic severity, not measured"
+    },
+    {
+      "id": "8a5e3ec0466b72d05c75",
+      "date": "2026-10-28",
+      "title": "Apple unveils groundbreaking MacBook\u00a0Pro with PROLED\u00a0XDR\u00a0Display and Touch for the first time on Mac",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/",
+      "source_url": "https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/",
+      "source_quote": "Apple unveils groundbreaking MacBook Pro with PROLED XDR Display and Touch for the first time on Mac",
+      "source_sha256": "9459b631929c7352d5d33efbbd17536ed06d7f35146f485ac461b66d0611559b",
+      "source_snapshot": "data/events/sources/9459b631929c7352d5d3.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:12.300418+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "October 28, 2026"
+    },
+    {
+      "id": "0c4f0cd963bcd6957b02",
+      "date": "2026-11-02",
+      "title": "Apple reports fourth quarter results",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "earnings_growth",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+      "source_url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+      "source_quote": "The Company posted quarterly revenue of $114.5 billion, up 12 percent year over year.",
+      "source_sha256": "701dcceba2091db1166843d74aaeeac5424e0213b517e039928a261b497d2455",
+      "source_snapshot": "data/events/sources/701dcceba2091db11668.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:12.382931+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "November 2, 2026"
+    },
+    {
+      "id": "07a7c0a4aa56b3e5983b",
+      "date": "2021-09-14",
+      "title": "Apple introduces iPhone\u00a013 and iPhone\u00a013\u00a0mini, delivering breakthrough camera innovations and a powerhouse chip with an impressive leap in battery life",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2021/09/apple-introduces-iphone-13-and-iphone-13-mini/",
+      "source_url": "https://www.apple.com/newsroom/2021/09/apple-introduces-iphone-13-and-iphone-13-mini/",
+      "source_quote": "Apple introduces iPhone 13 and iPhone 13 mini, delivering breakthrough camera innovations and a powerhouse chip with an impressive leap",
+      "source_sha256": "5bfacff3c549ab92d48f9500ae7b18f62892c3ff6d21df35d72220ca41ddd6b1",
+      "source_snapshot": "data/events/sources/5bfacff3c549ab92d48f.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:46.859375+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "September 14, 2021"
+    },
+    {
+      "id": "a325bd17620fd86ab02d",
+      "date": "2021-10-18",
+      "title": "Game-changing MacBook\u00a0Pro with M1\u00a0Pro and M1\u00a0Max delivers extraordinary performance and battery life, and features the world\u2019s best notebook display",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2021/10/apple-unveils-game-changing-macbook-pro/",
+      "source_url": "https://www.apple.com/newsroom/2021/10/apple-unveils-game-changing-macbook-pro/",
+      "source_quote": "Game-changing MacBook Pro with M1 Pro and M1 Max delivers extraordinary performance and battery life, and features the world\u2019s best",
+      "source_sha256": "26212103c038dc5366b791f3d8ff74668884537cb8acda31dd7100754f9e8706",
+      "source_snapshot": "data/events/sources/26212103c038dc5366b7.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:47.588854+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "October 18, 2021"
+    },
+    {
+      "id": "9110e96fcb75b6e5bdd3",
+      "date": "2022-06-06",
+      "title": "Apple unveils all-new MacBook Air, supercharged by the new M2 chip",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2022/06/apple-unveils-all-new-macbook-air-supercharged-by-the-new-m2-chip/",
+      "source_url": "https://www.apple.com/newsroom/2022/06/apple-unveils-all-new-macbook-air-supercharged-by-the-new-m2-chip/",
+      "source_quote": "Apple unveils all-new MacBook Air, supercharged by the new M2 chip",
+      "source_sha256": "83712e3f4f50c5869409ef5f9f6ffc44de5c8a032df61deafda6448240bf3bf5",
+      "source_snapshot": "data/events/sources/83712e3f4f50c5869409.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:49.326733+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "June 6, 2022"
+    },
+    {
+      "id": "82ba861afeec0a1b793e",
+      "date": "2022-09-07",
+      "title": "Apple introduces iPhone\u00a014 and iPhone\u00a014\u00a0Plus",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2022/09/apple-introduces-iphone-14-and-iphone-14-plus/",
+      "source_url": "https://www.apple.com/newsroom/2022/09/apple-introduces-iphone-14-and-iphone-14-plus/",
+      "source_quote": "Apple introduces iPhone 14 and iPhone 14 Plus",
+      "source_sha256": "50796f769f4ec177d9152071dcf16e06be28ee74e055840cf3d1742e4054e37b",
+      "source_snapshot": "data/events/sources/50796f769f4ec177d915.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:50.056716+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "September 7, 2022"
+    },
+    {
+      "id": "6c01d43ff94c8d6c856e",
+      "date": "2022-10-18",
+      "title": "Apple introduces next-generation iPad\u00a0Pro, supercharged by the M2 chip",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2022/10/apple-introduces-next-generation-ipad-pro-supercharged-by-the-m2-chip/",
+      "source_url": "https://www.apple.com/newsroom/2022/10/apple-introduces-next-generation-ipad-pro-supercharged-by-the-m2-chip/",
+      "source_quote": "Apple introduces next-generation iPad Pro, supercharged by the M2 chip",
+      "source_sha256": "6d3ee98c11063f289e42235f77cba5e2a011534732471fb2e4c072ea70f9c8cc",
+      "source_snapshot": "data/events/sources/6d3ee98c11063f289e42.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:50.708185+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "October 18, 2022"
+    },
+    {
+      "id": "af234714b595b1471a11",
+      "date": "2023-01-17",
+      "title": "Apple unveils MacBook\u00a0Pro featuring M2\u00a0Pro and M2\u00a0Max, with more game-changing performance and the longest battery life ever in a Mac",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2023/01/apple-unveils-macbook-pro-featuring-m2-pro-and-m2-max/",
+      "source_url": "https://www.apple.com/newsroom/2023/01/apple-unveils-macbook-pro-featuring-m2-pro-and-m2-max/",
+      "source_quote": "Apple unveils MacBook Pro featuring M2 Pro and M2 Max, with more game-changing performance and the longest battery life ever",
+      "source_sha256": "562cb2eac5b0f1fb7d3fd11e9affaef268e95d4efce3424e458019a38450cf00",
+      "source_snapshot": "data/events/sources/562cb2eac5b0f1fb7d3f.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:51.415899+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "January 17, 2023"
+    },
+    {
+      "id": "c78e0a5d797a5908e863",
+      "date": "2023-06-05",
+      "title": "Apple introduces the 15\u2011inch MacBook\u00a0Air",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2023/06/apple-introduces-the-15-inch-macbook-air/",
+      "source_url": "https://www.apple.com/newsroom/2023/06/apple-introduces-the-15-inch-macbook-air/",
+      "source_quote": "Apple introduces the 15\u2011inch MacBook Air",
+      "source_sha256": "d867250014598193831f1b133592730372480310b306a94b0983dcfdc441e5a3",
+      "source_snapshot": "data/events/sources/d867250014598193831f.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:52.079019+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "June 5, 2023"
+    },
+    {
+      "id": "33350b5917d330ba67cf",
+      "date": "2023-09-12",
+      "title": "Apple debuts iPhone\u00a015 and iPhone\u00a015\u00a0Plus",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/",
+      "source_url": "https://www.apple.com/newsroom/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/",
+      "source_quote": "Apple debuts iPhone 15 and iPhone 15 Plus",
+      "source_sha256": "0816786cf92e9fbd7382e85f733e8c3f443b1aa98565068c38200606a14276b2",
+      "source_snapshot": "data/events/sources/0816786cf92e9fbd7382.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:52.848708+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "September 12, 2023"
+    },
+    {
+      "id": "a0b50adb56a59479f118",
+      "date": "2023-10-30",
+      "title": "Apple unveils the new MacBook\u00a0Pro featuring the M3 family of chips, making the world\u2019s best pro laptop even\u00a0better",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2023/10/apple-unveils-new-macbook-pro-featuring-m3-chips/",
+      "source_url": "https://www.apple.com/newsroom/2023/10/apple-unveils-new-macbook-pro-featuring-m3-chips/",
+      "source_quote": "Apple unveils the new MacBook Pro featuring the M3 family of chips, making the world\u2019s best pro laptop even better",
+      "source_sha256": "c4411141aed950f0f0046e48918dd70cc1e94c327ec453279dd6fe34a4e9ebd2",
+      "source_snapshot": "data/events/sources/c4411141aed950f0f004.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:53.114327+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "October 30, 2023"
+    },
+    {
+      "id": "1d29d4eeb8324607c0dc",
+      "date": "2024-03-04",
+      "title": "Apple unveils the new 13- and 15\u2011inch MacBook\u00a0Air with the powerful M3 chip",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2024/03/apple-unveils-the-new-13-and-15-inch-macbook-air-with-the-powerful-m3-chip/",
+      "source_url": "https://www.apple.com/newsroom/2024/03/apple-unveils-the-new-13-and-15-inch-macbook-air-with-the-powerful-m3-chip/",
+      "source_quote": "Apple unveils the new 13- and 15\u2011inch MacBook Air with the powerful M3 chip",
+      "source_sha256": "e44a4b6ae601c4c6ced0824f7d0129723a393a85a464803ff325ce12be1abc1a",
+      "source_snapshot": "data/events/sources/e44a4b6ae601c4c6ced0.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:53.711318+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "March 4, 2024"
+    },
+    {
+      "id": "3a253bbc081e39440eab",
+      "date": "2024-05-07",
+      "title": "Apple unveils stunning new iPad\u00a0Pro with the world\u2019s most advanced display, M4\u00a0chip, and Apple\u00a0Pencil\u00a0Pro",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/",
+      "source_url": "https://www.apple.com/newsroom/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/",
+      "source_quote": "Apple unveils stunning new iPad Pro with the world\u2019s most advanced display, M4 chip, and Apple Pencil Pro",
+      "source_sha256": "025f1d8e99b4dce336e6efaf2d00bddacf23800cfbacc89c573ae5ce0de260b4",
+      "source_snapshot": "data/events/sources/025f1d8e99b4dce336e6.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:54.469763+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "May 7, 2024"
+    },
+    {
+      "id": "df44ee4363d7911c4ffd",
+      "date": "2024-09-09",
+      "title": "Apple introduces iPhone\u00a016 and iPhone\u00a016\u00a0Plus",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/",
+      "source_url": "https://www.apple.com/newsroom/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/",
+      "source_quote": "Apple introduces iPhone 16 and iPhone 16 Plus",
+      "source_sha256": "920ee1dad4571ab2b6944446bb02c0c17d4477933a3c0d8c7e9b6ce68cf94b92",
+      "source_snapshot": "data/events/sources/920ee1dad4571ab2b694.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:55.209201+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "September 9, 2024"
+    },
+    {
+      "id": "e00dc33b69a92012dc4d",
+      "date": "2025-02-19",
+      "title": "Apple debuts iPhone\u00a016e: A\u00a0powerful new member of the iPhone\u00a016 family",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2025/02/apple-debuts-iphone-16e-a-powerful-new-member-of-the-iphone-16-family/",
+      "source_url": "https://www.apple.com/newsroom/2025/02/apple-debuts-iphone-16e-a-powerful-new-member-of-the-iphone-16-family/",
+      "source_quote": "Apple debuts iPhone 16e: A powerful new member of the iPhone 16 family",
+      "source_sha256": "faa3c4dc085983a61ed660912292e948c4ad0c11926bd5897e27b7c27ebef29a",
+      "source_snapshot": "data/events/sources/faa3c4dc085983a61ed6.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:56.393226+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "February 19, 2025"
+    },
+    {
+      "id": "164bcd53aeda2f566e3a",
+      "date": "2025-09-09",
+      "title": "Apple unveils iPhone\u00a017\u00a0Pro and iPhone\u00a017\u00a0Pro\u00a0Max, the\u00a0most powerful and advanced Pro models\u00a0ever",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/",
+      "source_url": "https://www.apple.com/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/",
+      "source_quote": "Apple unveils iPhone 17 Pro and iPhone 17 Pro Max, the most powerful and advanced Pro models ever",
+      "source_sha256": "d87cf963a452f05bfce1a88019a64f128ad680311edcc900b067b896121fc4b9",
+      "source_snapshot": "data/events/sources/d87cf963a452f05bfce1.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:58.172024+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "September 9, 2025"
+    },
+    {
+      "id": "cfbd3dc2d8b4d68db119",
+      "date": "2025-10-15",
+      "title": "Apple unveils new 14\u2011inch MacBook\u00a0Pro powered by the M5\u00a0chip, delivering the next big leap in AI for the Mac",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2025/10/apple-unveils-new-14-inch-macbook-pro-powered-by-the-m5-chip/",
+      "source_url": "https://www.apple.com/newsroom/2025/10/apple-unveils-new-14-inch-macbook-pro-powered-by-the-m5-chip/",
+      "source_quote": "Apple unveils new 14\u2011inch MacBook Pro powered by the M5 chip, delivering the next big leap in AI for the",
+      "source_sha256": "4ee56c909e792f1aafecaf0c2b4863c166230a9acda67c6a4e171f88ee84e178",
+      "source_snapshot": "data/events/sources/4ee56c909e792f1aafec.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:59.048284+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "October 15, 2025"
+    },
+    {
+      "id": "855d2eef88846c9f880d",
+      "date": "2026-03-02",
+      "title": "Apple introduces iPhone\u00a017e",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2026/03/apple-introduces-iphone-17e/",
+      "source_url": "https://www.apple.com/newsroom/2026/03/apple-introduces-iphone-17e/",
+      "source_quote": "Apple introduces iPhone 17e",
+      "source_sha256": "c80d89c8a76c1e5146fca827a9580b8927b2859d0b9fbb7c66bbda168fad3fc0",
+      "source_snapshot": "data/events/sources/c80d89c8a76c1e5146fc.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:04:59.265152+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "March 2, 2026"
+    },
+    {
+      "id": "d5ddfd2c468ac919549f",
+      "date": "2022-03-08",
+      "title": "Apple announces the new iPhone\u00a0SE: a\u00a0powerful smartphone in an iconic design",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2022/03/apple-announces-the-new-iphone-se-a-powerful-smartphone-in-an-iconic-design/",
+      "source_url": "https://www.apple.com/newsroom/2022/03/apple-announces-the-new-iphone-se-a-powerful-smartphone-in-an-iconic-design/",
+      "source_quote": "Apple announces the new iPhone SE: a powerful smartphone in an iconic design",
+      "source_sha256": "51d32908347b42419af6312b93894c45b08f90a0774e4fe07c858be8ef018c8d",
+      "source_snapshot": "data/events/sources/51d32908347b42419af6.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:05:21.689903+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "March 8, 2022"
+    },
+    {
+      "id": "4086d75554aebbdf7ac6",
+      "date": "2024-01-08",
+      "title": "Apple Vision Pro available in the U.S. on February\u00a02",
+      "tickers": [
+        "AAPL"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.apple.com/newsroom/2024/01/apple-vision-pro-available-in-the-us-on-february-2/",
+      "source_url": "https://www.apple.com/newsroom/2024/01/apple-vision-pro-available-in-the-us-on-february-2/",
+      "source_quote": "Apple Vision Pro available in the U.S. on February 2",
+      "source_sha256": "4685b91b55d5c0143e1900826602c563c71eab670ec6311bc2c8a45cd552f3e5",
+      "source_snapshot": "data/events/sources/4685b91b55d5c0143e19.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:05:22.442399+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched company release publication date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "source_date_quote": "January 8, 2024"
+    },
+    {
+      "id": "6a74c9bc03671542435b",
+      "date": "2026-10-01",
+      "title": "FAA delays Boeing MAX 10 certification pending software analysis",
+      "tickers": [
+        "BA"
+      ],
+      "event_type": "supplier_quality",
+      "sign": -1,
+      "severity": 0.4,
+      "url": "https://www.investing.com/news/stock-market-news/us-faa-set-to-convene-review-of-boeing-737-max-software-issue-on-friday-4928125",
+      "source_url": "https://www.investing.com/news/stock-market-news/us-faa-set-to-convene-review-of-boeing-737-max-software-issue-on-friday-4928125",
+      "source_quote": "The FAA said this week it was delaying certification of the 737 MAX 10 until it completed its analysis.",
+      "source_date_quote": "Published Oct 01, 2026, 02:53 PM",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:05:48.816225+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Reuters publication date; web fetch confirmed Oct 1, not the scheduled Friday review",
+      "classification_method": "Manual negative certification-delay scenario; no grounding or safety finding asserted",
+      "source_note": "Fetched via web open; curl blocked. Officials did not believe the issue posed a safety concern."
+    },
+    {
+      "id": "c77a4bb9a8a57d06c01c",
+      "date": "2025-10-06",
+      "title": "AMD and OpenAI announce definitive GPU deployment agreement",
+      "tickers": [
+        "AMD"
+      ],
+      "event_type": "major_win",
+      "sign": 1,
+      "severity": 0.6,
+      "url": "https://newsroom.amd.com/news/amd-and-openai-announce-strategic-partnership-to-d/",
+      "source_url": "https://newsroom.amd.com/news/amd-and-openai-announce-strategic-partnership-to-d/",
+      "source_quote": "Under this definitive agreement, OpenAI will work with AMD as a core strategic compute partner",
+      "source_date_quote": "October 6, 2025",
+      "source_sha256": "07fa4823a9326356020170a3e62bc42e377e0b66b658bf06ddfc97ae08b661e3",
+      "source_snapshot": "data/events/sources/07fa4823a93263560201.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:39:28.221605+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched primary-source disclosure date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "evidence_notes": "Definitive multi-generation agreement; deployments begin later and the release also discloses an equity warrant. Favorable demand scenario, not guaranteed net shareholder benefit."
+    },
+    {
+      "id": "4bfceff1a7a3f32f1248",
+      "date": "2023-05-23",
+      "title": "Broadcom wins multiyear Apple component supply agreement",
+      "tickers": [
+        "AVGO"
+      ],
+      "event_type": "major_win",
+      "sign": 1,
+      "severity": 0.6,
+      "url": "https://www.apple.com/newsroom/2023/05/apple-announces-multibillion-dollar-deal-with-broadcom/",
+      "source_url": "https://www.apple.com/newsroom/2023/05/apple-announces-multibillion-dollar-deal-with-broadcom/",
+      "source_quote": "Today Apple announced a new multiyear, multibillion-dollar agreement with Broadcom",
+      "source_date_quote": "May 23, 2023",
+      "source_sha256": "e2658d298ec66a9b4e0a73c5069ab125bb26061458e92026718f9608ed24a527",
+      "source_snapshot": "data/events/sources/e2658d298ec66a9b4e0a.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:39:08.970781+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched primary-source disclosure date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "evidence_notes": "Customer-authored primary disclosure of a contract awarded to Broadcom. Issuer is AVGO, not AAPL; customer news creates dependence on Apple, not an independent industry sample."
+    },
+    {
+      "id": "d6fadec1f284997b7b74",
+      "date": "2022-09-12",
+      "title": "Micron breaks ground on new Boise memory fab",
+      "tickers": [
+        "MU"
+      ],
+      "event_type": "supplier_expansion",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://www.micron.com/about/press/media-relations/press-kits/groundbreaking-event",
+      "source_url": "https://www.micron.com/about/press/media-relations/press-kits/groundbreaking-event",
+      "source_quote": "On September 12, 2022 Micron broke ground on our leading-edge memory manufacturing fab at our headquarters in Boise, Idaho.",
+      "source_date_quote": "September 12, 2022",
+      "source_sha256": "45ebce48acedba2d8fa407078805eb7889fb8eb02376e544a29ff51ddf504fd8",
+      "source_snapshot": "data/events/sources/45ebce48acedba2d8fa4.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:39:15.414387+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched primary-source disclosure date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "evidence_notes": "Groundbreaking milestone, not the earlier investment announcement or completed production. Capacity and revenue arrive later; capital costs can outweigh benefits."
+    },
+    {
+      "id": "8105fb928d4c74566433",
+      "date": "2024-04-17",
+      "title": "Abbott raises midpoint of full-year sales and EPS guidance",
+      "tickers": [
+        "ABT"
+      ],
+      "event_type": "guidance_raise",
+      "sign": 1,
+      "severity": 0.6,
+      "url": "https://abbott.mediaroom.com/2024-04-17-Abbott-Reports-First-Quarter-2024-Results-and-Raises-Midpoint-of-Full-Year-Guidance-Ranges",
+      "source_url": "https://abbott.mediaroom.com/2024-04-17-Abbott-Reports-First-Quarter-2024-Results-and-Raises-Midpoint-of-Full-Year-Guidance-Ranges",
+      "source_quote": "we are raising our full-year sales and EPS guidance",
+      "source_date_quote": "April 17, 2024",
+      "source_sha256": "6a19fcd9cf0aa0e2e9768c9e46c2a6d54586cb40e3b861143ec29f1fafaa2149",
+      "source_snapshot": "data/events/sources/6a19fcd9cf0aa0e2e976.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:39:08.346819+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched primary-source disclosure date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "evidence_notes": "Guidance ranges were narrowed with higher midpoints; not every bound was raised. No analyst-consensus earnings beat claimed."
+    },
+    {
+      "id": "f6106d498f3cd3e731d2",
+      "date": "2024-03-18",
+      "title": "NVIDIA announces Blackwell computing platform",
+      "tickers": [
+        "NVDA"
+      ],
+      "event_type": "product_launch",
+      "sign": 1,
+      "severity": 0.5,
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing",
+      "source_quote": "NVIDIA today announced that the NVIDIA Blackwell platform has arrived",
+      "source_date_quote": "March 18, 2024",
+      "source_sha256": "e133b0dd42236cdd497e5f859527a19d67b66ad98595cb050300540c1e481fcf",
+      "source_snapshot": "data/events/sources/e133b0dd42236cdd497e.html.gz",
+      "source": "curated_primary_source",
+      "retrieved_at": "2026-11-05T07:39:08.654800+00:00",
+      "review_status": "documented_historical_example",
+      "date_basis": "Fetched primary-source disclosure date; day-level alignment",
+      "classification_method": "Manual catalyst sign; positive scenario, not an observed price label",
+      "evidence_notes": "Platform announcement, not immediate general availability or a demonstrated positive return."
+    }
+  ]
+}

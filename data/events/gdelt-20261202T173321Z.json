@@ -1,0 +1,2650 @@
+{
+  "retrieved_at": "2026-12-02T17:33:21.258420+00:00",
+  "source": "GDELT DOC 2.0 via gdelt-doc-api",
+  "query": "(fire OR explosion OR strike OR lawsuit OR recall OR \"export ban\" OR sanctions OR cyberattack OR \"earnings beat\" OR \"product launch\" OR \"raises guidance\" OR \"major contract\" OR \"rate cut\" OR \"supplier expansion\") sourcecountry:US &timespan=1w&maxrecords=250",
+  "events": [
+    {
+      "id": "7eb22110444206ebd099",
+      "date": "2026-12-02",
+      "title": "AG : Kentucky joins lawsuit against Dollar General alleging deceptive pricing",
+      "url": "https://www.wlwt.com/article/kentucky-dollar-general-lawsuit-deceptive-pricing/74581025",
+      "tickers": [
+        "DG"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-02T17:33:21.258420+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "0cc761b8533f9754ca8a",
+      "date": "2026-11-27",
+      "title": "  This Is A Cyber Attack . All Day : Hackers Call BS On Official Story After NSA , FAA , Microsoft And Banks Go Dark",
+      "url": "https://www.zerohedge.com/technology/cyber-attack-all-day-hackers-call-bs-official-story-after-nsa-faa-microsoft-and-banks-go",
+      "tickers": [
+        "MSFT"
+      ],
+      "event_type": "cyberattack",
+      "sign": -1,
+      "severity": 0.7,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-02T17:33:21.258420+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "5f2b14c0863f195121d0",
+      "date": "2026-12-02",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "https://www.wral.com/news/ap/a3b8f-google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-02T17:33:21.258420+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "cb9894ad0732932b04f2",
+      "date": "2026-12-02",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "https://www.clickondetroit.com/business/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-02T17:33:21.258420+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "4c6a79a1a37cacf08a9a",
+      "date": "2026-11-30",
+      "title": "Everest Group Shareholder Alert : ClaimsFiler Reminds Investors With Losses In Excess Of $100 , 000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Everest Group , Ltd . ",
+      "url": "https://www.prnewswire.com/news-releases/everest-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-everest-group-ltd---eg-302951961.html",
+      "tickers": [
+        "EG"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-02T17:33:21.258420+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "c683552dec6f65e33141",
+      "date": "2026-12-02",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "http://www.thegazette.com/news/national/google-faces-lawsuit-from-parents-over-ai-in-schools/article_9e5f2013-7ae7-51f0-bcde-c94738aac11c.html",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-02T17:33:21.258420+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "c8ac37aecc1b02ab0118",
+      "date": "2026-12-02",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "https://www.clickorlando.com/business/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-02T17:33:21.258420+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "b98d4352098f5409244b",
+      "date": "2026-12-02",
+      "title": "Kentucky joins multi - state lawsuit against Dollar General",
+      "url": "https://www.wkyt.com/2026/12/01/kentucky-joins-multi-state-lawsuit-against-dollar-general/",
+      "tickers": [
+        "DG"
+      ],
+      "event_type": "lawsuit",
+      "sign": -1,
+      "severity": 0.4,
+      "classification_method": "headline keyword heuristic v1",
+      "source": "GDELT DOC 2.0",
+      "retrieved_at": "2026-12-02T17:33:21.258420+00:00",
+      "date_basis": "GDELT seendate; incident timing unverified",
+      "review_status": "unreviewed"
+    }
+  ],
+  "status": "ok",
+  "raw_articles": [
+    {
+      "url": "http://www.idahostatejournal.com/news/national/ap-news-in-brief-at-12-04-a-m-est/article_b5781a8e-0523-5cfc-b319-69dd23622156.html",
+      "url_mobile": "",
+      "title": "AP News in Brief at 12 : 04 a . m . EST",
+      "seendate": "20261129T071500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/idahostatejournal.com/content/tncms/assets/v3/media/d/08/d087949b-f0a0-4900-82be-8b928084cd6d/6af617d5aa92d.image.jpg?crop=1530%2C803%2C0%2C108",
+      "domain": "idahostatejournal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.thegazette.com/news/national/irans-currency-hits-another-record-low-and-other-mideast-news/article_9eedc548-7245-5bfc-99fb-e09f3d3bcfa8.html",
+      "url_mobile": "",
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "seendate": "20261129T184500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/8/8c/88c1ddd8-1258-51b3-b72a-d40a92f741b4/6b0a91e37a0ec.image.jpg?crop=7195%2C3777%2C0%2C416",
+      "domain": "thegazette.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://lancasteronline.com/news/world/irans-currency-hits-another-record-low-and-other-mideast-news/article_2d6cd439-6170-5962-82f4-dc49e477e5b6.html",
+      "url_mobile": "",
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "seendate": "20261129T173000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/assets/v3/editorial/6/8c/68c87003-845b-5a38-bb27-4b22111c46f7/6b0af4f8ed489.image.jpg?crop=1798%2C944%2C0%2C104",
+      "domain": "lancasteronline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.yakimaherald.com/news/nation_and_world/nation/irans-currency-hits-another-record-low-and-other-mideast-news/article_b64786d7-235d-5fce-860e-75e74d9db9fc.html",
+      "url_mobile": "https://www.yakimaherald.com/news/nation_and_world/nation/irans-currency-hits-another-record-low-and-other-mideast-news/article_b64786d7-235d-5fce-860e-75e74d9db9fc.amp.html",
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "seendate": "20261129T191500Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/yakimaherald.com/content/tncms/assets/v3/editorial/3/57/35795f57-a8ad-57d0-bfce-2ef3ca81fd43/6b0a9507a1553.image.jpg?crop=1798%2C944%2C0%2C104",
+      "domain": "yakimaherald.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.twincities.com/2026/11/29/2-walk-away-from-home-explosion-in-crow-wing-county/",
+      "url_mobile": "",
+      "title": "2 walk away from home explosion in Crow Wing County",
+      "seendate": "20261130T041500Z",
+      "socialimage": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvd3d3LnR3aW5jaXRpZXMuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDE3XC8wNlwvY3JvcHBlZC1mYXZpY29ud2hpdGUtY29weS5qcGciLCJ0eHQiOiJUd2luIENpdGllcyIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxMDU2NDM2MDd9.wVdtVR44-Pz7_eQ8U56KHlKUEoUGsCymT6gAmdx8o_4MQ",
+      "domain": "twincities.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7ny.com/post/brooklyn-bridge-car-fire-flames-erupt-vehicle-eastbound-side/20108925/",
+      "url_mobile": "https://abc7ny.com/amp/post/brooklyn-bridge-car-fire-flames-erupt-vehicle-eastbound-side/20108925/",
+      "title": "Brooklyn Bridge car fire : Flames erupt from vehicle on eastbound side",
+      "seendate": "20261202T043000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20108930_120126-wabc-bk-car-fire-img.jpg",
+      "domain": "abc7ny.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.mysuncoast.com/2026/12/02/two-people-recovering-after-fiery-sailboat-explosion-off-bradenton-beach/",
+      "url_mobile": "https://www.mysuncoast.com/2026/12/02/two-people-recovering-after-fiery-sailboat-explosion-off-bradenton-beach/?outputType=amp",
+      "title": "Two people recovering after fiery sailboat explosion off Bradenton Beach",
+      "seendate": "20261202T053000Z",
+      "socialimage": "https://gray-wwsb-prod.gtv-cdn.com/resizer/v2/JOCJXBSN5NHGLJNWS4VEUGWT2Q.jpg?auth=618dd462f68ea76958d14d8e63f29c90d66e659f6e79463673c06e7307479149&smart=true",
+      "domain": "mysuncoast.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://krdo.com/news/national-world/cnn-national/2026/11/28/preliminary-tests-show-no-lead-in-water-bodies-near-iowa-detonation-epa-says/",
+      "url_mobile": "",
+      "title": "Preliminary tests show no lead in water bodies near Iowa detonation , EPA says",
+      "seendate": "20261128T101500Z",
+      "socialimage": "https://krdo.b-cdn.net/2026/01/KRDO13-Default-Image_2026-860x484.jpg",
+      "domain": "krdo.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsbradio.com/news/world/israeli-strikes-kill/2KI2NGIMFY4S5DIRMKR2T6IAPQ/",
+      "url_mobile": "https://www.wsbradio.com/news/world/israeli-strikes-kill/2KI2NGIMFY4S5DIRMKR2T6IAPQ/?outputType=amp",
+      "title": "Israeli strikes kill 8 in Gaza , and other Mideast news",
+      "seendate": "20261126T124500Z",
+      "socialimage": "https://cmg-cmg-rd-20021-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FH3PNJPZELU5MZO6G2SJZ6PEKLU.jpg?auth=204d51ef9ae6245b336d6c4f013e26979046fc43e03b95fe759aa5f73882d594&smart=true",
+      "domain": "wsbradio.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nwaonline.com/news/2026/nov/29/goshen-elkins-firefighters-respond-to-explosion/",
+      "url_mobile": "",
+      "title": "Goshen , Elkins firefighters respond to explosion , structure fire in Round Mountain area",
+      "seendate": "20261130T041500Z",
+      "socialimage": "https://wehco.media.clients.ellingtoncms.com/imports/adg/photos/214171983_Police-Car-Lights-2_t1200.jpg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
+      "domain": "nwaonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.diariolibre.com/mundo/resto-del-mundo/2026/11/25/incendio-camion-el-cairo-causa-al-menos-31-muertos/3731920",
+      "url_mobile": "https://www.diariolibre.com/amp/mundo/resto-del-mundo/2026/11/25/incendio-camion-el-cairo-causa-al-menos-31-muertos/3731920",
+      "title": "Incendio cami\u00f3n El Cairo causa al menos 31 muertos",
+      "seendate": "20261126T043000Z",
+      "socialimage": "https://resources.diariolibre.com/images/2026/11/26/incendio-camion-el-cairo-causa-al-menos-31-muertos-fe15d294-focus-0-0-1200-675_wam.jpg",
+      "domain": "diariolibre.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://ujszo.com/regio/langra-kapott-egy-csaladi-haz-tetoszerkezete-szazezer-euro-kar",
+      "url_mobile": "",
+      "title": "L\u00e1ngra kapott egy csal\u00e1di h\u00e1z tet\u0151szerkezete , sz\u00e1zezer eur\u00f3 a k\u00e1r",
+      "seendate": "20261128T094500Z",
+      "socialimage": "https://ujszo.com/sites/default/files/styles/image_16_10_w1400_jpg/public/lead_image/2026-11/01_2.jpg?c",
+      "domain": "ujszo.com",
+      "language": "Hungarian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wjla.com/features/i-team/botulism-infant-formula-medical-legal-battle-byheart-bill-marler-manufactuirng-baby-parents-outbreak-hospital-infants-intensive-care-fda-federal-gwu-perrigo-capitol-hill",
+      "url_mobile": "",
+      "title": "New court filings in botulism outbreak seek to expand lawsuit , name company founders",
+      "seendate": "20261202T003000Z",
+      "socialimage": "https://wjla.com/resources/media2/16x9/484/1320/0x100/90/72d37f3c-bb2b-4963-8ef4-d3a0e4862095-Screenshot20261130122629.png",
+      "domain": "wjla.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1190kex.iheart.com/content/2026-11-29-crash-causes-woodburn-power-outage/",
+      "url_mobile": "https://1190kex.iheart.com/alternate/amp/2026-11-29-crash-causes-woodburn-power-outage/",
+      "title": "Crash Causes Woodburn Power Outage | News Radio 1190 KEX",
+      "seendate": "20261129T184500Z",
+      "socialimage": "https://i.iheart.com/v3/re/new_assets/6b0c44190233ba4480f193dc?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1190kex.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://1067theeagle.iheart.com/featured/portland-local-news/content/2026-11-29-crash-causes-woodburn-power-outage/",
+      "url_mobile": "",
+      "title": "Crash Causes Woodburn Power Outage | 106 . 7 The Eagle",
+      "seendate": "20261129T193000Z",
+      "socialimage": "https://i.iheart.com/v3/re/new_assets/6b0c44190233ba4480f193dc?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "1067theeagle.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://z100portland.iheart.com/content/2026-11-29-crash-causes-woodburn-power-outage/",
+      "url_mobile": "",
+      "title": "Crash Causes Woodburn Power Outage",
+      "seendate": "20261129T203000Z",
+      "socialimage": "https://i.iheart.com/v3/re/new_assets/6b0c44190233ba4480f193dc?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "z100portland.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nbclosangeles.com/news/local/adelanto-possible-lightning/3977385/",
+      "url_mobile": "https://www.nbclosangeles.com/news/local/adelanto-possible-lightning/3977385/?amp=1",
+      "title": "Adelanto property possibly struck by lightning",
+      "seendate": "20261202T063000Z",
+      "socialimage": "https://media.nbclosangeles.com/2026/12/adelanto-lightning.jpg?quality=85&strip=all",
+      "domain": "nbclosangeles.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.gdnonline.com:443/Details/1414275/Cyberattack-hits-British-pensions-department",
+      "url_mobile": "",
+      "title": "World News : Cyberattack hits British pensions department",
+      "seendate": "20261129T041500Z",
+      "socialimage": "https://www.gdnonline.com/gdnimages/20261129%5C20261129020156pensions.JPG",
+      "domain": "gdnonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.gdnonline.com:443/Details/1414313",
+      "url_mobile": "",
+      "title": "World News : united kingdom pensions department says cyberattack hit services , payments unaffected",
+      "seendate": "20261129T144500Z",
+      "socialimage": "https://www.gdnonline.com/gdnimages/20261129%5C20261129_122826_0.jpg",
+      "domain": "gdnonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nypost.com/2026/11/29/world-news/uk-hit-by-cyberattack-welfare-systems-pulled-offline/",
+      "url_mobile": "",
+      "title": "UK hit by cyberattack -- welfare systems pulled offline",
+      "seendate": "20261129T144500Z",
+      "socialimage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150365380.jpg?quality=75&strip=all",
+      "domain": "nypost.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wcax.com/2026/11/25/teen-killed-montpelier-apartment-fire-more-than-dozen-displaced/",
+      "url_mobile": "https://www.wcax.com/2026/11/25/teen-killed-montpelier-apartment-fire-more-than-dozen-displaced/?outputType=amp",
+      "title": "Teen killed in Montpelier apartment fire ; more than a dozen displaced",
+      "seendate": "20261126T004500Z",
+      "socialimage": "https://gray-wcax-prod.gtv-cdn.com/resizer/v2/D6FTAYPCB5AH7PYPXPJWEHXZU4.jpg?auth=783fe81f481ee3ac9dddfec31dc8a47b16de1673b7d273a0026617bc29053587&smart=true",
+      "domain": "wcax.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcbd.com/2026/11/30/college-board-is-latest-victim-possible-ai-hack-heres-what-info-could-be-risk/",
+      "url_mobile": "https://www.kcbd.com/2026/11/30/college-board-is-latest-victim-possible-ai-hack-heres-what-info-could-be-risk/?outputType=amp",
+      "title": "College Board says AI tools may have been used in cyberattack",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://gray-kcbd-prod.gtv-cdn.com/resizer/v2/PXO72UUDXBHVNHYMGX5X4UEYRE.jpg?auth=2806b06c6840decc7b5168311f0f7e557767e5a4cf2ae990e1a44ca5b4f28a6f&smart=true",
+      "domain": "kcbd.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/11/27/global-news-agency-afp-reports-cyberattack-shuts-down-content-platform",
+      "url_mobile": "https://www.aljazeera.com/amp/news/2026/11/27/global-news-agency-afp-reports-cyberattack-shuts-down-content-platform",
+      "title": "Global news agency AFP reports cyberattack , shuts down content platform",
+      "seendate": "20261127T033000Z",
+      "socialimage": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b08c392-1795736466.jpg",
+      "domain": "aljazeera.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kesq.com/news/national-world/cnn-national/2026/11/27/preliminary-tests-show-no-lead-in-water-bodies-near-iowa-detonation-epa-says/",
+      "url_mobile": "",
+      "title": "Preliminary tests show no lead in water bodies near Iowa detonation , EPA says",
+      "seendate": "20261128T134500Z",
+      "socialimage": "https://kesq.b-cdn.net/2023/08/kesq-860x484.jpg",
+      "domain": "kesq.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wfmj.com/news/local-news/father-teenage-son-hospitalized-following-explosion-at-columbiana-county-milk-barn/article_4906ea08-044c-49dc-a06e-77b1a9df9081.html",
+      "url_mobile": "",
+      "title": "Father , teenage son hospitalized following explosion at Columbiana County milk barn",
+      "seendate": "20261127T004500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/wfmj.com/content/tncms/assets/v3/editorial/3/b9/3b9f9c7f-0ef0-460b-ac51-fc69935f01e2/6b04a045ef79b.image.png?crop=652%2C342%2C0%2C10",
+      "domain": "wfmj.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/duolingo-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-duolingo-inc---duol-302951966.html",
+      "url_mobile": "",
+      "title": "Duolingo Shareholder Alert : ClaimsFiler Reminds Investors With Losses In Excess Of $100 , 000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Duolingo , Inc . ",
+      "seendate": "20261130T044500Z",
+      "socialimage": "https://mmx.prnewswire.com/media/MS655167/2025-PR-CF.jpg?id=OA3103894&p=facebook",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.thegazette.com/news/national/houthis-report-airstrikes-in-yemen-israeli-strike-kills-2-near-gaza-clinic-and-other-mideast/article_eec30fc4-06e5-5c21-ab9a-ba8089f59eba.html",
+      "url_mobile": "",
+      "title": "Houthis report airstrikes in Yemen , Israeli strike kills 2 near Gaza clinic , and other Mideast news",
+      "seendate": "20261128T091500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/1/65/1652e339-c9f0-5e05-be02-35c954373213/6b0a91e0d4d89.image.jpg?crop=5945%2C3121%2C0%2C420",
+      "domain": "thegazette.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/world/10474149-v-rf-zagorivsya-najbilshij-mashinobudivnij-zavod",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/world/10474149-v-rf-zagorivsya-najbilshij-mashinobudivnij-zavod",
+      "title": "\u0412 \u0420\u0424 \u0437\u0430\u0433\u043e\u0440\u0456\u0432\u0441\u044f \u043d\u0430\u0439\u0431\u0456\u043b\u044c\u0448\u0438\u0439 \u043c\u0430\u0448\u0438\u043d\u043e\u0431\u0443\u0434\u0456\u0432\u043d\u0438\u0439 \u0437\u0430\u0432\u043e\u0434",
+      "seendate": "20261130T041500Z",
+      "socialimage": "https://api2.phnx.click/storage/redirect/remote?cid=19&site=bmnews&data=Jynm1rAecweimaVC0w0r%2FTY3MTI5ODZlMzU5ZmQ5MzAyZDhjZTIyMDYxY2ZmNTAyMzAyYTFmMTliZWMwYzJiMmEwMTIyMjA4YWUxMDRhZjj0e7op%2Bo%2FJkjVaX7smWX488%2BZkKacl8P3YEh1LTQPHhpgYUXTZFYRet3s5vX%2B36DIgthLfwn%2B1Dq1POn4f9wYZmLLO4pqlbDOXS7rHs2sIwBMSopJrVB5wdr1%2BuTB2agM%3D",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wbaltv.com/article/middletown-iowa-army-plant-blast-resident-reaction/74555574",
+      "url_mobile": "",
+      "title": "Middletown resident describes Iowa Army plant blast",
+      "seendate": "20261129T063000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/870f518f-cb99-459a-a47c-2c475da13ba5.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wbaltv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wesh.com/article/us-military-kills-6-drug-boat-strike-caribbean-sea/74571348",
+      "url_mobile": "",
+      "title": "US military kills 6 in strike on alleged drug boat",
+      "seendate": "20261201T043000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/dd70b9ec-8785-4195-adef-bddfad7294db.jpg?crop=1.00xw%3A0.847xh%3B0%2C0.129xh",
+      "domain": "wesh.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wesh.com/article/middletown-iowa-army-plant-blast-resident-reaction/74555574",
+      "url_mobile": "",
+      "title": "Middletown resident describes Iowa Army plant blast",
+      "seendate": "20261129T051500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/870f518f-cb99-459a-a47c-2c475da13ba5.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wesh.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10473948-ataka-droniv-na-kiyivschinu-pozhezha-na-rinku-ta-rujnuvannya",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10473948-ataka-droniv-na-kiyivschinu-pozhezha-na-rinku-ta-rujnuvannya",
+      "title": "\u0410\u0442\u0430\u043a\u0430 \u0434\u0440\u043e\u043d\u0456\u0432 \u043d\u0430 \u041a\u0438\u0457\u0432\u0449\u0438\u043d\u0443 : \u043f\u043e\u0436\u0435\u0436\u0430 \u043d\u0430 \u0440\u0438\u043d\u043a\u0443 \u0442\u0430 \u0440\u0443\u0439\u043d\u0443\u0432\u0430\u043d\u043d\u044f",
+      "seendate": "20261129T091500Z",
+      "socialimage": "https://news.bigmir.net/i/10/47/39/48/10473948/3638c1de4e27e24c92f29e45ba224d61-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aol.com/articles/uk-pensions-department-says-targeted-163632000.html",
+      "url_mobile": "",
+      "title": "UK pensions department says it was targeted in cyberattack",
+      "seendate": "20261128T173000Z",
+      "socialimage": "https://hermes.media.transform.aol.com/8fc262f56c64689eafe17b384083fe3dd22e04b3/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/28/66b818c2-affe-31ab-8a56-120751dca102/50d5999c-f526-493b-b1a0-bc97b47f24b6.jpg",
+      "domain": "aol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wgal.com/article/middletown-iowa-army-plant-blast-resident-reaction/74555574",
+      "url_mobile": "",
+      "title": "Middletown resident describes Iowa Army plant blast",
+      "seendate": "20261129T063000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/870f518f-cb99-459a-a47c-2c475da13ba5.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wgal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.hngnews.com/nation_world/irans-currency-hits-another-record-low-and-other-mideast-news/article_25c5364a-bfb6-5714-ae01-3a4c7dcfbb33.html",
+      "url_mobile": "",
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "seendate": "20261129T193000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/hngnews.com/content/tncms/assets/v3/editorial/d/92/d92d28de-3110-5005-8374-e22e2b4bfed6/6b0a95dc13b01.image.jpg?crop=1798%2C944%2C0%2C104",
+      "domain": "hngnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.eldoradonews.com/news/2026/nov/29/irans-currency-hits-another-record-low-and-other/",
+      "url_mobile": "",
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "seendate": "20261130T003000Z",
+      "socialimage": "https://wehco.media.clients.ellingtoncms.com/imports/adg/img/2026/11/29/214169790_AP26330553762075_t1200.jpg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
+      "domain": "eldoradonews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.breitbart.com/europe/2026/11/28/major-uk-govt-ministry-hit-with-deliberate-cyberattack/",
+      "url_mobile": "",
+      "title": "Major united kingdom Govt Ministry Hit With Deliberate Cyberattack",
+      "seendate": "20261128T211500Z",
+      "socialimage": "https://media.breitbart.com/media/2026/11/GettyImages-2306703418-2-640x335.jpg",
+      "domain": "breitbart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wral.com/news/ap/7ea75-uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+      "url_mobile": "",
+      "title": "UK biggest - spending government department confirms it was hit by a cyberattack",
+      "seendate": "20261128T191500Z",
+      "socialimage": "https://images.wral.com/fcbfdd11-2d3e-54b7-894e-a7cac8cda933",
+      "domain": "wral.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.mysuncoast.com/2026/11/29/uks-biggest-spending-government-department-confirms-it-was-hit-by-cyberattack/",
+      "url_mobile": "",
+      "title": "UK biggest - spending government department confirms it was hit by a cyberattack",
+      "seendate": "20261129T014500Z",
+      "socialimage": "https://gray-wwsb-prod.gtv-cdn.com/resizer/v2/IGOT6D4VWFCTNMO5RE3Z7PQHNQ.jpg?auth=c321f948c20e1e1e6322f9a1c2e07b51d4d8e89e9047bd04b158bccada8f7ad0&smart=true",
+      "domain": "mysuncoast.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://radaronline.com/p/pete-hegseth-pentagon-sued-over-alleged-secret-blacklist-of-journalists-richard-allee/",
+      "url_mobile": "",
+      "title": "Pete Hegseth Pentagon Sued Over Alleged Journalist Blacklist",
+      "seendate": "20261126T011500Z",
+      "socialimage": "https://media.radaronline.com/brand-img/JumFviovA/1200x628/exclusive-pete-hegseths-pentagon-sued-over-alleged-secret-blacklist-of-journalists1-1795641261743.png",
+      "domain": "radaronline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickorlando.com/business/2026/11/28/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+      "url_mobile": "",
+      "title": "UK biggest - spending government department confirms it was hit by a cyberattack",
+      "seendate": "20261128T193000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/QXLYKAN3PRHIRI5OFHBCGUCYDU.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "domain": "clickorlando.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.chicagotribune.com/2026/11/27/cook-county-circuit-court-online-portal-outage-cybersecurity-incident/",
+      "url_mobile": "",
+      "title": "Cook County online court portal down amid  cybersecurity incident  ",
+      "seendate": "20261127T234500Z",
+      "socialimage": "",
+      "domain": "chicagotribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.news4jax.com/news/2026/11/28/houthis-report-airstrikes-in-yemen-israeli-strike-kills-2-near-gaza-clinic-and-other-mideast-news/",
+      "url_mobile": "",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news",
+      "seendate": "20261128T134500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/JDGD3TYODZGPPOK34PULS6ZGDQ.jpg?api_key=news4jax_3f10b25586458189",
+      "domain": "news4jax.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.thegazette.com/news/national/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_eec30fc4-06e5-5c21-ab9a-ba8089f59eba.html",
+      "url_mobile": "",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news",
+      "seendate": "20261128T133000Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/1/65/1652e339-c9f0-5e05-be02-35c954373213/6b0a91e0d4d89.image.jpg?crop=5945%2C3121%2C0%2C420",
+      "domain": "thegazette.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://cbs12.com/news/local/lightning-damages-fort-pierce-home-after-strike-hits-tree-no-injuries-reported-florida-news-local-news-florida-weather-news",
+      "url_mobile": "",
+      "title": "Lightning damages Fort Pierce home after strike hits tree , no injuries reported",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://cbs12.com/resources/media2/16x9/590/1320/0x51/90/014e3ee3-c8d6-43e2-b9e8-8014fa89c99b-929320115_1632870608882967_2401568820340892163_n.jpg",
+      "domain": "cbs12.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.dailyherald.com/2026/11/27/cook-county-circuit-court-online-portal-outage-cybersecurity-incident/",
+      "url_mobile": "",
+      "title": "Cook County online court portal down amid  cybersecurity incident  ",
+      "seendate": "20261128T001500Z",
+      "socialimage": "",
+      "domain": "dailyherald.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.digitaljournal.com/article/canada-says-it-was-targeted-by-ai-enabled-cyberattack/",
+      "url_mobile": "",
+      "title": "Canada says it was targeted by  AI - enabled  cyberattack",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://www.digitaljournal.com/wp-content/uploads/2022/03/Servers-AFP-1K.jpeg",
+      "domain": "digitaljournal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wdbo.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/",
+      "url_mobile": "https://www.wdbo.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/?outputType=amp",
+      "title": "Iran currency reaches a record low , and other Mideast news",
+      "seendate": "20261129T183000Z",
+      "socialimage": "https://cmg-cmg-rd-20082-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2F3LL6LBZKZE7WNFXYZEN7P3DVHY.jpg?auth=04eb6869ab1d2fee63a01ddecdf02d86eb3e53da7dee1f0e6995ef088fd8ae27&smart=true",
+      "domain": "wdbo.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.union-bulletin.com/news/national/irans-currency-hits-another-record-low-and-other-mideast-news/article_2050cd79-73e9-521f-a3c1-e64104c74669.html",
+      "url_mobile": "",
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "seendate": "20261129T173000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/union-bulletin.com/content/tncms/assets/v3/editorial/f/b1/fb10e0c0-8845-519c-8bcd-7e1667894272/6b0a9543c2463.image.jpg?crop=1798%2C944%2C0%2C104",
+      "domain": "union-bulletin.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.deperu.com/tv/Og9FZ-wIgk0.detonacion-en-iowa-genera-temor-por-posible-contaminacion-en-estados-unidos-gestion-mundo.UC1FZF46zaC26_CynNc786_g.html",
+      "url_mobile": "",
+      "title": "Video : Detonaci\u00f3n en Iowa genera temor por posible contaminaci\u00f3n en Estados Unidos Gesti\u00f3n Mundo por Diario Gesti\u00f3n",
+      "seendate": "20261126T031500Z",
+      "socialimage": "https://i.ytimg.com/vi/Og9FZ-wIgk0/hqdefault.jpg",
+      "domain": "deperu.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/world/10473625-vtretje-za-misyats-palaje-klyuchovij-naftovij-khab-rf",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/world/10473625-vtretje-za-misyats-palaje-klyuchovij-naftovij-khab-rf",
+      "title": "\u0412\u0442\u0440\u0435\u0442\u0454 \u0437\u0430 \u043c\u0456\u0441\u044f\u0446\u044c : \u043f\u0430\u043b\u0430\u0454 \u043a\u043b\u044e\u0447\u043e\u0432\u0438\u0439 \u043d\u0430\u0444\u0442\u043e\u0432\u0438\u0439 \u0445\u0430\u0431 \u0420\u0424",
+      "seendate": "20261128T044500Z",
+      "socialimage": "https://news.bigmir.net/i/10/47/36/25/10473625/8c0cc6a2eef515ccbccabf87fa48cd12-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aol.com/articles/hp-stock-surge-masks-emerging-160300000.html",
+      "url_mobile": "",
+      "title": "HP stock surge masks an emerging 40 % problem",
+      "seendate": "20261128T193000Z",
+      "socialimage": "https://hermes.media.static.aol.com/media/2026/11/28/2e974691-b33c-36f0-884f-d1f643cb5369/84cc00ed-b63e-4ca1-9187-3d810c50b19f.jpg",
+      "domain": "aol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsbradio.com/news/business/uks-biggest-spending/JUAE3QE7ZU4XFEBOLR45E2B7BQ/",
+      "url_mobile": "https://www.wsbradio.com/news/business/uks-biggest-spending/JUAE3QE7ZU4XFEBOLR45E2B7BQ/?outputType=amp",
+      "title": "UK government department confirms it was hit by cyberattack",
+      "seendate": "20261128T221500Z",
+      "socialimage": "https://cmg-cmg-rd-20021-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FCNUTJZ4MYY3ZLL6D5XPKUOXFU4.jpg?auth=b88a91744e8b7bd76df958332cdbf212144629c7f7611d094ce617438e86603c&smart=true",
+      "domain": "wsbradio.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/world/10472887-u-tulskij-oblasti-atakovana-tets-i-zavod-osint",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/world/10472887-u-tulskij-oblasti-atakovana-tets-i-zavod-osint",
+      "title": "\u0423 \u0422\u0443\u043b\u044c\u0441\u044c\u043a\u0456\u0439 \u043e\u0431\u043b\u0430\u0441\u0442\u0456 \u0430\u0442\u0430\u043a\u043e\u0432\u0430\u043d\u0430 \u0422\u0415\u0426 \u0456 \u0437\u0430\u0432\u043e\u0434 \u2013 OSINT",
+      "seendate": "20261127T014500Z",
+      "socialimage": "https://news.bigmir.net/i/10/47/28/87/10472887/9b5f9329cd983924236f8e67422905f2-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/Business/wireStory/uks-biggest-spending-government-department-confirms-hit-cyberattack-138501313",
+      "url_mobile": "https://abcnews.com/amp/Business/wireStory/uks-biggest-spending-government-department-confirms-hit-cyberattack-138501313",
+      "title": "UK biggest - spending government department hit by a cyberattack",
+      "seendate": "20261128T193000Z",
+      "socialimage": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc11.com/post/fifa-says-has-been-victim-cyberattack-accessing-personal-business-information/20085852/",
+      "url_mobile": "https://abc11.com/amp/post/fifa-says-has-been-victim-cyberattack-accessing-personal-business-information/20085852/",
+      "title": "FIFA says it has been victim of a cyberattack accessing  personal and business information  ",
+      "seendate": "20261126T204500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20085853_ap-fifa-infantino-img.jpg",
+      "domain": "abc11.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc13.com/post/fifa-says-has-been-victim-cyberattack-accessing-personal-business-information/20085852/",
+      "url_mobile": "https://abc13.com/amp/post/fifa-says-has-been-victim-cyberattack-accessing-personal-business-information/20085852/",
+      "title": "FIFA says it has been victim of a cyberattack accessing  personal and business information  ",
+      "seendate": "20261126T194500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20085853_ap-fifa-infantino-img.jpg",
+      "domain": "abc13.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-netanyahou-incendie-en-egypte-explosion-dans-l-iowa-asteroide-dimorphos-les-informations-de-la-nuit_290403",
+      "url_mobile": "",
+      "title": "N\u00e9tanyahou , incendie en \u00c9gypte , explosion dans lIowa , ast\u00e9ro\u00efde Dimorphos : les informations de la nuit",
+      "seendate": "20261126T051500Z",
+      "socialimage": "https://focus.courrierinternational.com/2026/11/25/0/0/2824/1883/1200/630/60/0/41c6701_ftp-1-dpn4hvgj85c0-2026-11-25t165209z-706498775-rc24voaqawsw-rtrmadp-3-israel-politics-netanyahu-corruption.JPG",
+      "domain": "courrierinternational.com",
+      "language": "French",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.rockymounttelegram.com/news/national/irans-currency-hits-another-record-low-and-other-mideast-news/article_ab2e51e5-f6b5-5ded-97bd-2cb2e03258ad.html",
+      "url_mobile": "",
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "seendate": "20261129T163000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/rockymounttelegram.com/content/tncms/assets/v3/editorial/f/a1/fa13607f-8b27-5b34-84b1-5025e3158358/6b0a92607728f.image.jpg?crop=1798%2C944%2C0%2C104",
+      "domain": "rockymounttelegram.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10473963-ataka-droniv-na-volin-vidomo-pro-naslidki",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10473963-ataka-droniv-na-volin-vidomo-pro-naslidki",
+      "title": "\u0410\u0442\u0430\u043a\u0430 \u0434\u0440\u043e\u043d\u0456\u0432 \u043d\u0430 \u0412\u043e\u043b\u0438\u043d\u044c : \u0432\u0456\u0434\u043e\u043c\u043e \u043f\u0440\u043e \u043d\u0430\u0441\u043b\u0456\u0434\u043a\u0438",
+      "seendate": "20261129T094500Z",
+      "socialimage": "https://api2.phnx.click/storage/redirect/remote?cid=19&site=bmnews&data=jQjTGDaSP6tpJe6R21oyU2U0OGUwOTk0NDQ1ZTM5YmI5MDg5OWI4NDBhOTYwODVmMThlY2Y4NjhmMzc1NmMwZWQ1ZTMyN2JmMzc0OTc0MGUD63TwJ7sOfBWDgxprIRvWPe5SZLF92vfH0G6pcIhLYiDp%2BU2eZ1F90fhW2FZ3qmLIPrDDiHGLGpkmQcmdGPINDpOg0RRSiH3oex9PsRr%2B6ik0kXm4QEtHSBYWnDWG3eQ%3D",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.sandiegouniontribune.com/2026/12/01/san-diego-police-sergeant-accused-in-lawsuit-of-coercing-sex-from-recruit-as-she-was-trying-to-get-hired/",
+      "url_mobile": "",
+      "title": "San Diego police sergeant accused in lawsuit of coercing sex from recruit as she was trying to get hired",
+      "seendate": "20261202T024500Z",
+      "socialimage": "",
+      "domain": "sandiegouniontribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.tmz.com/2026/11/27/los-angeles-gas-station-explodes/",
+      "url_mobile": "",
+      "title": "West Hollywood Gas Station Explodes in Flames After Car Crash",
+      "seendate": "20261127T234500Z",
+      "socialimage": "https://imagez.tmz.com/image/fc/16by9/2026/11/27/fc85e3e622944713982b0ded15dffbe2_xl.jpg",
+      "domain": "tmz.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newsday.com/news/nation/russia-ukraine-war-drones-attack-t84405",
+      "url_mobile": "",
+      "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1 , 000 drones again",
+      "seendate": "20261129T103000Z",
+      "socialimage": "https://cdn.newsday.com/ace/c:Y2IxMmQ5ZjgtODFiNC00:NWQ0MzI5ZDktNWEyNS00/square/770",
+      "domain": "newsday.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kob.com/ap-top-news/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
+      "url_mobile": "",
+      "title": "FIFA says it has been victim of a cyberattack accessing  personal and business information  ",
+      "seendate": "20261127T014500Z",
+      "socialimage": "https://www.kob.com/wp-content/uploads/apimg/2026/11/FIFA_61_42.jpg",
+      "domain": "kob.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickorlando.com/news/politics/2026/12/01/us-military-kills-6-in-strike-on-alleged-drug-boat-in-caribbean-sea/",
+      "url_mobile": "",
+      "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea",
+      "seendate": "20261201T023000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/RTXDLPMCRZEHLK6OHEN3KDX2PI.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "domain": "clickorlando.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickorlando.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/",
+      "url_mobile": "",
+      "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1 , 000 drones again",
+      "seendate": "20261129T094500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/U3QTSLE4NNGRNO6WPMJRXTV4DI.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "domain": "clickorlando.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.winknews.com/news/international/houthis-report-airstrikes-in-yemen-israeli-strike-kills-2-near-gaza-clinic-and-other-mideast/article_c0bf02a3-9e25-5dff-ad49-c033f868b6c0.html",
+      "url_mobile": "",
+      "title": "Houthis report airstrikes in Yemen , Israeli strike kills 2 near Gaza clinic , and other Mideast news",
+      "seendate": "20261128T094500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/winknews.com/content/tncms/custom/image/2c126f9c-bedd-11ef-8535-37037507a88a.png",
+      "domain": "winknews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.yakimaherald.com/news/nation_and_world/business/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/article_9a0e3464-46dc-55f5-a87b-997fdf157672.html",
+      "url_mobile": "https://www.yakimaherald.com/news/nation_and_world/business/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/article_9a0e3464-46dc-55f5-a87b-997fdf157672.amp.html",
+      "title": "UK biggest - spending government department confirms it was hit by a cyberattack",
+      "seendate": "20261128T194500Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/yakimaherald.com/content/tncms/assets/v3/editorial/3/f4/3f43b388-f872-5c9d-91b6-0f36f07d3927/6b0b1ae78971b.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "yakimaherald.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.koco.com/article/us-military-kills-6-drug-boat-strike-caribbean-sea/74571348",
+      "url_mobile": "",
+      "title": "US military kills 6 in strike on alleged drug boat",
+      "seendate": "20261201T043000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/dd70b9ec-8785-4195-adef-bddfad7294db.jpg?crop=1.00xw%3A0.847xh%3B0%2C0.129xh",
+      "domain": "koco.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.koco.com/article/middletown-iowa-army-plant-blast-resident-reaction/74555574",
+      "url_mobile": "",
+      "title": "Middletown resident describes Iowa Army plant blast",
+      "seendate": "20261129T041500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/870f518f-cb99-459a-a47c-2c475da13ba5.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "koco.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kval.com/news/local/college-board-pauses-new-account-sign-ups-as-it-works-to-restore-access-after-cyberattack",
+      "url_mobile": "",
+      "title": "College Board pauses new account sign - ups as it works to restore access after cyberattack",
+      "seendate": "20261201T043000Z",
+      "socialimage": "https://kval.com/resources/media2/16x9/872/1320/109x0/90/cafb70be-1033-4b17-b6ac-657424c3091f-Screenshot20261130175559.png",
+      "domain": "kval.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.chicagotribune.com/2026/11/26/israeli-strikes-kill-10-in-gaza/",
+      "url_mobile": "",
+      "title": "Israeli strikes kill 10 in Gaza as Iranian drones kill 2 Italians in Kuwait",
+      "seendate": "20261127T004500Z",
+      "socialimage": "https://www.chicagotribune.com/wp-content/uploads/2026/11/Israel_Palestinians_Gaza_4_1_-1.jpg",
+      "domain": "chicagotribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsls.com/news/politics/2026/12/01/us-military-kills-6-in-strike-on-alleged-drug-boat-in-caribbean-sea/",
+      "url_mobile": "",
+      "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea",
+      "seendate": "20261201T023000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/RTXDLPMCRZEHLK6OHEN3KDX2PI.jpg?api_key=wsls_8c3a4bc35af7684e",
+      "domain": "wsls.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10474003-droni-gur-urazili-vazhlive-pidprijemstvo-vpk-rosiyi",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10474003-droni-gur-urazili-vazhlive-pidprijemstvo-vpk-rosiyi",
+      "title": "\u0414\u0440\u043e\u043d\u0438 \u0413\u0423\u0420 \u0443\u0440\u0430\u0437\u0438\u043b\u0438 \u0432\u0430\u0436\u043b\u0438\u0432\u0435 \u043f\u0456\u0434\u043f\u0440\u0438\u0454\u043c\u0441\u0442\u0432\u043e \u0412\u041f\u041a \u0420\u043e\u0441\u0456\u0457",
+      "seendate": "20261129T141500Z",
+      "socialimage": "https://api2.phnx.click/storage/redirect/remote?cid=19&site=bmnews&data=4C0FI%2FgfhiinE0A2%2B1uNjzRmNDY2N2FkYTZlY2EzZWM3OTY0YTg0N2I1NjQ4OWNiMzgxMTE5MThhMzkwZTEwNjA4OWNhOWZjMjAzMGE5NDUaEnlu9U7RGGGkjWR31nVLs4euoPU3hQcc4MhFeTF%2BxjJbBNhzKsu8s1v5VwLg9U0w2%2By5nGaI35qvFoldFBgeBxo5ac838a%2FGa3A1kCDKx6tGgJUiAH79aOr7R8DekS0%3D",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://vtdigger.org/2026/11/25/montpelier-apartment-fire-leaves-one-teenager-dead/",
+      "url_mobile": "",
+      "title": "Montpelier apartment fire leaves one teenager dead",
+      "seendate": "20261126T004500Z",
+      "socialimage": "https://vtdigger.org/wp-content/uploads/2026/11/Apartment-Fire-Montpelier-2026-02-scaled.jpeg",
+      "domain": "vtdigger.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.thegazette.com/news/national/israeli-strikes-kill-10-in-gaza-as-iranian-drones-kill-2-italians-in-kuwait-and/article_f536c854-9fd0-53fc-a2d2-57448efc309e.html",
+      "url_mobile": "",
+      "title": "Israeli strikes kill 10 in Gaza as Iranian drones kill 2 Italians in Kuwait , and other Mideast news",
+      "seendate": "20261126T194500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/8/1a/81a999bd-a8ee-54af-8243-da4adf133119/6b07e828353cd.image.jpg?crop=7054%2C3703%2C0%2C499",
+      "domain": "thegazette.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theyeshivaworld.com/news/general/2631075/border-closed-estonia-shuts-all-land-crossings-with-russia-after-suspected-gru-sabotage.html",
+      "url_mobile": "",
+      "title": "BORDER CLOSED : Estonia Shuts All Land Crossings With Russia After Suspected GRU Sabotage",
+      "seendate": "20261202T040000Z",
+      "socialimage": "https://www.theyeshivaworld.com/wp-content/uploads/2026/12/images.jpeg",
+      "domain": "theyeshivaworld.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.channel3000.com/news/israeli-strikes-kill-10-in-gaza-as-iranian-drones-kill-2-italians-in-kuwait-and/article_a5139632-05e3-58ac-9a3c-1e4bb454f592.html",
+      "url_mobile": "",
+      "title": "Israeli strikes kill 10 in Gaza as Iranian drones kill 2 Italians in Kuwait , and other Mideast news",
+      "seendate": "20261126T221500Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/channel3000.com/content/tncms/assets/v3/editorial/b/29/b29c8ccd-10ee-46f2-88e5-8695358195bb/6b089b7c8a8b0.image.jpg?crop=1024%2C538%2C0%2C59",
+      "domain": "channel3000.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ofrm-shareholder-notice-once-upon-a-farm-investors-that-suffered-losses-are-reminded-of-bfa-laws-ongoing-securities-investigation-302953205.html",
+      "url_mobile": "",
+      "title": "OFRM Shareholder Notice : Once Upon a Farm Investors that Suffered Losses are Reminded of BFA Law Ongoing Securities Investigation",
+      "seendate": "20261201T113000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcci.com/article/middletown-iowa-army-plant-blast-resident-reaction/74536218",
+      "url_mobile": "",
+      "title": "Middletown resident describes Iowa Army plant blast",
+      "seendate": "20261126T030000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/870f518f-cb99-459a-a47c-2c475da13ba5.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "kcci.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ksat.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/",
+      "url_mobile": "",
+      "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1 , 000 drones",
+      "seendate": "20261129T131500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AMHUHAUF6FBTLBNCDGGCV6OL3U.jpg?api_key=ksat_9a37fc89631abedf",
+      "domain": "ksat.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/world/10473628-vens-i-rubio-rozplachuyutsya-politichnoyu-reputatsijeyu-za-loyalnist-trampu-zmi",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/world/10473628-vens-i-rubio-rozplachuyutsya-politichnoyu-reputatsijeyu-za-loyalnist-trampu-zmi",
+      "title": "\u0412\u0435\u043d\u0441 \u0456 \u0420\u0443\u0431\u0456\u043e \u0440\u043e\u0437\u043f\u043b\u0430\u0447\u0443\u044e\u0442\u044c\u0441\u044f \u043f\u043e\u043b\u0456\u0442\u0438\u0447\u043d\u043e\u044e \u0440\u0435\u043f\u0443\u0442\u0430\u0446\u0456\u0454\u044e \u0437\u0430 \u043b\u043e\u044f\u043b\u044c\u043d\u0456\u0441\u0442\u044c \u0422\u0440\u0430\u043c\u043f\u0443 - \u0417\u041c\u0406",
+      "seendate": "20261128T044500Z",
+      "socialimage": "https://news.bigmir.net/i/10/47/36/28/10473628/903727197ccb54f7088297942c7945ea-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nbcconnecticut.com/news/local/connecticut-firefighters-warn-of-dangerous-driving-around-fire-trucks/3800670/",
+      "url_mobile": "https://www.nbcconnecticut.com/news/local/connecticut-firefighters-warn-of-dangerous-driving-around-fire-trucks/3800670/?amp=1",
+      "title": "Connecticut firefighters warn of dangerous driving around fire trucks",
+      "seendate": "20261130T214500Z",
+      "socialimage": "https://media.nbcconnecticut.com/2026/11/IMG_3546.jpg?quality=85&strip=all",
+      "domain": "nbcconnecticut.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.10news.com/world/4-dead-in-attacks-in-ukraine-russia-as-moscow-says-it-downed-1-000-drones",
+      "url_mobile": "",
+      "title": "4 dead in attacks in Ukraine , Russia as Moscow says it downed 1 , 000 drones",
+      "seendate": "20261129T163000Z",
+      "socialimage": "https://ewscripps.brightspotcdn.com/c6/78/b436192b41fea4394741decce6d6/ap26333375040429.jpg",
+      "domain": "10news.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.news4jax.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/",
+      "url_mobile": "",
+      "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1 , 000 drones",
+      "seendate": "20261129T131500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AMHUHAUF6FBTLBNCDGGCV6OL3U.jpg?api_key=news4jax_3f10b25586458189",
+      "domain": "news4jax.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.thegazette.com/news/world/attacks-kill-at-least-4-in-ukraine-and-russia-as-moscow-says-it-downed-over/article_8798b918-385b-54a2-b2ea-ea6b1271a21d.html",
+      "url_mobile": "",
+      "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1 , 000 drones",
+      "seendate": "20261129T134500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/6/58/65870557-fe88-52b4-8c70-706011b1e0ee/6b0bec64b7360.image.jpg?crop=7054%2C3703%2C0%2C499",
+      "domain": "thegazette.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.chicagotribune.com/2026/11/28/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff/",
+      "url_mobile": "",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff",
+      "seendate": "20261128T211500Z",
+      "socialimage": "https://www.chicagotribune.com/wp-content/uploads/2026/11/APTOPIX_Mideast_Wars_Yemen_5178_.jpg",
+      "domain": "chicagotribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://y105fm.com/ixp/669/p/owatonna-home-destroyed-explosion-thanksgiving/",
+      "url_mobile": "",
+      "title": "Explosion Destroys Owatonna Home on Thanksgiving",
+      "seendate": "20261127T203000Z",
+      "socialimage": "https://townsquare.media/site/669/files/2025/04/attachment-Owatonna-police.jpg?&q=75&format=natural",
+      "domain": "y105fm.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://lancasteronline.com/news/world/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1/article_66712676-2399-5345-bf34-ca1a81bd2d11.html",
+      "url_mobile": "",
+      "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1 , 000 drones again",
+      "seendate": "20261129T131500Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/assets/v3/editorial/6/9d/69d5547b-e323-5c28-a4c5-cb6a81eb7dd7/6b0bed9811408.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "lancasteronline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.sun-sentinel.com/2026/12/01/discord-lawsuit/",
+      "url_mobile": "",
+      "title": "Discord sued by California family alleging child met predator there and was raped",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://www.sun-sentinel.com/wp-content/uploads/2026/12/202611302054MCT_____PHOTO____BIZ-CALIF-DISCORD-LAWSUIT-FILEPIC-DMT.jpg",
+      "domain": "sun-sentinel.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.orlandosentinel.com/2026/12/01/discord-lawsuit/",
+      "url_mobile": "",
+      "title": "Discord sued by California family alleging child met predator there and was raped",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://www.orlandosentinel.com/wp-content/uploads/2026/12/202611302054MCT_____PHOTO____BIZ-CALIF-DISCORD-LAWSUIT-FILEPIC-DMT.jpg",
+      "domain": "orlandosentinel.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://vanderbilthustler.com/2026/11/26/faculty-members-adapt-to-cyberattack-effects-cite-lack-of-clarity/",
+      "url_mobile": "",
+      "title": "Faculty members adapt to cyberattack effects , cite lack of clarity",
+      "seendate": "20261126T204500Z",
+      "socialimage": "https://vanderbilthustler.com/wp-content/uploads/2026/11/VanderbiltPedestrianBridge2023.09.26KK.jpg",
+      "domain": "vanderbilthustler.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wcvb.com/article/deadky-russian-attacks-ukraine-moscow-drone-strikes/74556183",
+      "url_mobile": "",
+      "title": "Moscow says its downed over 1 , 000 drones in Ukraine amid deadly attacks",
+      "seendate": "20261129T103000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/7c59dfb8-2fc4-4662-bbef-da5682021f7a.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wcvb.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://ujszo.com/kulfold/orosz-erok-csapast-mertek-egy-kijev-melletti-telepulesre-ukrajnai-haboruban",
+      "url_mobile": "",
+      "title": "Az orosz er\u0151k csap\u00e1st m\u00e9rtek egy Kijev melletti telep\u00fcl\u00e9sre az ukrajnai h\u00e1bor\u00faban",
+      "seendate": "20261128T133000Z",
+      "socialimage": "https://ujszo.com/sites/default/files/styles/image_16_10_w1400_jpg/public/lead_image/2026-11/russia_ukraine_war874938260912.jpg",
+      "domain": "ujszo.com",
+      "language": "Hungarian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://lancasteronline.com/news/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_18ff8620-5e47-59be-a8f9-23214e6c1cde.html",
+      "url_mobile": "",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news",
+      "seendate": "20261128T173000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/assets/v3/editorial/6/a5/6a54cae6-37e3-588a-9b6a-cd28f1b2135b/6b0af4f2ba597.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "lancasteronline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wxii12.com/article/deadky-russian-attacks-ukraine-moscow-drone-strikes/74556183",
+      "url_mobile": "",
+      "title": "Moscow says its downed over 1 , 000 drones in Ukraine amid deadly attacks",
+      "seendate": "20261129T123000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/7c59dfb8-2fc4-4662-bbef-da5682021f7a.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wxii12.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10473758-rosiyani-vdarili-po-bilij-tserkvi-je-postrazhdali",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10473758-rosiyani-vdarili-po-bilij-tserkvi-je-postrazhdali",
+      "title": "\u0420\u043e\u0441\u0456\u044f\u043d\u0438 \u0432\u0434\u0430\u0440\u0438\u043b\u0438 \u043f\u043e \u0411\u0456\u043b\u0456\u0439 \u0426\u0435\u0440\u043a\u0432\u0456 , \u0454 \u043f\u043e\u0441\u0442\u0440\u0430\u0436\u0434\u0430\u043b\u0456",
+      "seendate": "20261128T123000Z",
+      "socialimage": "https://news.bigmir.net/i/10/47/37/58/10473758/bf7f5b310aa0476fff612cb3d29526f5-resize_crop_1Xquality_100Xallow_enlarge_0Xw_1200Xh_630.jpg",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcci.com/article/deadky-russian-attacks-ukraine-moscow-drone-strikes/74556183",
+      "url_mobile": "",
+      "title": "Moscow says its downed over 1 , 000 drones in Ukraine amid deadly attacks",
+      "seendate": "20261129T104500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/7c59dfb8-2fc4-4662-bbef-da5682021f7a.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "kcci.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.chicagotribune.com/2026/11/25/judge-fcc-early-license-review-abc/",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC",
+      "seendate": "20261126T021500Z",
+      "socialimage": "https://www.chicagotribune.com/wp-content/uploads/2026/11/Trump_7_774.jpg",
+      "domain": "chicagotribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.citizensvoice.com/2026/12/01/discord-lawsuit/",
+      "url_mobile": "",
+      "title": "Discord sued by California family alleging child met predator there and was raped",
+      "seendate": "20261202T043000Z",
+      "socialimage": "https://www.citizensvoice.com/wp-content/uploads/2026/12/202611302054MCT_____PHOTO____BIZ-CALIF-DISCORD-LAWSUIT-FILEPIC-DMT.jpg",
+      "domain": "citizensvoice.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pilotonline.com/2026/11/28/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/",
+      "url_mobile": "",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news",
+      "seendate": "20261128T211500Z",
+      "socialimage": "https://www.pilotonline.com/wp-content/uploads/2026/11/APTOPIX_Mideast_Wars_Yemen_5178_-3.jpg",
+      "domain": "pilotonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickorlando.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+      "url_mobile": "",
+      "title": "Israel shoots and kills Palestinian man in the occupied West Bank , and other Mideast news",
+      "seendate": "20261129T094500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AE2GTEPBNVHNJGEBJJ2S6HRAKY.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "domain": "clickorlando.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wmur.com/article/deadky-russian-attacks-ukraine-moscow-drone-strikes/74556183",
+      "url_mobile": "",
+      "title": "Moscow says its downed over 1 , 000 drones in Ukraine amid deadly attacks",
+      "seendate": "20261129T174500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/7c59dfb8-2fc4-4662-bbef-da5682021f7a.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wmur.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aol.com/articles/russian-attacks-kill-least-3-090556000.html",
+      "url_mobile": "",
+      "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1 , 000 drones",
+      "seendate": "20261129T143000Z",
+      "socialimage": "https://hermes.media.static.aol.com/media/2026/11/29/962c95e5-e1e8-3bcd-aa9f-4794dbe3b4fe/171787cb-ee4a-4183-925d-d2b6fa3b6e6c.jpg",
+      "domain": "aol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newsday.com/news/nation/west-bank-gaza-israel-november-29-2026-a07719",
+      "url_mobile": "",
+      "title": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news",
+      "seendate": "20261129T103000Z",
+      "socialimage": "https://cdn.newsday.com/ace/c:YzhkNGRjN2EtNTA1My00:NjkwMWQ4NjUtMjkxZS00/square/770",
+      "domain": "newsday.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickondetroit.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/",
+      "url_mobile": "",
+      "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1 , 000 drones",
+      "seendate": "20261129T134500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AMHUHAUF6FBTLBNCDGGCV6OL3U.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "domain": "clickondetroit.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.thetimes-tribune.com/2026/12/01/discord-lawsuit/",
+      "url_mobile": "",
+      "title": "Discord sued by California family alleging child met predator there and was raped",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://www.thetimes-tribune.com/wp-content/uploads/2026/12/202611302054MCT_____PHOTO____BIZ-CALIF-DISCORD-LAWSUIT-FILEPIC-DMT.jpg",
+      "domain": "thetimes-tribune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.koat.com/article/deadky-russian-attacks-ukraine-moscow-drone-strikes/74556183",
+      "url_mobile": "",
+      "title": "Moscow says its downed over 1 , 000 drones in Ukraine amid deadly attacks",
+      "seendate": "20261129T143000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/7c59dfb8-2fc4-4662-bbef-da5682021f7a.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "koat.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.foxnews.com/media/appeals-court-rejects-bbc-bid-dismiss-trump-10b-lawsuit-paving-way-trial",
+      "url_mobile": "https://www.foxnews.com/media/appeals-court-rejects-bbc-bid-dismiss-trump-10b-lawsuit-paving-way-trial.amp",
+      "title": "BBC loses bid to end Trump $10 billion defamation lawsuit on appeal",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://static.foxnews.com/foxnews.com/content/uploads/2025/11/trump-bbc-lawsuit-fox-news-2.jpg",
+      "domain": "foxnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.sltrib.com/news/2026/11/29/utah-woman-who-lost-legs-bear-lake/",
+      "url_mobile": "",
+      "title": "Utah woman who lost legs in Bear Lake boating accident is now suing",
+      "seendate": "20261129T153000Z",
+      "socialimage": "https://www.sltrib.com/resizer/v2/APDI55RVXJHLRP4BPVEJ56XJKU.JPG?auth=02f17437ed66f80c7f069b9c4ad5375638de7e43eeffe41d295540c02e094d29&quality=88&smart=true",
+      "domain": "sltrib.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.idahostatejournal.com/news/national/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_396e1e7a-34fc-5595-84ed-e37108de540c.html",
+      "url_mobile": "",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news",
+      "seendate": "20261128T194500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/idahostatejournal.com/content/tncms/assets/v3/editorial/b/92/b92e76ce-d1da-5d0a-90f7-0a719a9bebc4/6b08271e9c86f.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "idahostatejournal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://allhiphop.com/news/jay-zs-first-roc-a-fella-deal-gets-a-second-look-in-new-book/",
+      "url_mobile": "",
+      "title": "Jay - Z First Roc - A - Fella Deal Gets A Second Look In New Book",
+      "seendate": "20261126T221500Z",
+      "socialimage": "https://allhiphop.com/wp-content/uploads/2023/09/Damon-Dash-and-Jay-Z-2.jpg",
+      "domain": "allhiphop.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcrg.com/2026/12/01/family-deported-iowa-woman-plans-sue-homeland-security/",
+      "url_mobile": "https://www.kcrg.com/2026/12/01/family-deported-iowa-woman-plans-sue-homeland-security/?outputType=amp",
+      "title": "Family of deported Iowa woman plans to sue Homeland Security",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://gray-kcrg-prod.gtv-cdn.com/resizer/v2/Q5DL5XI7CRACHANC4AVLRAMFBU.jpg?auth=4087289b17c793a1b79d9e805545a57822e9265fe355300f263babb120545345&smart=true",
+      "domain": "kcrg.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.rawstory.com/delaney-hall-2678590249/",
+      "url_mobile": "https://www.rawstory.com/amp/delaney-hall-2678590249-2678590249",
+      "title": "Horrifying conditions inside infamous New Jersey ICE center detailed in lawsuit",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://www.rawstory.com/media-library/federal-law-enforcement-clears-an-entry-point-for-vehicles-to-delaney-hall-during-ongoing-protests-against-u-s-immigration-and.jpg?id=66883857&coordinates=0%2C166%2C0%2C167",
+      "domain": "rawstory.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.azfamily.com/2026/12/02/arizona-immigration-judge-says-she-was-fired-after-photo-with-folk-singer-activist/",
+      "url_mobile": "",
+      "title": "Arizona immigration judge says she was fired after photo with folk singer and activist",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://gray-kpho-prod.gtv-cdn.com/resizer/v2/WSVKM4MXFNGTJNLPDDZR3P5AJY.png?auth=5e94bb710d378003e55daa74576cfe618655e10e9be0d018459f94fbbe0c567e&smart=true",
+      "domain": "azfamily.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kmbc.com/article/deadky-russian-attacks-ukraine-moscow-drone-strikes/74556183",
+      "url_mobile": "",
+      "title": "Moscow says its downed over 1 , 000 drones in Ukraine amid deadly attacks",
+      "seendate": "20261129T103000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/7c59dfb8-2fc4-4662-bbef-da5682021f7a.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "kmbc.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsbradio.com/news/world/russian-attacks-kill/LBPJLCGUCE5VVCS3WTTMXLDEGI/",
+      "url_mobile": "https://www.wsbradio.com/news/world/russian-attacks-kill/LBPJLCGUCE5VVCS3WTTMXLDEGI/?outputType=amp",
+      "title": "6 killed in attacks in Ukraine and Russia",
+      "seendate": "20261129T164500Z",
+      "socialimage": "https://cmg-cmg-rd-20021-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FFMEQ4EEHAU5CDAYVXMLSW3MCN4.jpg?auth=e299caba20a0ec810fa0df4ed74251a4e0c2854634a0eee96ed8304e196a5145&smart=true",
+      "domain": "wsbradio.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7chicago.com/post/israel-gaza-news-today-2-watchmen-doctors-borders-killed-israeli-strike-strip/20097640/",
+      "url_mobile": "https://abc7chicago.com/amp/post/israel-gaza-news-today-2-watchmen-doctors-borders-killed-israeli-strike-strip/20097640/",
+      "title": "Israel - Gaza news today : 2 watchmen for Doctors Without Borders killed in Israeli strike in Gaza Strip",
+      "seendate": "20261129T041500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20097627_7b21ed7e-ffc0-466f-9dda-5cd33897cae2.jpg",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.journalgazette.net/news/world/attacks-kill-at-least-6-in-ukraine-and-russia-as-moscow-says-it-downed-over/article_4dc61ee5-b454-514e-a649-a16bc1b7d80c.html",
+      "url_mobile": "",
+      "title": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1 , 000 drones",
+      "seendate": "20261130T031500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/journalgazette.net/content/tncms/assets/v3/editorial/1/79/17908f60-9d5f-54ba-b7a6-1ebfda884aef/6b0ccd9bcd6b1.image.jpg?crop=1737%2C912%2C5%2C99",
+      "domain": "journalgazette.net",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/",
+      "url_mobile": "",
+      "title": "After  Black October  hacking spree , a new wave of cyberattacks hits the military and spy agencies",
+      "seendate": "20261128T221500Z",
+      "socialimage": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2269777357-e1795885218164.jpg",
+      "domain": "fortune.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.thewrap.com/media-platforms/tv/judge-halts-abc-early-license-renewal-order-spikes-fcc-dismissal-of-disneys-free-speech-suit/",
+      "url_mobile": "",
+      "title": "Judge Halts ABC Early License Renewal Order , Spikes FCC Lawsuit Dismissal Effort",
+      "seendate": "20261126T023000Z",
+      "socialimage": "https://www.thewrap.com/wp-content/uploads/2026/08/josh-damaro.jpg",
+      "domain": "thewrap.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wboc.com/news/international/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/article_f31f9e68-924d-5128-b75b-23382f7760f5.html",
+      "url_mobile": "",
+      "title": "Israel shoots and kills Palestinian man in the occupied West Bank , and other Mideast news",
+      "seendate": "20261129T103000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/wboc.com/content/tncms/assets/v3/editorial/9/1a/91a11430-6e25-5eaf-8c2a-834d34880d42/6b0af41276de3.image.jpg?crop=1798%2C944%2C0%2C104",
+      "domain": "wboc.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wjla.com/news/nation-world/iran-issues-new-threats-as-war-stalemate-drags-on",
+      "url_mobile": "",
+      "title": "Iran issues new threats as war stalemate drags on",
+      "seendate": "20261128T044500Z",
+      "socialimage": "https://wjla.com/resources/media2/16x9/6000/1320/0x313/90/43ecf1ef-bd52-4777-b274-929a9baa839e-GettyImages22702962291.jpg",
+      "domain": "wjla.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7chicago.com/post/chicago-news-today-clerk-circuit-court-cook-county-online-portal-is-down-following-cybersecurity-incident/20093079/",
+      "url_mobile": "https://abc7chicago.com/amp/post/chicago-news-today-clerk-circuit-court-cook-county-online-portal-is-down-following-cybersecurity-incident/20093079/",
+      "title": "Chicago news today : Clerk of the Circuit Court of Cook County online portal is down following cybersecurity incident",
+      "seendate": "20261128T043000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20093101_112726-wls-cook-co-office-builing-img.png",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/US/wireStory/immigration-judge-fired-after-photo-folk-singer-activist-138585156",
+      "url_mobile": "https://abcnews.com/amp/US/wireStory/immigration-judge-fired-after-photo-folk-singer-activist-138585156",
+      "title": "Immigration judge says she was fired after photo with folk singer and activist Joan Baez",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/Entertainment/wireStory/immigration-judge-fired-after-photo-folk-singer-activist-138585157",
+      "url_mobile": "https://abcnews.com/amp/Entertainment/wireStory/immigration-judge-fired-after-photo-folk-singer-activist-138585157",
+      "title": "Immigration judge says she was fired after photo with folk singer and activist Joan Baez",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wlwt.com/article/kentucky-dollar-general-lawsuit-deceptive-pricing/74581025",
+      "url_mobile": "",
+      "title": "AG : Kentucky joins lawsuit against Dollar General alleging deceptive pricing",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/051d259b-77fc-467c-b69c-ec329b2a305e.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wlwt.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newsday.com/news/nation/israel-iran-us-netanyahu-trump-strike-war-f46651",
+      "url_mobile": "",
+      "title": "Netanyahu backed off from striking Iran this week after failing to get US support , officials say",
+      "seendate": "20261130T223000Z",
+      "socialimage": "https://cdn.newsday.com/ace/c:N2YzZmE3OTMtYWIyYi00:ZDk1NDM5YTYtYWYxMC00/square/770",
+      "domain": "newsday.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.arkansasonline.com/news/2026/nov/29/doctors-without-borders-condemns-israeli-strike/",
+      "url_mobile": "",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news | The Arkansas Democrat - Gazette",
+      "seendate": "20261129T093000Z",
+      "socialimage": "https://wehco.media.clients.ellingtoncms.com/imports/adg/img/2026/11/29/214168644_214168644-1e4436d45c264ee393c35abcb8d1eba8_t1200.jpg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
+      "domain": "arkansasonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.fox6now.com/news/one-dead-jefferson-county-crash-power-pole-struck",
+      "url_mobile": "https://www.fox6now.com/news/one-dead-jefferson-county-crash-power-pole-struck.amp",
+      "title": "One dead in Jefferson County crash ; power pole struck",
+      "seendate": "20261129T041500Z",
+      "socialimage": "https://images.foxtv.com/static.fox6now.com/www.fox6now.com/content/uploads/2024/03/1280/720/f6d6d489-d2486419-7d0c5d8b-police-lights.jpg?ve=1&tl=1",
+      "domain": "fox6now.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.deperu.com/tv/xKaVNg_SjXk.las-mareas-en-california-alcanzan-records-gestion-mundo.UC1FZF46zaC26_CynNc786_g.html",
+      "url_mobile": "",
+      "title": "Video : Las mareas en California alcanzan r\u00e9cords Gesti\u00f3n Mundo por Diario Gesti\u00f3n",
+      "seendate": "20261127T001500Z",
+      "socialimage": "https://i.ytimg.com/vi/xKaVNg_SjXk/hqdefault.jpg",
+      "domain": "deperu.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.bangordailynews.com/2026/11/25/nation/judge-blocks-fcc-from-early-license-review-for-abc-which-network-says-has-had-a-chilling-effect/",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC , which network says has had a chilling effect",
+      "seendate": "20261126T033000Z",
+      "socialimage": "https://i0.wp.com/bdn-data.s3.amazonaws.com/uploads/2026/11/preview-1182.jpg?fit=1024%2C684&ssl=1",
+      "domain": "bangordailynews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.winknews.com/news/international/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1/article_9f890562-e62d-5da6-a058-c236f33c7f98.html",
+      "url_mobile": "",
+      "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1 , 000 drones again",
+      "seendate": "20261129T094500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/winknews.com/content/tncms/custom/image/2c126f9c-bedd-11ef-8535-37037507a88a.png",
+      "domain": "winknews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newsday.com/long-island/politics/fcc-abc-ruling-editorial-content-n20971",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC , which network says has had a chilling effect",
+      "seendate": "20261126T051500Z",
+      "socialimage": "https://cdn.newsday.com/ace/c:OGE3OWNlZjctOGQ1OS00:ODhkOGYwNmEtMmFhZC00/square/770",
+      "domain": "newsday.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ksat.com/news/politics/2026/11/26/judge-blocks-fcc-from-early-license-review-for-abc-which-network-says-has-had-a-chilling-effect/",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC , which network says has had a chilling effect",
+      "seendate": "20261126T041500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/EDJBTLFSSFHNDKNT5JBO5IKIFI.jpg?api_key=ksat_9a37fc89631abedf",
+      "domain": "ksat.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickondetroit.com/news/politics/2026/11/26/judge-blocks-fcc-from-early-license-review-for-abc-which-network-says-has-had-a-chilling-effect/",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC , which network says has had a chilling effect",
+      "seendate": "20261126T024500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/EDJBTLFSSFHNDKNT5JBO5IKIFI.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "domain": "clickondetroit.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newsweek.com/could-california-drivers-get-money-back-over-allegedly-inflated-gas-prices-12784541",
+      "url_mobile": "",
+      "title": "Could California Drivers Get Money Back Over Allegedly Inflated Gas Prices ? ",
+      "seendate": "20261202T053000Z",
+      "socialimage": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP091202023890.jpg?&crop=1",
+      "domain": "newsweek.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://hu.euronews.com/2026/11/28/robbanas-tortent-egy-afganisztani-iskolaban-tobben-meghaltak",
+      "url_mobile": "",
+      "title": "Robban\u00e1s t\u00f6rt\u00e9nt egy afganiszt\u00e1ni iskol\u00e1ban , t\u00f6bben meghaltak",
+      "seendate": "20261128T141500Z",
+      "socialimage": "https://images.euronews.com/articles/stories/10/01/23/42/1200x675_cmsv2_78478520-d622-56f8-991f-e99fd18ef2fb-10012342.jpg",
+      "domain": "hu.euronews.com",
+      "language": "Hungarian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.spokesman.com/stories/2026/nov/26/iran-attack-on-kuwait-kills-two-italian-rheinmetal/",
+      "url_mobile": "",
+      "title": "Iran attack on Kuwait kills two Italian Rheinmetall workers",
+      "seendate": "20261126T234500Z",
+      "socialimage": "https://thumb.spokesman.com/oSPo-ygw_lGzRqCqCHBnjIUsGWI=/2400x1260/smart/media.spokesman.com/photos/2026/11/26/6b088de2cf906.hires.jpg",
+      "domain": "spokesman.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/11/27/800134783/community/1738/",
+      "url_mobile": "",
+      "title": "Ukraine Invasion Day 1 , 738 : More refineries struck",
+      "seendate": "20261128T083000Z",
+      "socialimage": "https://www.dailykos.com/wp-content/uploads/sites/2/2026/03/iu5B25D.jpg",
+      "domain": "dailykos.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.news4jax.com/news/politics/2026/11/26/judge-blocks-fcc-from-early-license-review-for-abc-which-network-says-has-had-a-chilling-effect/",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC , which network says has had a chilling effect",
+      "seendate": "20261126T041500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/EDJBTLFSSFHNDKNT5JBO5IKIFI.jpg?api_key=news4jax_3f10b25586458189",
+      "domain": "news4jax.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nypost.com/2026/12/01/us-news/california-sues-truck-stop-giant-for-ripping-off-drivers-at-the-pump/",
+      "url_mobile": "",
+      "title": "California sues truck - stop giant for  ripping off  drivers at the pump",
+      "seendate": "20261201T203000Z",
+      "socialimage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42286327.jpg?quality=75&strip=all",
+      "domain": "nypost.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.gamesradar.com/games/third-person-shooter/marvel-rivals-takes-another-page-from-overwatchs-playbook-this-time-with-a-k-pop-collab-promoting-its-avengers-doomsday-season/",
+      "url_mobile": "",
+      "title": "Marvel Rivals takes another page from Overwatch playbook , this time with a K - pop collab promoting its Avengers : Doomsday season",
+      "seendate": "20261128T153000Z",
+      "socialimage": "https://cdn.mos.cms.futurecdn.net/qXXY8ssAujNgLsAzqSA8CU-1920-80.jpg",
+      "domain": "gamesradar.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ksat.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+      "url_mobile": "",
+      "title": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news",
+      "seendate": "20261129T131500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/YGQYWH4A6RH3VESPQFNK6UNKMI.jpg?api_key=ksat_9a37fc89631abedf",
+      "domain": "ksat.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.postandcourier.com/myrtle-beach/news/horry-police-false-arrest-hobbs-overgrown-lawn-sc/article_8c85ac64-e7d3-45f2-ac8d-7be66fba4647.html",
+      "url_mobile": "",
+      "title": "Lawsuit : Horry County police arrest man for overgrown lawn",
+      "seendate": "20261129T181500Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/postandcourier.com/content/tncms/assets/v3/editorial/6/8b/68bff9c6-a05d-4868-9d02-39a14d221e2e/6afc28800ecbd.image.jpg?crop=1661%2C872%2C0%2C62",
+      "domain": "postandcourier.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickondetroit.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+      "url_mobile": "",
+      "title": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news",
+      "seendate": "20261129T134500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/YGQYWH4A6RH3VESPQFNK6UNKMI.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "domain": "clickondetroit.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+      "url_mobile": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital.amp",
+      "title": "Afghanistan school explosion kills at least 10 and injures 110 , officials say",
+      "seendate": "20261128T164500Z",
+      "socialimage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/kunar_blast.jpg",
+      "domain": "foxnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.live5news.com/2026/11/26/goose-creek-neighbors-meet-federal-lawsuit-against-century-aluminum/",
+      "url_mobile": "https://www.live5news.com/2026/11/26/goose-creek-neighbors-meet-federal-lawsuit-against-century-aluminum/?outputType=amp",
+      "title": "Goose Creek neighbors to meet on federal lawsuit against Century Aluminum",
+      "seendate": "20261126T043000Z",
+      "socialimage": "https://gray-wcsc-prod.gtv-cdn.com/resizer/v2/T75HLTCPRZGH7JEPJXSOWNNZDE.jpg?auth=a26e1cae8bc88c3751712ad918486602ba552911b49ead2e826e20a1d3e3924d&smart=true",
+      "domain": "live5news.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.komu.com/news/nationworld/preliminary-tests-show-no-lead-in-water-bodies-near-iowa-detonation-epa-says/article_7c4cf2c2-70ce-518a-8382-9a9b2b0c6541.html",
+      "url_mobile": "",
+      "title": "Preliminary tests show no lead in water near Iowa detonation | Nation & World News",
+      "seendate": "20261128T153000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/komu.com/content/tncms/assets/v3/editorial/7/c4/7c4cf2c2-70ce-518a-8382-9a9b2b0c6541/6b0aec90eee90.preview.jpg?crop=1024%2C538%2C0%2C72",
+      "domain": "komu.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ktvb.com/article/news/local/idaho/former-caldwell-police-chief-sues-city-mayor-alleging-retaliation-and-harassment/277-98f50081-3507-42aa-b9e3-c37b8fd7e715",
+      "url_mobile": "",
+      "title": "Former Caldwell police chief sues city and mayor",
+      "seendate": "20261202T024500Z",
+      "socialimage": "https://media.ktvb.com/assets/KTVB/images/4e9c4532-aa36-40ff-a6ca-b6e5fde665c5/20260812T043518/4e9c4532-aa36-40ff-a6ca-b6e5fde665c5_1920x1080.jpg",
+      "domain": "ktvb.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pressherald.com/2026/12/01/maine-joins-lawsuit-after-feds-move-to-mandate-immigration-checks-for-housing-assistance/",
+      "url_mobile": "",
+      "title": "Maine joins lawsuit after feds move to mandate immigration checks for housing assistance",
+      "seendate": "20261202T024500Z",
+      "socialimage": "",
+      "domain": "pressherald.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://arabic.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-stealing-trade-secrets-with-openai-filing-a-counters",
+      "url_mobile": "",
+      "title": "\u0623\u0648\u0628\u0646 \u0625\u064a\u0647 \u0622\u064a \u062a\u0631\u062f \u0639\u0644\u0649 \u062f\u0639\u0648\u0649 \u0622\u0628\u0644 \u0628\u062f\u0639\u0648\u0649 \u0645\u0636\u0627\u062f\u0629 \u0648\u062a\u062a\u0647\u0645\u0647\u0627 \u0628\u0633\u0631\u0642\u0629 \u0623\u0633\u0631\u0627\u0631 \u062a\u062c\u0627\u0631\u064a\u0629",
+      "seendate": "20261128T153000Z",
+      "socialimage": "https://images.euronews.com/articles/stories/10/01/23/55/1200x675_cmsv2_f1468341-f5b7-5250-8da2-e66c89c4c25a-10012355.jpg",
+      "domain": "arabic.euronews.com",
+      "language": "Arabic",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.news4jax.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+      "url_mobile": "",
+      "title": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news",
+      "seendate": "20261129T131500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/YGQYWH4A6RH3VESPQFNK6UNKMI.jpg?api_key=news4jax_3f10b25586458189",
+      "domain": "news4jax.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://hanfordsentinel.com/news/national/as-army-calls-iowa-detonation-a-success-environmentalists-say-lawsuit-protected-residents-and-will-proceed/article_9d32fcb1-2bf0-55cf-b2be-3bf60470f948.html",
+      "url_mobile": "https://hanfordsentinel.com/news/national/as-army-calls-iowa-detonation-a-success-environmentalists-say-lawsuit-protected-residents-and-will-proceed/article_9d32fcb1-2bf0-55cf-b2be-3bf60470f948.amp.html",
+      "title": "As Army calls Iowa detonation a success , environmentalists say lawsuit protected residents and will proceed",
+      "seendate": "20261126T021500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/hanfordsentinel.com/content/tncms/assets/v3/editorial/d/a2/da2eb2f9-2223-5d47-994c-a72db1be30fc/6b0782c51adca.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "hanfordsentinel.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.yakimaherald.com/news/nation_and_world/nation/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_0ccf1f55-4bc0-5d5c-9721-5014c3d3c932.html",
+      "url_mobile": "https://www.yakimaherald.com/news/nation_and_world/nation/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_0ccf1f55-4bc0-5d5c-9721-5014c3d3c932.amp.html",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news",
+      "seendate": "20261128T194500Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/yakimaherald.com/content/tncms/assets/v3/editorial/f/f4/ff4acb3b-7861-5b50-b848-ace90eba674e/6b0a9502b3352.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "yakimaherald.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html",
+      "url_mobile": "",
+      "title": "Torrez files lawsuit over Grok - generated images | Local News",
+      "seendate": "20261201T203000Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/santafenewmexican.com/content/tncms/assets/v3/editorial/2/da/2dadb0cf-e071-4eb6-a847-0ef32a948411/6b0f0605e484e.preview.jpg?crop=1265%2C664%2C0%2C486",
+      "domain": "santafenewmexican.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.teleamazonas.com/actualidad/noticias/internacional/explosion-accidental-barco-deja-seis-desaparecidos-15-heridos-colombia-134617/",
+      "url_mobile": "",
+      "title": "Explosi\u00f3n accidental en barco deja seis desaparecidos y 15 heridos en Colombia",
+      "seendate": "20261201T023000Z",
+      "socialimage": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/11/30/6b0e26af69f89.png",
+      "domain": "teleamazonas.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wdsu.com/article/deadky-russian-attacks-ukraine-moscow-drone-strikes/74556183",
+      "url_mobile": "",
+      "title": "Moscow says its downed over 1 , 000 drones in Ukraine amid deadly attacks",
+      "seendate": "20261129T134500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/7c59dfb8-2fc4-4662-bbef-da5682021f7a.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wdsu.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nypost.com/2026/11/25/media/judge-blocks-fcc-from-early-license-review-for-abcs-programs-in-blow-to-trump-admin/",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC programs in blow to Trump admin",
+      "seendate": "20261126T041500Z",
+      "socialimage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/crop-42141038.jpg?quality=75&strip=all",
+      "domain": "nypost.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsls.com/news/national/2026/11/30/justice-department-and-alabama-agree-to-a-settlement-over-the-states-troubled-prison-system/",
+      "url_mobile": "",
+      "title": "Justice Department and Alabama agree to a settlement over the state troubled prison system",
+      "seendate": "20261201T023000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/QUC7IPISHRGITBEMCXDK2DLIVA.jpg?api_key=wsls_8c3a4bc35af7684e",
+      "domain": "wsls.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nypost.com/2026/11/28/world-news/at-least-9-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/",
+      "url_mobile": "",
+      "title": "At least 9 reported killed across Ukraine , while Russia downs near - record number of drones",
+      "seendate": "20261128T153000Z",
+      "socialimage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150264824.jpg?quality=75&strip=all",
+      "domain": "nypost.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsls.com/news/politics/2026/11/26/judge-blocks-fcc-from-early-license-review-for-abc-which-network-says-has-had-a-chilling-effect/",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC , which network says has had a chilling effect",
+      "seendate": "20261126T043000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/EDJBTLFSSFHNDKNT5JBO5IKIFI.jpg?api_key=wsls_8c3a4bc35af7684e",
+      "domain": "wsls.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsbradio.com/news/world/doctors-without/YCFBEM35QY4HVBP43U5EB4TJVE/",
+      "url_mobile": "https://www.wsbradio.com/news/world/doctors-without/YCFBEM35QY4HVBP43U5EB4TJVE/?outputType=amp",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff",
+      "seendate": "20261129T073000Z",
+      "socialimage": "https://cmg-cmg-rd-20021-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2F7DE2F5OUXU4Y3OI5M2T3RWSFXY.jpg?auth=e3e043272248968fe982fc07483cbb7b186ac86cb693d351873a22cdf53a1957&smart=true",
+      "domain": "wsbradio.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10473775-zelenskij-pro-golodomor-probachiti-nemozhlivo",
+      "url_mobile": "https://news.bigmir.net/ua/amp-page/ukraine/10473775-zelenskij-pro-golodomor-probachiti-nemozhlivo",
+      "title": "\u0417\u0435\u043b\u0435\u043d\u0441\u044c\u043a\u0438\u0439 \u043f\u0440\u043e \u0413\u043e\u043b\u043e\u0434\u043e\u043c\u043e\u0440 : \u041f\u0440\u043e\u0431\u0430\u0447\u0438\u0442\u0438 \u043d\u0435\u043c\u043e\u0436\u043b\u0438\u0432\u043e",
+      "seendate": "20261128T144500Z",
+      "socialimage": "https://api2.phnx.click/storage/redirect/remote?cid=19&site=bmnews&data=O6Oq4i4nEyCfoxL0aB44LDQzYTY5ZGFhMGM2NDIwOTgzMmVkZGMyYTYxZDNiNDY4ZGY2NWM0OGYyYTc1MmFjMThkOTdkZmFmYzYxYTUzOTZC20LXFKHpsI2nylyZdyY2KkSu3Rbrx5Dm08ZELdJXh6rGjATYEVukfdX0Luxbm9ZAyoYuHRn2gH4BQdRtcLfw5LIHcAqjy9AzC%2Fs0TM8e%2BIx%2BPPp0%2BjUnSgK%2F9SbL8X0%3D",
+      "domain": "news.bigmir.net",
+      "language": "Ukrainian",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsbradio.com/news/business/judge-blocks-fcc/CSLE44LEVAZDVOELCSJVXSPUK4/",
+      "url_mobile": "https://www.wsbradio.com/news/business/judge-blocks-fcc/CSLE44LEVAZDVOELCSJVXSPUK4/?outputType=amp",
+      "title": "Judge blocks FCC from early license review of ABC",
+      "seendate": "20261126T033000Z",
+      "socialimage": "https://cmg-cmg-rd-20021-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2F4VSCATURPY3PLCE3HVMBGLVAQE.jpg?auth=a678fac954acfe90205a67459826a3d40ff8d8c21f8ab44f701c39aa783f43b4&smart=true",
+      "domain": "wsbradio.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://mashable.com/tech/openai-countersues-apple-alleging-unfair-competition-and-theft-of-intellectual",
+      "url_mobile": "",
+      "title": "OpenAI counter - sues Apple , alleging unfair competition and theft of intellectual property",
+      "seendate": "20261128T194500Z",
+      "socialimage": "https://helios-i.mashable.com/imagery/articles/02PNYWqwS4WxPgchCQ1IlAR/hero-image.fill.size_1200x675.v1795884452.png",
+      "domain": "mashable.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kesq.com/money/cnn-business-consumer/2026/11/25/judge-blocks-trumps-fcc-from-targeting-abc-stations-this-is-not-a-close-case/",
+      "url_mobile": "",
+      "title": "Judge blocks Trump FCC from targeting ABC stations :  This is not a close case  ",
+      "seendate": "20261126T043000Z",
+      "socialimage": "https://kesq.com/wp-content/uploads/2026/11/MGN_1280x720_60818C00-YJGAR-860x484.jpg",
+      "domain": "kesq.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aol.com/articles/exclusive-russian-cargo-ship-possibly-191911000.html",
+      "url_mobile": "",
+      "title": "Exclusive - Russian cargo ship possibly sank off Egypt coast , three sources say",
+      "seendate": "20261130T214500Z",
+      "socialimage": "https://hermes.media.transform.aol.com/17e3abf0d583c9b7d380e2e0003a4182d7bfef74/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/30/a676d4a6-0d7b-366e-a927-4608a6ad0d5c/6d9252a7-07db-4638-b0f8-84ecd4e6c04d.jpg",
+      "domain": "aol.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.zerohedge.com/geopolitical/zelensky-says-he-will-seek-more-military-aid-new-dem-controlled-congress",
+      "url_mobile": "",
+      "title": "Zelensky Says He Will Seek More Military Aid From New Dem - Controlled Congress",
+      "seendate": "20261127T001500Z",
+      "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/Zelenskyaid.jpeg?itok=IraHeIhG",
+      "domain": "zerohedge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.zerohedge.com/geopolitical/zelensky-says-he-will-seek-more-military-aid-new-dem-controlled-congress",
+      "url_mobile": "",
+      "title": "Zelensky Says He Will Seek More Military Aid From New Dem - Controlled Congress",
+      "seendate": "20261127T021500Z",
+      "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/Zelenskyaid.jpeg?itok=IraHeIhG",
+      "domain": "zerohedge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wxii12.com/article/minnesota-thanskgiving-home-explosion/74553521",
+      "url_mobile": "",
+      "title": "Fiery Thanksgiving home explosion caught on camera",
+      "seendate": "20261128T124500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/ab3e9aab-3933-4f80-8109-dc57a2b1e428.jpg?crop=0.998xw%3A1.00xh%3B0.00160xw%2C0",
+      "domain": "wxii12.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wmur.com/article/minnesota-thanskgiving-home-explosion/74553521",
+      "url_mobile": "",
+      "title": "Fiery Thanksgiving home explosion caught on camera",
+      "seendate": "20261128T181500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/ab3e9aab-3933-4f80-8109-dc57a2b1e428.jpg?crop=0.998xw%3A1.00xh%3B0.00160xw%2C0",
+      "domain": "wmur.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.zerohedge.com/technology/cyber-attack-all-day-hackers-call-bs-official-story-after-nsa-faa-microsoft-and-banks-go",
+      "url_mobile": "",
+      "title": "  This Is A Cyber Attack . All Day : Hackers Call BS On Official Story After NSA , FAA , Microsoft And Banks Go Dark",
+      "seendate": "20261127T021500Z",
+      "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/id6129067-Cyberwar-5-1080x720_80.jpg?itok=o_7Egocy",
+      "domain": "zerohedge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wbez.org/politics/2026/12/01/trump-midway-blitz-ice-deportation",
+      "url_mobile": "",
+      "title": "Judge dismisses Illinois lawsuit over Trump deportation blitz in Chicago , saying it came too late",
+      "seendate": "20261202T040000Z",
+      "socialimage": "https://chorus-production-cst-web.s3.us-east-1.amazonaws.com/brightspot/56/4e/375b5c63412c9574ad8a484f761e/aptopix-federal-enforcement-illinois.jpg",
+      "domain": "wbez.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wesh.com/article/minnesota-thanskgiving-home-explosion/74553521",
+      "url_mobile": "",
+      "title": "Fiery Thanksgiving home explosion caught on camera",
+      "seendate": "20261128T144500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/ab3e9aab-3933-4f80-8109-dc57a2b1e428.jpg?crop=0.998xw%3A1.00xh%3B0.00160xw%2C0",
+      "domain": "wesh.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcci.com/article/minnesota-thanskgiving-home-explosion/74553521",
+      "url_mobile": "",
+      "title": "Fiery Thanksgiving home explosion caught on camera",
+      "seendate": "20261128T151500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/ab3e9aab-3933-4f80-8109-dc57a2b1e428.jpg?crop=0.998xw%3A1.00xh%3B0.00160xw%2C0",
+      "domain": "kcci.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.zerohedge.com/weather/watch-strongest-quake-12-years-rocks-los-angeles-thousands-feel-shaking",
+      "url_mobile": "",
+      "title": "Black Smoke Billows Above LA After Strongest Quake In 12 Years Triggers Safety Measures",
+      "seendate": "20261128T223000Z",
+      "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/2026-11-28_11-48-33.jpg?itok=1WuTN7BS",
+      "domain": "zerohedge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickondetroit.com/business/2026/12/02/truck-stop-company-pilot-drove-up-california-gas-prices-state-says/",
+      "url_mobile": "",
+      "title": "Truck stop company Pilot drove up California gas prices , state says",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/LPNYS4KUXJC7JMXW5LX6WSR6OQ.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "domain": "clickondetroit.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.abajournal.com/news/article/cybersecurity-incident-causes-cook-county-circuit-court-paper-only-switch",
+      "url_mobile": "",
+      "title": "  Cybersecurity incident  causes circuit court paper - only switch",
+      "seendate": "20261201T213000Z",
+      "socialimage": "https://www.abajournal.com/images/main_images/data_breach.jpg",
+      "domain": "abajournal.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wbrz.com/news/judge-dismisses-second-lawsuit-over-400-million-hyundai-dock-financing-ahead-of-key-port-meeting",
+      "url_mobile": "",
+      "title": "Judge dismisses second lawsuit over $400 million Hyundai dock financing ahead of key port meeting",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://dcer237tfveol.cloudfront.net/v2/E1ImBOszXqaqf3wXf-keUACsIVhEEmDsAkZO1aA0T9SKZJXbW0dwdHn9oH66siwvGBrqwYCj2UiGnvyvZGuFfItH9n_UbAQI-Om5GjrtzUhA",
+      "domain": "wbrz.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wxii12.com/article/netanyahu-strikes-iran-failed-us-support-officals-say/74574579",
+      "url_mobile": "",
+      "title": "Netanyahu backed off from striking Iran this week after failing to get US support , officials say",
+      "seendate": "20261201T113000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/213c66c8-598b-43f4-9a2f-a52f8a90b6fd.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wxii12.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcci.com/article/valley-west-mall-redevelopment-group-disputes-jcpenney-lawsuit/74535652",
+      "url_mobile": "",
+      "title": "Valley West Mall redevelopment group disputes JCPenney lawsuit",
+      "seendate": "20261126T030000Z",
+      "socialimage": "https://kubrick.htvapps.com/vidthumb/296dcd88-783b-422e-9b66-f6a15cb14c4f/7a024d62-326c-49ed-9644-fa500270a487.jpg?crop=1xw%3A1.0xh%3Bcenter%2Ctop",
+      "domain": "kcci.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://krdo.com/news/national-world/cnn-world/2026/11/26/huge-plume-of-black-smoke-seen-from-space-after-houthis-claim-strike-on-saudis-biggest-oil-refinery/",
+      "url_mobile": "",
+      "title": "Huge plume of black smoke seen from space after Houthis claim strike on Saudi biggest oil refinery",
+      "seendate": "20261126T204500Z",
+      "socialimage": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd4aWNmZ3owMDAzM2I2czR4OWl3bjA1-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3hneW41azAwNGoyZW96MTZsZGE1aWU-860x573.jpg",
+      "domain": "krdo.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickorlando.com/business/2026/12/02/truck-stop-company-pilot-drove-up-california-gas-prices-state-says/",
+      "url_mobile": "",
+      "title": "Truck stop company Pilot drove up California gas prices , state says",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/LPNYS4KUXJC7JMXW5LX6WSR6OQ.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "domain": "clickorlando.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice",
+      "url_mobile": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice.amp",
+      "title": "ACLU suit claims Trump admin weaponizes grand jury subpoenas on ICE critics",
+      "seendate": "20261128T223000Z",
+      "socialimage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/01/ice-protesters-agent-in-minneapolis.png",
+      "domain": "foxnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kste.iheart.com/content/2026-11-25-mlb-owners-sue-players-union-amid-lockout-threat/",
+      "url_mobile": "",
+      "title": "MLB Owners Sue Player Union Amid Lockout Threat",
+      "seendate": "20261126T001500Z",
+      "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b072f048eaef6e6557057fc?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "domain": "kste.iheart.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wlwt.com/article/minnesota-thanskgiving-home-explosion/74553521",
+      "url_mobile": "",
+      "title": "Fiery Thanksgiving home explosion caught on camera",
+      "seendate": "20261128T124500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/ab3e9aab-3933-4f80-8109-dc57a2b1e428.jpg?crop=0.998xw%3A1.00xh%3B0.00160xw%2C0",
+      "domain": "wlwt.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.thegazette.com/news/national/israeli-military-kills-a-palestinian-in-the-occupied-west-bank-and-other-mideast-news/article_9eedc548-7245-5bfc-99fb-e09f3d3bcfa8.html",
+      "url_mobile": "",
+      "title": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news",
+      "seendate": "20261129T134500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/8/8c/88c1ddd8-1258-51b3-b72a-d40a92f741b4/6b0a91e37a0ec.image.jpg?crop=7195%2C3777%2C0%2C416",
+      "domain": "thegazette.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://nypost.com/2026/11/25/us-news/coachella-sues-walmart-over-alleged-sale-of-unauthorized-festival-merchandise/",
+      "url_mobile": "",
+      "title": "Coachella sues Walmart over alleged sale of unauthorized festival merchandise",
+      "seendate": "20261126T033000Z",
+      "socialimage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150056465.jpg?quality=75&strip=all",
+      "domain": "nypost.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc13.com/story/feds-find-no-increase-lead-levels-drinking-water-iowa-munitions-explosion/20099733/",
+      "url_mobile": "",
+      "title": "Feds find no increase in lead levels in drinking water after Iowa munitions explosion",
+      "seendate": "20261129T174500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20099739_112926-ktrk-iowa-lead-level-report-AP-img.jpg",
+      "domain": "abc13.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/alhc-shareholder-notice-alignment-healthcare-investors-that-suffered-losses-are-reminded-of-bfa-laws-ongoing-securities-fraud-investigation-302953153.html",
+      "url_mobile": "",
+      "title": "ALHC Shareholder Notice : Alignment Healthcare Investors that Suffered Losses are Reminded of BFA Law Ongoing Securities Fraud Investigation",
+      "seendate": "20261201T113000Z",
+      "socialimage": "",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7chicago.com/story/feds-find-no-increase-lead-levels-drinking-water-iowa-munitions-explosion/20099733/",
+      "url_mobile": "",
+      "title": "Feds find no increase in lead levels in drinking water after Iowa munitions explosion",
+      "seendate": "20261129T191500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20099739_112926-ktrk-iowa-lead-level-report-AP-img.jpg",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7chicago.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/",
+      "url_mobile": "",
+      "title": "Was College Board hacked ? Nonprofit that administers SAT , AP exams investigating possible AI cyberattack that exposed user data",
+      "seendate": "20261130T044500Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20101361_63fca0a2-8c90-4086-9b70-5afe73110d5e.png",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/fervo-energy-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-fervo-energy-company---frvo-302951970.html",
+      "url_mobile": "",
+      "title": "Fervo Energy Shareholder Alert : ClaimsFiler Reminds Investors With Losses In Excess Of $100 , 000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Fervo Energy Company",
+      "seendate": "20261130T044500Z",
+      "socialimage": "https://mmx.prnewswire.com/media/MS655167/2025-PR-CF.jpg?id=OA3103895&p=facebook",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc7news.com/story/feds-find-no-increase-lead-levels-drinking-water-iowa-munitions-explosion/20099733/",
+      "url_mobile": "",
+      "title": "Feds find no increase in lead levels in drinking water after Iowa munitions explosion",
+      "seendate": "20261129T183000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20099739_112926-ktrk-iowa-lead-level-report-AP-img.jpg",
+      "domain": "abc7news.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.ecoportal.net/economia-2/california-denuncias-incendios/",
+      "url_mobile": "",
+      "title": "California impulsa las denuncias p\u00fablicas para reforzar la prevenci\u00f3n y las investigaciones contra los incendios",
+      "seendate": "20261128T191500Z",
+      "socialimage": "https://www.ecoportal.net/wp-content/uploads/2026/11/california-incendios-denuncias.jpg",
+      "domain": "ecoportal.net",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsbradio.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/",
+      "url_mobile": "https://www.wsbradio.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/?outputType=amp",
+      "title": "Israeli troops kill a Palestinian in the occupied West Bank",
+      "seendate": "20261129T123000Z",
+      "socialimage": "https://cmg-cmg-rd-20021-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FRR2FACKRVUYIDH6W2VSIUTT3LQ.jpg?auth=41ba62fc51bf3105c6570e6884355127ce7c52cd5b33137c966e3d4630fed55f&smart=true",
+      "domain": "wsbradio.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.winknews.com/news/international/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/article_46e9a2ea-a79a-5689-bcfa-45ba69e4797e.html",
+      "url_mobile": "",
+      "title": "Israel shoots and kills Palestinian man in the occupied West Bank , and other Mideast news",
+      "seendate": "20261129T094500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/winknews.com/content/tncms/custom/image/2c126f9c-bedd-11ef-8535-37037507a88a.png",
+      "domain": "winknews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc13.com/story/deer-park-installs-new-air-monitoring-systems/20104349/",
+      "url_mobile": "https://abc13.com/amp/story/deer-park-installs-new-air-monitoring-systems/20104349/",
+      "title": "Deer Park installs new air monitoring systems",
+      "seendate": "20261201T023000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20104389_deerpark.png",
+      "domain": "abc13.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://reason.com/2026/11/30/the-trump-administration-is-using-grand-jury-subpoenas-to-unmask-online-critics-an-aclu-lawsuit-aims-to-stop-it/",
+      "url_mobile": "",
+      "title": "Trump administration using grand jury subpoenas to unmask online critics",
+      "seendate": "20261130T223000Z",
+      "socialimage": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/11/Surv.jpg",
+      "domain": "reason.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://isp.netscape.com:443/pf/story/0001/20261126/f04f6b2b1a17fc10f2da11e4fd83a9df",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC , which network says has had a chilling effect",
+      "seendate": "20261126T031500Z",
+      "socialimage": "",
+      "domain": "isp.netscape.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://isp.netscape.com:443/news/story/0001/20261126/f04f6b2b1a17fc10f2da11e4fd83a9df",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC , which network says has had a chilling effect",
+      "seendate": "20261126T031500Z",
+      "socialimage": "",
+      "domain": "isp.netscape.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://lancasteronline.com/news/world/israeli-military-kills-a-palestinian-in-the-occupied-west-bank-and-other-mideast-news/article_2d6cd439-6170-5962-82f4-dc49e477e5b6.html",
+      "url_mobile": "",
+      "title": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news",
+      "seendate": "20261129T131500Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/assets/v3/editorial/6/8c/68c87003-845b-5a38-bb27-4b22111c46f7/6b0af4f8ed489.image.jpg?crop=1798%2C944%2C0%2C104",
+      "domain": "lancasteronline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+      "url_mobile": "https://www.cnbc.com/amp/2026/12/01/iran-trump-war-hormuz-oil-.html",
+      "title": "Saudi coalition says it downed Houthi missiles fired toward Riyadh",
+      "seendate": "20261201T043000Z",
+      "socialimage": "https://image.cnbcfm.com/api/v1/image/108561154-1796086318645-gettyimages-2306503139-IRAN-HORMOZGAN_PROVINCE-THE_STRAIT_OF_HORMUZ-MERCHANT_VESSELS.jpeg?v=1796086726",
+      "domain": "cnbc.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wcvb.com/article/judge-blocks-fcc-early-license-review-abc/74536498",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC",
+      "seendate": "20261126T041500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/fb36475e-4ac7-4b81-983c-d948a30b1e90.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wcvb.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://radaronline.com/p/trump-aide-natalie-harp-named-in-new-discovery-order-truth-social-deal/",
+      "url_mobile": "",
+      "title": "Trump Aide Natalie Harp Named in New Truth Social Discovery Order",
+      "seendate": "20261126T011500Z",
+      "socialimage": "https://media.radaronline.com/brand-img/A_4G8oHKR/1200x628/exclusive-trump-aide-natalie-harp-named-in-new-discovery-order-over-presidents-truth-social-deal1-1795634639659.png",
+      "domain": "radaronline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.thedailybeast.com/disgraced-kimberly-guilfoyle-hit-by-new-scandal",
+      "url_mobile": "",
+      "title": "Disgraced Kimberly Guilfoyle Hit by New Scandal",
+      "seendate": "20261129T213000Z",
+      "socialimage": "https://media.thedailybeast.com/resizer/v2/NMGK2D3JYVAFZB275DLYUUPNFI.JPG?auth=9fc103cfd173a9a4479c7cc34791aeb5af9f3249fbadc128dcfc39260b5502d9&focal=1498%2C843",
+      "domain": "thedailybeast.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wral.com/news/ap/a3b8f-google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "url_mobile": "",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://images.wral.com/6845fd2e-99f3-5630-8f0f-2bf93cd05193",
+      "domain": "wral.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://katv.com/news/local/usda-cyberattack-leaves-farmers-with-questions-ahead-of-aid-enrollment-deadlines",
+      "url_mobile": "",
+      "title": "USDA cyberattack leaves farmers with questions ahead of aid enrollment deadlines",
+      "seendate": "20261127T011500Z",
+      "socialimage": "https://katv.com/resources/media2/16x9/7448/1320/0x390/90/8fdf1a59-5dc1-47cf-ac69-33a46cd9b4ca-GettyImages2209758255.jpg",
+      "domain": "katv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.journalgazette.net/news/national/judge-blocks-fcc-from-early-license-review-for-abc-which-network-says-has-had-a/article_4c6571e3-c73c-5ac0-933f-3218fd5445a4.html",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC , which network says has had a chilling effect",
+      "seendate": "20261127T003000Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/journalgazette.net/content/tncms/assets/v3/editorial/a/7d/a7d40bf5-6f96-534a-bee0-25a438286ce9/6b08a8cca3e82.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "journalgazette.net",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.arkansasonline.com/news/2026/nov/29/afghan-school-explosion-leaves-10-dead/",
+      "url_mobile": "",
+      "title": "Afghan school explosion leaves 10 dead | The Arkansas Democrat - Gazette",
+      "seendate": "20261129T134500Z",
+      "socialimage": "https://wehco.media.clients.ellingtoncms.com/imports/adg/photos/214166542_214166253-8aecddcd0cb541a0a0714c8569ac8d85_t1200.jpg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
+      "domain": "arkansasonline.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickondetroit.com/business/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "url_mobile": "",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "seendate": "20261202T030000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AKRYQPUERBBFJHRS3XS7XD2JXA.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "domain": "clickondetroit.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.andhrajyothy.com/2026/national/punjab-kcf-terror-module-two-suspects-arrested-smr-1580906.html",
+      "url_mobile": "",
+      "title": "\u0c2a\u0c02\u0c1c\u0c3e\u0c2c\u0c4d\u200c\u0c32\u0c4b \u0c09\u0c17\u0c4d\u0c30 \u0c15\u0c41\u0c1f\u0c4d\u0c30 \u0c2d\u0c17\u0c4d\u0c28\u0c02 .. \u0c16\u0c32\u0c3f\u0c38\u0c4d\u0c24\u0c3e\u0c28\u0c4d \u0c15\u0c2e\u0c3e\u0c02\u0c21\u0c4b \u0c2b\u0c4b\u0c30\u0c4d\u0c38\u0c4d\u200c\u0c15\u0c41 \u0c1a\u0c46\u0c02\u0c26\u0c3f\u0c28 \u0c07\u0c26\u0c4d\u0c26\u0c30\u0c3f \u0c05\u0c30\u0c46\u0c38\u0c4d\u0c1f\u0c4d | punjab kcf terror module two suspects arrested smr",
+      "seendate": "20261129T144500Z",
+      "socialimage": "https://media.andhrajyothy.com/media/2026/20261124/Untitled_3_769cd0286e_v_jpg.webp",
+      "domain": "andhrajyothy.com",
+      "language": "Telugu",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc30.com/story/feds-find-no-increase-lead-levels-drinking-water-iowa-munitions-explosion/20099733/",
+      "url_mobile": "",
+      "title": "Feds find no increase in lead levels in drinking water after Iowa munitions explosion",
+      "seendate": "20261129T183000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20099739_112926-ktrk-iowa-lead-level-report-AP-img.jpg",
+      "domain": "abc30.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wsls.com/business/2026/12/02/truck-stop-company-pilot-drove-up-california-gas-prices-state-says/",
+      "url_mobile": "",
+      "title": "Truck stop company Pilot drove up California gas prices , state says",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/LPNYS4KUXJC7JMXW5LX6WSR6OQ.jpg?api_key=wsls_8c3a4bc35af7684e",
+      "domain": "wsls.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/US/wireStory/justice-department-alabama-agree-settlement-states-troubled-prison-138546607",
+      "url_mobile": "https://abcnews.com/amp/US/wireStory/justice-department-alabama-agree-settlement-states-troubled-prison-138546607",
+      "title": "Justice Department and Alabama agree to a settlement over the state troubled prison system",
+      "seendate": "20261201T023000Z",
+      "socialimage": "https://i.abcnewsfe.com/a/57c5ccaa-5d9a-4c57-9032-dc3aeba2a3a2/wirestory_9f58f6f7a1e25de127b3372c9c183dc9_16x9.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://thegrio.com/2026/12/01/tyler-perry-derek-dixon-lawsuit-dismissed/",
+      "url_mobile": "",
+      "title": "$260 million lawsuit against Tyler Perry dropped on same day $77 million sexual assault suit is dismissed",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://thegrio.com/wp-content/uploads/2026/12/GettyImages-2304375829.jpg",
+      "domain": "thegrio.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wosu.org/arts-culture/2026-12-01/junior-league-says-a-new-nonprofit-will-restore-historic-kelton-house-one-year-after-fire",
+      "url_mobile": "https://www.wosu.org/arts-culture/2026-12-01/junior-league-says-a-new-nonprofit-will-restore-historic-kelton-house-one-year-after-fire?_amp=true",
+      "title": "Junior League says a new nonprofit will restore historic Kelton House one year after fire",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://npr-brightspot.s3.amazonaws.com/1a/df/ea3144e647aa82458942ca827479/1025-haunted-houses-8.jpg",
+      "domain": "wosu.org",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abc30.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/",
+      "url_mobile": "",
+      "title": "Was College Board hacked ? Nonprofit that administers SAT , AP exams investigating possible AI cyberattack that exposed user data",
+      "seendate": "20261130T043000Z",
+      "socialimage": "https://cdn.abcotvs.com/dip/images/20101361_63fca0a2-8c90-4086-9b70-5afe73110d5e.png",
+      "domain": "abc30.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/everest-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-everest-group-ltd---eg-302951961.html",
+      "url_mobile": "",
+      "title": "Everest Group Shareholder Alert : ClaimsFiler Reminds Investors With Losses In Excess Of $100 , 000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Everest Group , Ltd . ",
+      "seendate": "20261130T044500Z",
+      "socialimage": "https://mmx.prnewswire.com/media/MS655167/2025-PR-CF.jpg?id=OA3103892&p=facebook",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/alibaba-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-alibaba-group-holding-limited---baba-302951976.html",
+      "url_mobile": "",
+      "title": "Alibaba Group Shareholder Alert : ClaimsFiler Reminds Investors With Losses In Excess Of $100 , 000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited",
+      "seendate": "20261130T044500Z",
+      "socialimage": "https://mmx.prnewswire.com/media/MS655167/2025-PR-CF.jpg?id=OA3103896&p=facebook",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave",
+      "url_mobile": "",
+      "title": "A 30 - Year Movie of Tycho Supernova Expanding Blast Wave",
+      "seendate": "20261201T203000Z",
+      "socialimage": "https://www.universetoday.com/article_images/tycho_lg_20261201_163445.jpg",
+      "domain": "universetoday.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.thegazette.com/news/national/google-faces-lawsuit-from-parents-over-ai-in-schools/article_9e5f2013-7ae7-51f0-bcde-c94738aac11c.html",
+      "url_mobile": "",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/custom/image/50cb9843-d559-417a-b66a-17dbf6d1881e.png",
+      "domain": "thegazette.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wbaltv.com/article/judge-blocks-fcc-early-license-review-abc/74536498",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC",
+      "seendate": "20261126T031500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/fb36475e-4ac7-4b81-983c-d948a30b1e90.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "wbaltv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/US/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584206",
+      "url_mobile": "https://abcnews.com/amp/US/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584206",
+      "title": "Truck stop company Pilot drove up California gas prices , state says",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://i.abcnewsfe.com/a/9e2e2bf2-9e68-45c0-85f0-465fb40f2a3c/wirestory_0fef3c36aa313ea2babf15330ce5c713_16x9.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://abcnews.com/Business/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584213",
+      "url_mobile": "https://abcnews.com/amp/Business/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584213",
+      "title": "Truck stop company Pilot drove up California gas prices , state says",
+      "seendate": "20261202T021500Z",
+      "socialimage": "https://i.abcnewsfe.com/a/9e2e2bf2-9e68-45c0-85f0-465fb40f2a3c/wirestory_0fef3c36aa313ea2babf15330ce5c713_16x9.jpg",
+      "domain": "abcnews.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/oklahoma-settlement-state-farm-hursh-lawsuit",
+      "url_mobile": "",
+      "title": "State Farm settles nearly 1 , 000 Oklahoma insurance lawsuits",
+      "seendate": "20261128T221500Z",
+      "socialimage": "https://griffin-media-production-griffin.s3.us-east-2.amazonaws.com/brightspot/kotv/production/2017/May/4/state-farm-to-close-tulsa-center.1493959316000-0.jpeg",
+      "domain": "newson6.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.stlmag.com/news/federal-suit-parking-fines-bevis-schock/",
+      "url_mobile": "",
+      "title": "Lawsuit seeks to stop St . Louis city from collecting any payment for parking tickets",
+      "seendate": "20261202T003000Z",
+      "socialimage": "https://cdn.stlmag.com/uploads/2026/07/parking-mobile-app.webp",
+      "domain": "stlmag.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickorlando.com/business/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "url_mobile": "",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "seendate": "20261202T023000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AKRYQPUERBBFJHRS3XS7XD2JXA.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "domain": "clickorlando.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.zerohedge.com/technology/youre-good-hands-until-website-crashes-allstate-joins-disruption-club",
+      "url_mobile": "",
+      "title": "  Youre In Good Hands  Until The Website Crashes : Allstate Joins The Disruption Club",
+      "seendate": "20261128T223000Z",
+      "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/2026-11-28_12-02-03.jpg?itok=La_1vspc",
+      "domain": "zerohedge.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.amren.com/news/2026/11/prosecutors-ask-california-supreme-court-to-halt-newsoms-death-penalty-commutations/",
+      "url_mobile": "",
+      "title": "Prosecutors Ask California Supreme Court to Halt Newsom Death Penalty Commutations",
+      "seendate": "20261130T223000Z",
+      "socialimage": "",
+      "domain": "amren.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.news4jax.com/news/world/2026/11/28/an-explosion-at-a-middle-school-in-eastern-afghanistan-kills-or-wounds-several-students/",
+      "url_mobile": "",
+      "title": "An explosion at a middle school in eastern Afghanistan kills or wounds several students",
+      "seendate": "20261128T084500Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/NYGTPTO7IVA23PMRRWP2AQD7GI.jpg?api_key=news4jax_3f10b25586458189",
+      "domain": "news4jax.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "http://www.southernminn.com/owatonna_peoples_press/news/house-explosion-rocks-northwest-side-of-owatonna/article_c32d454c-8544-40a2-af0f-97f38a7d217a.html",
+      "url_mobile": "",
+      "title": "House explosion rocks northwest side of Owatonna",
+      "seendate": "20261128T014500Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/southernminn.com/content/tncms/assets/v3/editorial/1/35/135fffbc-f55e-46a1-8311-6616a958fb2a/6b0a0db072305.image.jpg?crop=1763%2C926%2C0%2C124",
+      "domain": "southernminn.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kcra.com/article/judge-blocks-fcc-early-license-review-abc/74536498",
+      "url_mobile": "",
+      "title": "Judge blocks FCC from early license review for ABC",
+      "seendate": "20261126T031500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/fb36475e-4ac7-4b81-983c-d948a30b1e90.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
+      "domain": "kcra.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.kbtx.com/2026/12/01/brianna-aguileras-family-continues-seek-answers-one-year-after-her-death/",
+      "url_mobile": "https://www.kbtx.com/2026/12/01/brianna-aguileras-family-continues-seek-answers-one-year-after-her-death/?outputType=amp",
+      "title": "Brianna Aguilera family continues to seek answers one year after her death",
+      "seendate": "20261202T033000Z",
+      "socialimage": "https://gray-kbtx-prod.gtv-cdn.com/resizer/v2/4WVJ2J4VYNCURMNQQ3KD2MIFDM.png?auth=790f403472907c2357dda4ed6cb810dd9ddf0ff1773c1dc75b8948911b79d6e2&smart=true",
+      "domain": "kbtx.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wkyt.com/2026/12/01/kentucky-joins-multi-state-lawsuit-against-dollar-general/",
+      "url_mobile": "https://www.wkyt.com/2026/12/01/kentucky-joins-multi-state-lawsuit-against-dollar-general/?outputType=amp",
+      "title": "Kentucky joins multi - state lawsuit against Dollar General",
+      "seendate": "20261202T043000Z",
+      "socialimage": "https://gray-wkyt-prod.gtv-cdn.com/resizer/v2/JXRNC5VO4VBRRDAUGX6UFHUCTM.jpg?auth=4d9f65fd7ca7ca3de00396b4ef5e3ef6df8c984aeadfe61823ab430cc06a4ee2&smart=true",
+      "domain": "wkyt.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.clickorlando.com/news/world/2026/11/28/an-explosion-at-a-middle-school-in-eastern-afghanistan-kills-or-wounds-several-students/",
+      "url_mobile": "",
+      "title": "An explosion at a middle school in eastern Afghanistan kills or wounds several students",
+      "seendate": "20261128T083000Z",
+      "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/NYGTPTO7IVA23PMRRWP2AQD7GI.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "domain": "clickorlando.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://bigislandnow.com/2026/11/29/federal-trial-set-in-hilo-attorneys-lawsuit-against-hawaii-county-for-malicious-prosecution/",
+      "url_mobile": "",
+      "title": "Federal trial set in Hilo attorney lawsuit against Hawaii County for malicious prosecution : Big Island Now",
+      "seendate": "20261129T173000Z",
+      "socialimage": "https://cdn.bigislandnow.com/file/bigislandnow/2026/11/Pueo-Kai-McGuire-Featurd-Image-1024x576.jpg",
+      "domain": "bigislandnow.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wxii12.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
+      "url_mobile": "",
+      "title": "OpenAI countersues Apple in ongoing trade secrets fight",
+      "seendate": "20261128T173000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/415c437d-c04c-41dd-80af-404dfc299c06.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.111xh",
+      "domain": "wxii12.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theepochtimes.com/us/aclu-sues-to-block-trump-admin-from-unmasking-anti-ice-social-media-accounts-6130471",
+      "url_mobile": "",
+      "title": "ACLU Sues to Block Trump Admin From Unmasking Anti - ICE Social Media Accounts",
+      "seendate": "20261129T121500Z",
+      "socialimage": "https://img.theepochtimes.com/assets/uploads/2026/07/27/id6067897-ICE-3-vs-1080x720.jpg",
+      "domain": "theepochtimes.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.telesurtv.net/explosion-deja-al-menos-siete-muertos-y-97-heridos-cerca-de-una-escuela-de-afganistan/",
+      "url_mobile": "",
+      "title": "Explosi\u00f3n deja al menos siete muertos y 97 heridos cerca de una escuela de Afganist\u00e1n",
+      "seendate": "20261128T164500Z",
+      "socialimage": "https://ikona.telesurtv.net/content/uploads/2026/11/afganistan.webp",
+      "domain": "telesurtv.net",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ensign-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-the-ensign-group-inc---ensg-302951962.html",
+      "url_mobile": "",
+      "title": "Ensign Shareholder Alert : ClaimsFiler Reminds Investors With Losses In Excess Of $100 , 000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against The Ensign Group , Inc . ",
+      "seendate": "20261130T044500Z",
+      "socialimage": "https://mmx.prnewswire.com/media/MS655167/2025-PR-CF.jpg?id=OA3103887&p=facebook",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.adn.com/nation-world/2026/11/27/zelenskyy-urges-us-to-pressure-putin-and-questions-trumps-reference-to-putin-as-a-friend/",
+      "url_mobile": "",
+      "title": "Zelenskyy urges US to pressure Putin and questions Trump reference to Putin as a  friend  ",
+      "seendate": "20261127T224500Z",
+      "socialimage": "https://www.adn.com/resizer/v2/GDXIJJTDBPLZQJJWTSMN6R5SPU.jpg?smart=true&auth=bd8838b215db12862b8015db8ffdd40284440641a16bd91084e0ab4c7035f533",
+      "domain": "adn.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.mississippivalleypublishing.com/daily_democrat/daily_democrat/boom-army-detonates-9-700-pounds-of-lead-azide/article_a0036c19-94be-44fe-9f98-926abeebccf0.html",
+      "url_mobile": "",
+      "title": "Boom ! Army detonates 9 , 700 pounds of lead azide",
+      "seendate": "20261128T083000Z",
+      "socialimage": "https://bloximages.chicago2.vip.townnews.com/mississippivalleypublishing.com/content/tncms/assets/v3/editorial/f/cb/fcb1dc06-86af-4470-86ad-7f1bd56ae92d/6b09e0964b722.image.jpg?crop=1430%2C751%2C0%2C251",
+      "domain": "mississippivalleypublishing.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wtae.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
+      "url_mobile": "",
+      "title": "OpenAI countersues Apple in ongoing trade secrets fight",
+      "seendate": "20261128T173000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/415c437d-c04c-41dd-80af-404dfc299c06.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.111xh",
+      "domain": "wtae.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://pitchfork.com/reviews/albums/the-jimi-hendrix-experience-are-you-experienced/",
+      "url_mobile": "",
+      "title": "The Jimi Hendrix Experience : Are You Experienced",
+      "seendate": "20261126T001500Z",
+      "socialimage": "https://media.pitchfork.com/photos/682e15319b224b4ad74d408c/16:9/w_1280,c_limit/The%20Jimi%20Hendrix%20Experience:%20Are%20You%20Experienced.jpg",
+      "domain": "pitchfork.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wbaltv.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
+      "url_mobile": "",
+      "title": "OpenAI countersues Apple in ongoing trade secrets fight",
+      "seendate": "20261128T161500Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod/images/415c437d-c04c-41dd-80af-404dfc299c06.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.111xh",
+      "domain": "wbaltv.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.gillettenewsrecord.com/news/local/article_02c49ebc-f802-49c4-bb30-3709b7c86c7b.html",
+      "url_mobile": "",
+      "title": "Histories : Ten Commandments monument at Gillette City Park stirred up  hornet nest  in 1997",
+      "seendate": "20261128T164500Z",
+      "socialimage": "https://bloximages.newyork1.vip.townnews.com/gillettenewsrecord.com/content/tncms/assets/v3/editorial/6/9e/69ea54eb-87d0-466f-a6ff-1ebd1ab9c9ca/68c3485c37ff6.image.jpg",
+      "domain": "gillettenewsrecord.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://listindiario.com/la-republica/justicia/20261127/detienen-nuevamente-medico-wilbert-polanco-nueva-denuncia-presunta-agresion-sexual_931818.html",
+      "url_mobile": "https://listindiario.com/la-republica/justicia/20261127/detienen-nuevamente-medico-wilbert-polanco-nueva-denuncia-presunta-agresion-sexual_931818/amp.html",
+      "title": "Detienen nuevamente a m\u00e9dico Wilbert Polanco tras nueva denuncia por presunta agresi\u00f3n sexual",
+      "seendate": "20261128T051500Z",
+      "socialimage": "https://listindiario.com/files/main_image/uploads/2026/11/27/6b0a48a64e7fd.jpeg",
+      "domain": "listindiario.com",
+      "language": "Spanish",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.wlky.com/article/older-severely-injured-oldham-county-rv-fire/74544611",
+      "url_mobile": "",
+      "title": "Elderly couple severely injured in Oldham County RV fire",
+      "seendate": "20261127T053000Z",
+      "socialimage": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/fire-1585076584.jpg?crop=1.00xw%3A1.00xh%3B0%2C0",
+      "domain": "wlky.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    }
+  ]
+}
